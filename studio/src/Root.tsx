@@ -13,10 +13,39 @@ import {
   StillTwilight,
   TownLifeFlyover,
 } from "./compositions/GenesisFlyover";
+import {
+  EpisodeThumbnail,
+  MindDiveShort,
+  MindWorldEpisode,
+  getEpisodeDurationFrames,
+} from "./compositions/MindWorldEpisode";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="MindWorldEpisode"
+        component={MindWorldEpisode}
+        durationInFrames={getEpisodeDurationFrames()}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="MindDiveShort"
+        component={MindDiveShort}
+        durationInFrames={450}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ diveIndex: 0 }}
+      />
+      <Still
+        id="EpisodeThumbnail"
+        component={EpisodeThumbnail}
+        width={1280}
+        height={720}
+      />
       <Composition
         id="TownLifeFlyover"
         component={TownLifeFlyover}

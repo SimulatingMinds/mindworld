@@ -1,12 +1,18 @@
 {
   "name": "mindworld-studio",
-  "version": "0.3.0",
+  "version": "0.5.0",
   "private": true,
   "scripts": {
     "dev": "remotion studio",
     "typecheck": "tsc --noEmit",
+    "render:episode": "remotion render MindWorldEpisode out/mindworld_episode.mp4",
+    "render:short": "remotion render MindDiveShort out/mind_dive_short.mp4",
     "render:town": "remotion render TownLifeFlyover out/town_life.mp4",
     "render:flyover": "remotion render GenesisFlyover out/continent_flyover.mp4",
+    "still:episode-dive": "remotion still MindWorldEpisode ../docs/previews/episode_mind_dive.png --frame=219",
+    "still:episode-telemetry": "remotion still MindWorldEpisode ../docs/previews/episode_telemetry.png --frame=1375",
+    "still:thumb": "remotion still EpisodeThumbnail ../docs/previews/episode_thumbnail.png",
+    "still:short-dive": "remotion still MindDiveShort ../docs/previews/short_mind_dive.png --frame=240",
     "still:town-golden": "remotion still StillTownGolden ../docs/previews/town_golden_hour.png",
     "still:town-twilight": "remotion still StillTownTwilight ../docs/previews/town_twilight.png",
     "still:harbor-port": "remotion still StillHarborPort ../docs/previews/harbor_port.png",
@@ -20,6 +26,7 @@
   "dependencies": {
     "@react-three/fiber": "8.17.10",
     "@remotion/cli": "4.0.549",
+    "@remotion/paths": "4.0.549",
     "@remotion/three": "4.0.549",
     "react": "18.3.1",
     "react-dom": "18.3.1",

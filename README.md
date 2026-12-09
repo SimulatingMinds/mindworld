@@ -6,6 +6,26 @@ Built in public by **[@SimulatingMinds](https://www.youtube.com/@SimulatingMinds
 
 ---
 
+## Milestone 5 — Cinematic "Mind Dive" Video Renderer, Causal Trace Cards & Emergent Telemetry
+
+Any simulation run (`sim/runs/<run_id>/`) now compiles directly into broadcast-ready 16:9 YouTube documentaries, 9:16 YouTube Shorts, and high-CTR thumbnails via Remotion + Three.js:
+
+### 16:9 Documentary "Mind Dive" (`MindWorldEpisode`) — Live `PERCEIVED -> THOUGHT -> ACTION -> OUTCOME`
+![Episode Mind Dive Causal Trace](docs/previews/episode_mind_dive.png)
+
+### Emergent Civilization Telemetry Outro (`MindWorldEpisode`) — Animated Gini Curve, Division of Labor & Router Usage
+![Episode Emergent Telemetry Outro](docs/previews/episode_telemetry.png)
+
+### High-CTR YouTube Episode Thumbnail (`EpisodeThumbnail`, `1280×720`)
+![Episode Thumbnail](docs/previews/episode_thumbnail.png)
+
+### 9:16 Vertical YouTube Short (`MindDiveShort`, `1080×1920`)
+<p align="center">
+  <img src="docs/previews/short_mind_dive.png" alt="Vertical Mind Dive Short" width="360" />
+</p>
+
+---
+
 ## Milestone 4 — Free-Will GPT-6.2 Cognitive Engine & `THOUGHT -> ACTION -> OUTCOME` Traces
 
 Every agent decision is logged as an auditable causal record in `traces.jsonl` (see [docs/sample_traces.jsonl](docs/sample_traces.jsonl) for real examples):
@@ -66,8 +86,8 @@ To run a rich 20-agent multi-week civilization cleanly inside a **\$35–\$50** 
 - [x] **Commit 1 — Realistic 3D Valley Engine:** Sculpted terrain, custom GLSL water shader with shoreline foam & Fresnel reflections, procedural bump/bark textures, atmospheric sky dome, drifting clouds, circling birds, and soft PCF shadows.
 - [x] **Commit 2 — `240×240` 6-Region Continent & GPU Instanced Flora:** Expanded playable world ~8× into 6 distinct regions (Harbor Delta, Central Basin, Golden Plains, Ore Highlands, Western Timberlands, Alpine Peaks), endless ocean horizon, camera-tracking crisp shadows, and ~1,300+ GPU-instanced props.
 - [x] **Commit 3 — Articulated 3D Agents, A* Road Network & Modular Town Architecture:** Deterministic `120×120` A* terrain/bridge pathfinding, terrain-hugging cobblestone & dirt roads, 9 multi-part architectural building types, custom wooden signposts, automatic tree clearing, and 20 articulated 3D agents.
-- [x] **Commit 4 — Free-Will Cognitive Engine & Causal Trace Logger** *(this commit)*: Zero-forced-role Python simulation (`sim/mindworld_sim/`), fog-of-war region discovery, open-ended building/speech/trade/institution-voting tools, `traces.jsonl` causal logger, 3-tier GPT-6.2 Cognitive Router, `BudgetGuard` (`--max-usd` + `--resume`), and emergent analytics (`metrics.json` + `mind_dives.json`).
-- [ ] **Commit 5 — Cinematic "Mind Dive" Video Renderer:** Wire real `world_timeline.json` + `mind_dives.json` straight into Remotion so the 3D camera swoops behind agents and renders live `THOUGHT -> ACTION -> OUTCOME` cards + emergent telemetry charts.
+- [x] **Commit 4 — Free-Will Cognitive Engine & Causal Trace Logger:** Zero-forced-role Python simulation (`sim/mindworld_sim/`), fog-of-war region discovery, open-ended building/speech/trade/institution-voting tools, `traces.jsonl` causal logger, 3-tier GPT-6.2 Cognitive Router, `BudgetGuard` (`--max-usd` + `--resume`), and emergent analytics (`metrics.json` + `mind_dives.json`).
+- [x] **Commit 5 — Cinematic "Mind Dive" Video Renderer** *(this commit)*: Wired real `world_timeline.json`, `metrics.json`, and `mind_dives.json` straight into Remotion (`MindWorldEpisode`, `MindDiveShort`, `EpisodeThumbnail`), added 3D Mind-Dive beacon camera swoops, glassmorphic `PERCEIVED -> THOUGHT -> ACTION -> OUTCOME` causal trace cards, `@remotion/paths` animated Gini telemetry outro, `tools/sync_run.py`, and `tools/clean_voiceover.sh`.
 - [ ] **Commit 6 — Episode 1 Live GPT-6.2 Experiment:** Run the live GPT-6.2 civilization experiment, publish the complete raw open-source trace dataset, and release Episode 1 on [@SimulatingMinds](https://www.youtube.com/@SimulatingMinds).
 
 ---
@@ -92,10 +112,20 @@ uv run python -m mindworld_sim.cli run --mode openai --preset dry --max-usd 0.50
 uv run python -m mindworld_sim.cli run --mode openai --preset full --max-usd 45.0 --run-id ep01_live
 ```
 
-### 2. 3D Video Studio (`studio/`, Node 20+)
+### 2. Sync a Run & Render Videos (`tools/` + `studio/`, Node 20+)
 ```bash
+# Sync any simulation run (mock or live GPT-6.2) into studio/src/data/
+python3 tools/sync_run.py mock_ep01
+
+# Optional: clean a voiceover recording with FFmpeg loudness normalization + noise reduction
+./tools/clean_voiceover.sh raw_voiceover.wav clean_voiceover.wav
+
 cd studio
 npm install
-npm run dev              # Live Remotion 3D preview in browser
-npm run render:town      # Render 10s Living Town flyover MP4
+npm run dev                     # Live Remotion 3D preview in browser
+npm run render:episode          # Render full 16:9 MindWorldEpisode MP4 (with Mind Dives + Telemetry Outro)
+npm run render:short            # Render 9:16 MindDiveShort MP4 (--props='{"diveIndex":0}')
+npm run still:thumb             # Render 1280x720 YouTube EpisodeThumbnail PNG
+npm run still:episode-dive      # Render 16:9 Mind-Dive still PNG
+npm run still:episode-telemetry # Render 16:9 Emergent Telemetry Outro still PNG
 ```
