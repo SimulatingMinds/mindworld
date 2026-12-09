@@ -4,6 +4,8 @@ import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remo
 import { ThreeCanvas } from "@remotion/three";
 import { CameraRig, GenesisValley3D } from "../world/GenesisValley3D";
 import { TimeOfDayPreset } from "../world/SkyAtmosphere";
+import { getSampleLivingTown } from "../world/sampleTown";
+import { TownSnapshot } from "../world/townTypes";
 
 const GL_CONFIG = {
   antialias: true,
@@ -111,6 +113,8 @@ interface ValleyStillProps {
   shadowSpan?: number;
   title?: string;
   subtitle: string;
+  town?: TownSnapshot;
+  frame?: number;
 }
 
 const ValleyStillScene: React.FC<ValleyStillProps> = ({
@@ -121,6 +125,8 @@ const ValleyStillScene: React.FC<ValleyStillProps> = ({
   shadowSpan = 82,
   title,
   subtitle,
+  town,
+  frame = 90,
 }) => {
   const { width, height } = useVideoConfig();
   return (
@@ -128,10 +134,11 @@ const ValleyStillScene: React.FC<ValleyStillProps> = ({
       <ThreeCanvas width={width} height={height} shadows="soft" gl={GL_CONFIG}>
         <CameraRig position={cameraPos} target={cameraTarget} fov={fov} />
         <GenesisValley3D
-          frame={90}
+          frame={frame}
           timeOfDay={timeOfDay}
           shadowTarget={cameraTarget}
           shadowSpan={shadowSpan}
+          town={town}
         />
       </ThreeCanvas>
       <ValleyHudBadge title={title} subtitle={subtitle} />
@@ -196,5 +203,93 @@ export const StillTwilight: React.FC = () => (
     shadowSpan={86}
     title="TWILIGHT CYCLE · STARFIELD & GLOWING ORE RIDGES"
     subtitle="MOONLIT RIVER BASIN LOOKING NORTHEAST TOWARD THE EASTERN ORE HIGHLANDS"
+  />
+);
+
+/** 10-second living town flyover showing articulated agents walking A* roads across Rivergate Bridge. */
+export const TownLifeFlyover: React.FC = () => {
+  const frame = useCurrentFrame();
+  const { width, height, durationInFrames } = useVideoConfig();
+  const town = getSampleLivingTown();
+
+  const p = frame / Math.max(1, durationInFrames);
+  const camX = interpolate(p, [0, 0.5, 1], [34, 12, -14]);
+  const camY = interpolate(p, [0, 0.5, 1], [17.5, 13.0, 16.5]);
+  const camZ = interpolate(p, [0, 0.5, 1], [44, 34, 39]);
+  const target: [number, number, number] = [10, 2.2, 10];
+
+  return (
+    <AbsoluteFill style={{ backgroundColor: "#0B0F19" }}>
+      <ThreeCanvas width={width} height={height} shadows="soft" gl={GL_CONFIG}>
+        <CameraRig position={[camX, camY, camZ]} target={target} fov={44} />
+        <GenesisValley3D
+          frame={frame}
+          timeOfDay="golden_hour"
+          shadowTarget={target}
+          shadowSpan={62}
+          town={town}
+        />
+      </ThreeCanvas>
+      <ValleyHudBadge
+        title="MINDWORLD · RIVERFRONT CAPITAL (DAY 20)"
+        subtitle="20 ARTICULATED AGENTS · REAL A* ROAD NETWORK · AGENT-BUILT BRIDGE, MARKET & COUNCIL HALL"
+      />
+    </AbsoluteFill>
+  );
+};
+
+export const StillTownGolden: React.FC = () => (
+  <ValleyStillScene
+    timeOfDay="golden_hour"
+    cameraPos={[24, 16.5, 42]}
+    cameraTarget={[10, 2.2, 10]}
+    fov={44}
+    shadowSpan={62}
+    town={getSampleLivingTown()}
+    frame={75}
+    title="MINDWORLD · RIVERFRONT CAPITAL (GOLDEN HOUR)"
+    subtitle="ARCHED RIVERGATE BRIDGE · COUNCIL HALL · FREE MARKET · A* COBBLESTONE ROADS & WALKING AGENTS"
+  />
+);
+
+export const StillTownTwilight: React.FC = () => (
+  <ValleyStillScene
+    timeOfDay="twilight"
+    cameraPos={[24, 16.5, 42]}
+    cameraTarget={[10, 2.2, 10]}
+    fov={44}
+    shadowSpan={62}
+    town={getSampleLivingTown()}
+    frame={75}
+    title="MINDWORLD · RIVERFRONT CAPITAL (TWILIGHT)"
+    subtitle="GLOWING AMBER WINDOWS · STREET & BRIDGE LANTERNS · PLAZA BRAZIER · AGENTS WITH HAND LANTERNS"
+  />
+);
+
+export const StillHarborPort: React.FC = () => (
+  <ValleyStillScene
+    timeOfDay="golden_hour"
+    cameraPos={[10, 10.5, 76]}
+    cameraTarget={[31, 1.8, 56]}
+    fov={42}
+    shadowSpan={56}
+    town={getSampleLivingTown()}
+    frame={90}
+    title="REGION 5 · DELTA HARBOR TRADE PORT"
+    subtitle="AGENT-BUILT TIMBER PIER · BOBBING SAILBOAT · HARBORMASTER COTTAGES & COASTAL TRADE ROAD"
+  />
+);
+
+export const StillPlainsWindmill: React.FC = () => (
+  <ValleyStillScene
+    timeOfDay="golden_hour"
+    cameraPos={[38, 13.5, 39]}
+    cameraTarget={[52, 3.2, 13]}
+    fov={42}
+    shadowSpan={60}
+    town={getSampleLivingTown()}
+    frame={60}
+    title="REGION 2 · GOLDEN PLAINS WINDMILL COOPERATIVE"
+    subtitle="SPINNING 4-SAIL WINDMILL · WHEAT FIELDS · A* TRADE ROAD TO THE EASTERN ORE FOUNDRY"
   />
 );

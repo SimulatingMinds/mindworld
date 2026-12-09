@@ -1,11 +1,16 @@
 {
   "name": "mindworld-studio",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "scripts": {
     "dev": "remotion studio",
     "typecheck": "tsc --noEmit",
+    "render:town": "remotion render TownLifeFlyover out/town_life.mp4",
     "render:flyover": "remotion render GenesisFlyover out/continent_flyover.mp4",
+    "still:town-golden": "remotion still StillTownGolden ../docs/previews/town_golden_hour.png",
+    "still:town-twilight": "remotion still StillTownTwilight ../docs/previews/town_twilight.png",
+    "still:harbor-port": "remotion still StillHarborPort ../docs/previews/harbor_port.png",
+    "still:plains-windmill": "remotion still StillPlainsWindmill ../docs/previews/plains_windmill.png",
     "still:overview": "remotion still StillContinentOverview ../docs/previews/continent_overview.png",
     "still:golden": "remotion still StillGoldenHour ../docs/previews/golden_hour.png",
     "still:harbor": "remotion still StillHarborDelta ../docs/previews/harbor_delta.png",

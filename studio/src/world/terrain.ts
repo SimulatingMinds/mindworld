@@ -325,7 +325,16 @@ export interface WorldProps {
   steppingStones: RockProp[];
 }
 
-export function generateWorldProps(seed = 2026): WorldProps {
+export interface ClearingZone {
+  x: number;
+  z: number;
+  radius: number;
+}
+
+export function generateWorldProps(
+  seed = 2026,
+  clearings: ClearingZone[] = []
+): WorldProps {
   const rng = mulberry32(seed);
   const pines: TreeProp[] = [];
   const oaks: TreeProp[] = [];
@@ -334,6 +343,17 @@ export function generateWorldProps(seed = 2026): WorldProps {
   const logs: LogProp[] = [];
   const crystals: CrystalProp[] = [];
   const steppingStones: RockProp[] = [];
+
+  const inCustomClearing = (x: number, z: number, extraPad = 0): boolean => {
+    for (let i = 0; i < clearings.length; i++) {
+      const c = clearings[i];
+      const r = c.radius + extraPad;
+      const dx = x - c.x;
+      const dz = z - c.z;
+      if (dx * dx + dz * dz < r * r) return true;
+    }
+    return false;
+  };
 
   // Fast spatial grid hash for O(1) spacing checks across 1,300+ props
   const occupied = new Set<string>();
@@ -367,7 +387,7 @@ export function generateWorldProps(seed = 2026): WorldProps {
     const biome = getBiomeAt(x, z);
     if (h < 0.85 || h > 11.4 || slope > 0.56) continue;
     if (biome === "water" || biome === "beach" || biome === "ore_highlands") continue;
-    if (isTownClearing(x, z)) continue;
+    if (isTownClearing(x, z) || inCustomClearing(x, z, 1.4)) continue;
     // Keep Golden Plains airy & pastoral (mostly oaks, rare pines)
     if (biome === "golden_plains" && rng() < 0.92) continue;
     if (biome === "basin_meadow" && z > 10 && rng() < 0.55) continue;
@@ -395,6 +415,7 @@ export function generateWorldProps(seed = 2026): WorldProps {
     const biome = getBiomeAt(x, z);
     if (h < 0.7 || h > 5.8 || slope > 0.42) continue;
     if (biome !== "basin_meadow" && biome !== "golden_plains" && biome !== "timberlands") continue;
+    if (inCustomClearing(x, z, 1.6)) continue;
     if (isTownClearing(x, z) && rng() < 0.82) continue;
     if (biome === "timberlands" && rng() < 0.72) continue;
     if (!claimSpace(x, z, 3.1)) continue;
@@ -425,6 +446,7 @@ export function generateWorldProps(seed = 2026): WorldProps {
     const isRiverBank = z <= 55 && bankDist > -1.2 && bankDist < 3.2 && h > -0.4 && h < 2.2;
     const isHighlandRock = (slope > 0.42 || getBiomeAt(x, z) === "ore_highlands") && h > 1.5 && h < 12.5;
     if (!isCoastalStack && !isRiverBank && !isHighlandRock) continue;
+    if (inCustomClearing(x, z, 0.8)) continue;
 
     const k = cellKey(x, z, 2.4);
     if (rockCells.has(k)) continue;
@@ -471,6 +493,7 @@ export function generateWorldProps(seed = 2026): WorldProps {
     const isReed = bankDist > -0.3 && bankDist < 3.4 && h > -0.02 && h < 1.1;
     const isWildflower = h > 0.8 && h < 4.0 && terrainSlope(x, z) < 0.3 && rng() < 0.38;
     if (!isReed && !isWildflower) continue;
+    if (inCustomClearing(x, z, 0.2)) continue;
     reeds.push({
       x,
       y: h - 0.04,
@@ -488,6 +511,7 @@ export function generateWorldProps(seed = 2026): WorldProps {
     const z = -45 + rng() * 90;
     const h = valleyHeight(x, z);
     if (h < 1.0 || h > 5.0 || terrainSlope(x, z) > 0.28) continue;
+    if (inCustomClearing(x, z, 1.0)) continue;
     logs.push({
       x,
       y: h + 0.14,

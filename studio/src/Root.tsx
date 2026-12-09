@@ -5,18 +5,55 @@ import {
   StillContinentOverview,
   StillGoldenHour,
   StillHarborDelta,
+  StillHarborPort,
   StillOreHighlands,
+  StillPlainsWindmill,
+  StillTownGolden,
+  StillTownTwilight,
   StillTwilight,
+  TownLifeFlyover,
 } from "./compositions/GenesisFlyover";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
       <Composition
+        id="TownLifeFlyover"
+        component={TownLifeFlyover}
+        durationInFrames={300}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
         id="GenesisFlyover"
         component={GenesisFlyover}
         durationInFrames={360}
         fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="StillTownGolden"
+        component={StillTownGolden}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="StillTownTwilight"
+        component={StillTownTwilight}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="StillHarborPort"
+        component={StillHarborPort}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="StillPlainsWindmill"
+        component={StillPlainsWindmill}
         width={1920}
         height={1080}
       />

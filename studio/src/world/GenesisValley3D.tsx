@@ -17,6 +17,9 @@ import {
   TimeOfDayPreset,
 } from "./SkyAtmosphere";
 import { InstancedFlora } from "./InstancedFlora";
+import { TownSnapshot } from "./townTypes";
+import { TownArchitecture3D } from "./TownArchitecture3D";
+import { ArticulatedAgents3D } from "./ArticulatedAgents3D";
 
 interface CameraRigProps {
   position: [number, number, number];
@@ -60,6 +63,7 @@ interface GenesisValley3DProps {
   seed?: number;
   shadowTarget?: [number, number, number];
   shadowSpan?: number;
+  town?: TownSnapshot;
 }
 
 export const GenesisValley3D: React.FC<GenesisValley3DProps> = ({
@@ -68,6 +72,7 @@ export const GenesisValley3D: React.FC<GenesisValley3DProps> = ({
   seed = 2026,
   shadowTarget = [0, 0, 0],
   shadowSpan = 74,
+  town,
 }) => {
   const theme = ATMOSPHERE_THEMES[timeOfDay];
 
@@ -77,7 +82,10 @@ export const GenesisValley3D: React.FC<GenesisValley3DProps> = ({
     return tex;
   }, []);
   const barkTex = useMemo(() => createBarkTexture(), []);
-  const worldProps = useMemo(() => generateWorldProps(seed), [seed]);
+  const worldProps = useMemo(
+    () => generateWorldProps(seed, town?.clearings ?? []),
+    [seed, town]
+  );
 
   // Camera-tracking directional shadow target for crisp shadows across the 240x240 continent
   const lightRef = useRef<THREE.DirectionalLight>(null);
@@ -247,6 +255,24 @@ export const GenesisValley3D: React.FC<GenesisValley3DProps> = ({
         groundBump={groundBump}
         isTwilight={timeOfDay === "twilight"}
       />
+
+      {/* Agent-Built Modular Town Architecture, A* Roads & Articulated 3D Agents */}
+      {town && (
+        <>
+          <TownArchitecture3D
+            structures={town.structures}
+            roads={town.roads}
+            frame={frame}
+            isTwilight={timeOfDay === "twilight"}
+          />
+          <ArticulatedAgents3D
+            agents={town.agents}
+            structures={town.structures}
+            frame={frame}
+            isTwilight={timeOfDay === "twilight"}
+          />
+        </>
+      )}
     </group>
   );
 };
