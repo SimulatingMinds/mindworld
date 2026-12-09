@@ -6,7 +6,35 @@ Built in public by **[@SimulatingMinds](https://www.youtube.com/@SimulatingMinds
 
 ---
 
-## Milestone 3 Preview — Living Agent-Built Settlements, A* Roads & Articulated 3D Agents
+## Milestone 4 — Free-Will GPT-6.2 Cognitive Engine & `THOUGHT -> ACTION -> OUTCOME` Traces
+
+Every agent decision is logged as an auditable causal record in `traces.jsonl` (see [docs/sample_traces.jsonl](docs/sample_traces.jsonl) for real examples):
+
+```json
+{
+  "trace_id": "d13_aft_yara",
+  "day": 13,
+  "agent_name": "Yara",
+  "model": "gpt-6.2-sol",
+  "cognitive_tier": "deliberate",
+  "region": "central_basin",
+  "perceived": "In Central River Basin (4 people nearby, 9 local structures). Discovered 6/6 regions.",
+  "thought": "The settlement is growing fast without rules—I'll propose 'Rivergate Free Crossing Charter' to organize everyone.",
+  "action": { "tool": "propose_institution", "args": { "title": "Rivergate Free Crossing Charter" } },
+  "outcome": "PROPOSED INSTITUTION 'Rivergate Free Crossing Charter' (open for community vote)."
+}
+```
+
+### 3-Tier GPT-6.2 Cognitive Router + Hard Budget Guard
+To run a rich 20-agent multi-week civilization cleanly inside a **\$35–\$50** API budget, `mindworld/sim/` dynamically routes turns by stakes:
+- **Tier 1 (`routine` → `gpt-6-luna`):** Calm gathering & routine navigation.
+- **Tier 2 (`deliberate` → `gpt-6.2-sol`):** Free-will building, exploration, bilateral trades, and conversations.
+- **Tier 3 (`deep` → `gpt-6.2-astra`):** Proposing/voting on laws & institutions, drought/crisis responses, landmark planning, and periodic reflections.
+- **`BudgetGuard` (`--max-usd`):** Tracks exact cached/uncached input & output token spend and halts cleanly **before** any batch that would breach your cap, preserving atomic per-day checkpoints (`--resume`).
+
+---
+
+## Visual Previews (3D Continent & Agent-Built Settlements)
 
 ### Riverfront Capital at Twilight (Glowing Windows, Bridge & Street Lanterns, Hand Lanterns)
 ![Riverfront Capital Twilight](docs/previews/town_twilight.png)
@@ -21,7 +49,7 @@ Built in public by **[@SimulatingMinds](https://www.youtube.com/@SimulatingMinds
 ![Delta Harbor Trade Port](docs/previews/harbor_port.png)
 
 <details>
-<summary><strong>View Milestone 2 Untouched Continent Previews (Day 0)</strong></summary>
+<summary><strong>View Day 0 Untouched 6-Region Continent Previews</strong></summary>
 
 ![Full 6-Region Continent Overview](docs/previews/continent_overview.png)
 ![Central River Basin](docs/previews/golden_hour.png)
@@ -33,58 +61,41 @@ Built in public by **[@SimulatingMinds](https://www.youtube.com/@SimulatingMinds
 
 ---
 
-## The 6 Discoverable Regions (Natural Economic Geography)
-
-| Region | Geography & Resources | Emergent Civilization Role |
-| :--- | :--- | :--- |
-| **1. Central River Basin** | Wide terraced meadows straddling the winding river & stepping-stone ford | Starting settlement, arched river bridges, central market, council hall |
-| **2. Golden Plains** | Broad rolling sunlit grasslands & sparse meadow oaks (East) | Agricultural estates, granaries, spinning windmills, rival farming town |
-| **3. Eastern Ore Highlands** | Terraced rocky mesas with iron, stone & glowing gold seams (Northeast) | Mining foundry — scarce food creates natural trade routes with the Plains |
-| **4. Western Timberlands** | Dense rolling pine & oak forests (West) | Lumber camps, frontier cabins, hidden trails |
-| **5. Southern Harbor Delta** | Wide turquoise coastal bay, golden beaches, sea stacks & open ocean (South) | Timber piers, sailboats, fishing & coastal trade port |
-| **6. Northern Alpine Peaks** | Snow-capped granite range & secluded glacial headwater lake (North) | Natural northern boundary & dramatic mountain pass |
-
----
-
-## Core Research Design
-
-- **Zero Forced Roles:** No pre-assigned "farmers", "mayors", or "saboteurs"—agents decide how to specialize, cooperate, trade, govern, or deceive.
-- **Agent-Controlled 3D Development:** Agents choose where to clear land, build arched river bridges, lay A* cobblestone & dirt roads, erect houses/markets/windmills/foundries/docks/town halls, and write custom 3D wooden signposts.
-- **Full `THOUGHT -> ACTION -> OUTCOME` Causal Traces:** Every decision is logged in structured `traces.jsonl` (open-source & auditable) and rendered directly inside YouTube videos via cinematic **"Mind Dive"** camera slow-mos.
-- **3-Tier GPT-6.2 Cognitive Router:** Combines fast routing (`gpt-6-luna`), deliberate daily reasoning (`gpt-6.2-sol`), and high-stakes reflection/law-writing (`gpt-6.2-astra`) under a strict USD budget guard.
-
----
-
 ## Build-in-Public Roadmap (One Feature Per Commit)
 
 - [x] **Commit 1 — Realistic 3D Valley Engine:** Sculpted terrain, custom GLSL water shader with shoreline foam & Fresnel reflections, procedural bump/bark textures, atmospheric sky dome, drifting clouds, circling birds, and soft PCF shadows.
-- [x] **Commit 2 — `240×240` 6-Region Continent & GPU Instanced Flora:** Expanded playable world ~8× into 6 distinct regions (Harbor Delta, Central Basin, Golden Plains, Ore Highlands, Western Timberlands, Alpine Peaks), endless ocean horizon, camera-tracking crisp shadows, and ~1,300+ GPU-instanced trees/rocks/reeds/crystals rendering in ~17 draw calls.
-- [x] **Commit 3 — Articulated 3D Agents, A* Road Network & Modular Town Architecture** *(this commit)*: Deterministic `120×120` A* terrain/bridge pathfinding, terrain-hugging cobblestone & dirt roads, 9 multi-part architectural building types (arched bridge, council hall, market stalls, timber cottages with glowing night windows, spinning windmill farmstead, glowing ore foundry, harbor dock & bobbing sailboat, watchtower, custom CanvasTexture wooden signposts), automatic tree/boulder clearing, and 20 articulated walking/conversing 3D agents.
-- [ ] **Commit 4 — Free-Will Cognitive Engine & Causal Trace Logger:** Open-ended tool-calling loop, memory & reflection, `traces.jsonl` (`perceived -> thought -> action -> outcome`), 3-tier GPT-6.2 router, and hard `--max-usd` circuit breaker.
-- [ ] **Commit 5 — Cinematic "Mind Dive" Video Renderer:** Camera swoops behind key agents, animated `THOUGHT -> ACTION -> OUTCOME` on-screen cards, and emergent telemetry (division of labor, social graph centrality, inequality, invented laws).
-- [ ] **Commit 6 — Episode 1 Live GPT-6.2 Experiment:** Run the full free-will civilization simulation, publish raw open-source traces, and release Episode 1 on [@SimulatingMinds](https://www.youtube.com/@SimulatingMinds).
-
-> **Have an idea for Commit 4 (the free-will GPT-6.2 brain & tools)?** Open an Issue and let's build it together!
+- [x] **Commit 2 — `240×240` 6-Region Continent & GPU Instanced Flora:** Expanded playable world ~8× into 6 distinct regions (Harbor Delta, Central Basin, Golden Plains, Ore Highlands, Western Timberlands, Alpine Peaks), endless ocean horizon, camera-tracking crisp shadows, and ~1,300+ GPU-instanced props.
+- [x] **Commit 3 — Articulated 3D Agents, A* Road Network & Modular Town Architecture:** Deterministic `120×120` A* terrain/bridge pathfinding, terrain-hugging cobblestone & dirt roads, 9 multi-part architectural building types, custom wooden signposts, automatic tree clearing, and 20 articulated 3D agents.
+- [x] **Commit 4 — Free-Will Cognitive Engine & Causal Trace Logger** *(this commit)*: Zero-forced-role Python simulation (`sim/mindworld_sim/`), fog-of-war region discovery, open-ended building/speech/trade/institution-voting tools, `traces.jsonl` causal logger, 3-tier GPT-6.2 Cognitive Router, `BudgetGuard` (`--max-usd` + `--resume`), and emergent analytics (`metrics.json` + `mind_dives.json`).
+- [ ] **Commit 5 — Cinematic "Mind Dive" Video Renderer:** Wire real `world_timeline.json` + `mind_dives.json` straight into Remotion so the 3D camera swoops behind agents and renders live `THOUGHT -> ACTION -> OUTCOME` cards + emergent telemetry charts.
+- [ ] **Commit 6 — Episode 1 Live GPT-6.2 Experiment:** Run the live GPT-6.2 civilization experiment, publish the complete raw open-source trace dataset, and release Episode 1 on [@SimulatingMinds](https://www.youtube.com/@SimulatingMinds).
 
 ---
 
 ## Run Locally
 
-Requires **Node.js 20+**.
+### 1. Simulation Engine (`sim/`, Python 3.12+ & `uv`)
+```bash
+cd sim
+uv sync
+uv run pytest -v
 
+# $0.00 20-agent x 25-day mock civilization run + emergent analytics
+uv run python -m mindworld_sim.cli run --mode mock --preset mock --run-id mock_ep01
+uv run python -m mindworld_sim.cli analyze --run-id mock_ep01
+
+# Probe which GPT-6.2 / GPT-5 models are active on your OpenAI key (copy .env.example -> .env first)
+uv run python -m mindworld_sim.cli probe
+
+# Real OpenAI dry run ($0.50 cap) -> Full 45-day run ($45 cap, resumable)
+uv run python -m mindworld_sim.cli run --mode openai --preset dry --max-usd 0.50 --run-id dry_01
+uv run python -m mindworld_sim.cli run --mode openai --preset full --max-usd 45.0 --run-id ep01_live
+```
+
+### 2. 3D Video Studio (`studio/`, Node 20+)
 ```bash
 cd studio
 npm install
-
-# Launch interactive Remotion 3D preview in your browser
-npm run dev
-
-# Render Milestone 3 Living Town stills
-npm run still:town-golden
-npm run still:town-twilight
-npm run still:harbor-port
-npm run still:plains-windmill
-
-# Render 10-second 1080p Living Town flyover MP4
-npm run render:town
+npm run dev              # Live Remotion 3D preview in browser
+npm run render:town      # Render 10s Living Town flyover MP4
 ```

@@ -1,0 +1,25 @@
+[project]
+name = "mindworld-sim"
+version = "0.4.0"
+description = "MindWorld Free-Will GPT-6.2 Cognitive Simulation Engine & Causal Trace Logger"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=1.60.0",
+    "pydantic>=2.9.0",
+    "python-dotenv>=1.0.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatchling.build.targets.wheel]
+packages = ["mindworld_sim"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,8 +1,12 @@
 node_modules/
 studio/out/
 studio/.remotion/
+sim/runs/
+sim/.venv/
 .env
 .DS_Store
 __pycache__/
 .venv/
+.pytest_cache/
 *.pyc
+*.egg-info/
