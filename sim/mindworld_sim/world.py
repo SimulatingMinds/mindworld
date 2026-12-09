@@ -182,6 +182,20 @@ class MindWorldState:
     def alive_agents(self) -> list[AgentState]:
         return [a for a in self.agents.values() if a.alive]
 
+    def _resolve_agent(self, ref: str | None) -> AgentState | None:
+        if not ref:
+            return None
+        needle = ref.strip().lower()
+        if not needle:
+            return None
+        direct = self.agents.get(needle)
+        if direct and direct.alive:
+            return direct
+        for a in self.agents.values():
+            if a.alive and (a.id.lower() == needle or a.name.lower() == needle):
+                return a
+        return None
+
     def active_shock(self, day: int) -> str:
         if self.preset.drought_start <= day <= self.preset.drought_end:
             return "drought"
@@ -419,8 +433,11 @@ class MindWorldState:
                     "target_agent_id": dec.target_agent_id,
                     "message": msg,
                 }
-                if dec.audience == "private" and dec.target_agent_id and dec.target_agent_id in self.agents:
-                    target = self.agents[dec.target_agent_id]
+                if dec.audience == "private" and dec.target_agent_id:
+                    target = self._resolve_agent(dec.target_agent_id)
+                else:
+                    target = None
+                if dec.audience == "private" and target and target.id != agent.id:
                     # Share discovered regions during conversation!
                     target.discovered_regions |= agent.discovered_regions
                     target.remember(f"Day {day}: {agent.name} whispered: '{msg}'")
@@ -440,24 +457,43 @@ class MindWorldState:
             elif dec.tool == "propose_institution":
                 title = (dec.institution_title or "Community Charter")[:80]
                 rules = (dec.institution_rules or dec.message or "Shared cooperation rules.")[:200]
-                self._inst_seq += 1
-                inst = InstitutionRecord(
-                    id=f"law_{self._inst_seq:03d}",
-                    title=title,
-                    rules=rules,
-                    proposer_id=agent.id,
-                    proposer_name=agent.name,
-                    region=agent.region,
-                    proposed_day=day,
-                    status="voting",
-                    votes_yes=[agent.id],
+                active_voting = [i for i in self.institutions if i.status == "voting"]
+                duplicate = any(
+                    i.title.strip().lower() == title.strip().lower()
+                    and i.status in ("voting", "enacted")
+                    for i in self.institutions
                 )
-                self.institutions.append(inst)
-                action_args = {"title": title, "rules": rules}
-                self.recent_messages.append(f"Day {day} - {agent.name} proposed law: '{title}' ({rules})")
-                outcome = f"PROPOSED INSTITUTION '{title}': {rules} (open for community vote)."
-                drama = 9.4
-                agent.remember(f"Day {day}: Proposed '{title}'.")
+                if duplicate or len(active_voting) >= 2:
+                    msg = (dec.message or f"Discussing '{title}': {rules}").strip()[:180]
+                    action_args = {"audience": "plaza", "target_agent_id": None, "message": msg}
+                    listeners = [o for o in self.alive_agents() if o.id != agent.id and o.region == agent.region]
+                    for o in listeners:
+                        o.discovered_regions |= agent.discovered_regions
+                        o.remember(f"Day {day}: Heard {agent.name} debate: '{msg}'")
+                    self.recent_messages.append(f"Day {day} ({agent.region}) - {agent.name}: {msg}")
+                    agent.reputation += 0.2
+                    outcome = f"{agent.name} addressed {len(listeners)} people debating '{title}': '{msg}'"
+                    drama = 5.6
+                    agent.remember(f"Day {day}: Debated '{title}'.")
+                else:
+                    self._inst_seq += 1
+                    inst = InstitutionRecord(
+                        id=f"law_{self._inst_seq:03d}",
+                        title=title,
+                        rules=rules,
+                        proposer_id=agent.id,
+                        proposer_name=agent.name,
+                        region=agent.region,
+                        proposed_day=day,
+                        status="voting",
+                        votes_yes=[agent.id],
+                    )
+                    self.institutions.append(inst)
+                    action_args = {"title": title, "rules": rules}
+                    self.recent_messages.append(f"Day {day} - {agent.name} proposed law: '{title}' ({rules})")
+                    outcome = f"PROPOSED INSTITUTION '{title}': {rules} (open for community vote)."
+                    drama = 9.4
+                    agent.remember(f"Day {day}: Proposed '{title}'.")
 
             elif dec.tool == "vote_institution":
                 vote_val = dec.vote or "yes"
@@ -492,41 +528,43 @@ class MindWorldState:
             elif dec.tool == "trade_offer":
                 give_r = dec.give_resource or "wood"
                 want_r = dec.want_resource or "food"
-                target = self.agents.get(dec.target_agent_id or "")
+                give_amt = max(1, min(10, int(dec.give_amount)))
+                want_amt = max(1, min(10, int(dec.want_amount)))
+                target = self._resolve_agent(dec.target_agent_id)
                 if not target or not target.alive or target.id == agent.id:
                     same = [o for o in self.alive_agents() if o.id != agent.id and o.region == agent.region]
                     target = same[0] if same else None
                 action_args = {
                     "target": target.name if target else None,
-                    "give": f"{dec.give_amount} {give_r}",
-                    "want": f"{dec.want_amount} {want_r}",
+                    "give": f"{give_amt} {give_r}",
+                    "want": f"{want_amt} {want_r}",
                 }
                 if (
                     target
                     and give_r != want_r
-                    and getattr(agent, give_r, 0) >= dec.give_amount
-                    and getattr(target, want_r, 0) >= dec.want_amount
+                    and getattr(agent, give_r, 0) >= give_amt
+                    and getattr(target, want_r, 0) >= want_amt
                 ):
-                    setattr(agent, give_r, getattr(agent, give_r) - dec.give_amount)
-                    setattr(target, give_r, getattr(target, give_r) + dec.give_amount)
-                    setattr(target, want_r, getattr(target, want_r) - dec.want_amount)
-                    setattr(agent, want_r, getattr(agent, want_r) + dec.want_amount)
+                    setattr(agent, give_r, getattr(agent, give_r) - give_amt)
+                    setattr(target, give_r, getattr(target, give_r) + give_amt)
+                    setattr(target, want_r, getattr(target, want_r) - want_amt)
+                    setattr(agent, want_r, getattr(agent, want_r) + want_amt)
                     agent.reputation += 0.4
                     target.reputation += 0.4
                     outcome = (
-                        f"TRADE COMPLETED: {agent.name} swapped {dec.give_amount} {give_r} "
-                        f"for {dec.want_amount} {want_r} with {target.name}."
+                        f"TRADE COMPLETED: {agent.name} swapped {give_amt} {give_r} "
+                        f"for {want_amt} {want_r} with {target.name}."
                     )
                     drama = 5.0
                     agent.remember(f"Day {day}: Traded with {target.name}.")
                     target.remember(f"Day {day}: Traded with {agent.name}.")
                 else:
-                    outcome = f"{agent.name}'s trade offer ({dec.give_amount} {give_r} for {dec.want_amount} {want_r}) went unfilled."
+                    outcome = f"{agent.name}'s trade offer ({give_amt} {give_r} for {want_amt} {want_r}) went unfilled."
                     drama = 2.0
 
             elif dec.tool == "take_or_dispute":
                 res = dec.resource or "food"
-                target = self.agents.get(dec.target_agent_id or "")
+                target = self._resolve_agent(dec.target_agent_id)
                 if not target or not target.alive or target.id == agent.id:
                     same = [o for o in self.alive_agents() if o.id != agent.id and o.region == agent.region]
                     target = same[0] if same else None

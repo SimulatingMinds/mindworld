@@ -60,9 +60,9 @@ class FreeWillDecision(BaseModel):
     institution_title: str = Field(default="")
     institution_rules: str = Field(default="")
     give_resource: ResourceName | None = Field(default=None)
-    give_amount: int = Field(default=1, ge=1, le=10)
+    give_amount: int = Field(default=1)
     want_resource: ResourceName | None = Field(default=None)
-    want_amount: int = Field(default=1, ge=1, le=10)
+    want_amount: int = Field(default=1)
     vote: Literal["yes", "no"] | None = Field(default=None)
 
 

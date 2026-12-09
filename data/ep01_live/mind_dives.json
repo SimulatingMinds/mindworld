@@ -1,0 +1,332 @@
+{
+  "run_id": "ep01_live",
+  "mind_dives": [
+    {
+      "index": 0,
+      "trace_id": "d04_aft_maya",
+      "day": 4,
+      "phase": "afternoon",
+      "agent_id": "maya",
+      "agent_name": "Maya",
+      "model": "gpt-6.2-astra",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        0.03,
+        28.83
+      ],
+      "drama_score": 9.5,
+      "perceived": "In Central River Basin (13 people nearby, 11 local structures). Inventory: food=4, wood=2, stone=1, ore=0. Discovered 1/6 regions.",
+      "thought": "Aria, Tessa and I have enough pledged for one bridge. I\u2019ll vote for the compact so nobody has to hand over timber before we\u2019ve named a builder and agreed the crossing stays free.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "yes",
+          "institution_id": "law_001",
+          "title": "Free Crossing Compact"
+        }
+      },
+      "outcome": "Maya voted YES on 'Free Crossing Compact' (6Y-0N). LAW ENACTED!"
+    },
+    {
+      "index": 1,
+      "trace_id": "d12_aft_cora",
+      "day": 12,
+      "phase": "afternoon",
+      "agent_id": "cora",
+      "agent_name": "Cora",
+      "model": "gpt-6.2-astra",
+      "cognitive_tier": "deep",
+      "region": "golden_plains",
+      "position": [
+        55.91,
+        24.56
+      ],
+      "drama_score": 9.5,
+      "perceived": "In Golden Plains (2 people nearby, 2 local structures). Inventory: food=27, wood=4, stone=2, ore=0. Discovered 3/6 regions.",
+      "thought": "Four wheat at Sunfurrow can mean four suppers, but only if hungry neighbors know where to ask. That\u2019s why I\u2019m voting for Gideon\u2019s list.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "yes",
+          "institution_id": "law_002",
+          "title": "Lean Night Reserve"
+        }
+      },
+      "outcome": "Cora voted YES on 'Lean Night Reserve' (6Y-0N). LAW ENACTED!"
+    },
+    {
+      "index": 2,
+      "trace_id": "d41_aft_elena",
+      "day": 41,
+      "phase": "afternoon",
+      "agent_id": "elena",
+      "agent_name": "Elena",
+      "model": "gpt-6.2-astra",
+      "cognitive_tier": "deep",
+      "region": "harbor_delta",
+      "position": [
+        43.77,
+        49.1
+      ],
+      "drama_score": 9.5,
+      "perceived": "In Southern Harbor Delta (3 people nearby, 11 local structures). Inventory: food=132, wood=3, stone=0, ore=0. Discovered 6/6 regions.",
+      "thought": "The eight wheat at First Tide are the same eight, not a fresh sack each night. I favor Kira\u2019s ready check: Aria can keep one entry, and a traveler still gets word before dusk.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "yes",
+          "institution_id": "law_003",
+          "title": "Lean Night Reserve: Renew by Exception"
+        }
+      },
+      "outcome": "Elena voted YES on 'Lean Night Reserve: Renew by Exception' (6Y-0N). LAW ENACTED!"
+    },
+    {
+      "index": 3,
+      "trace_id": "d01_aft_kira",
+      "day": 1,
+      "phase": "afternoon",
+      "agent_id": "kira",
+      "agent_name": "Kira",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -2.46,
+        26.99
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (19 people nearby, 0 local structures). Inventory: food=6, wood=3, stone=1, ore=0. Discovered 1/6 regions.",
+      "thought": "The first bridge will be worth arguing over. I'd rather settle who pays for it and who gets to cross before anyone sinks a log into the river.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Free Crossing Compact",
+          "rules": "Build a public bridge with voluntary pledges totaling 5 wood and 3 stone. Name the builder and read out the pledges in the plaza before handing over materials. The completed bridge is free for everyon"
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Free Crossing Compact': Build a public bridge with voluntary pledges totaling 5 wood and 3 stone. Name the builder and read out the pledges in the plaza before handing over materials. The completed bridge is free for everyon (open for community vote)."
+    },
+    {
+      "index": 4,
+      "trace_id": "d10_eve_gideon",
+      "day": 10,
+      "phase": "evening",
+      "agent_id": "gideon",
+      "agent_name": "Gideon",
+      "model": "gpt-6.2-astra",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -22.64,
+        15.9
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (14 people nearby, 16 local structures). Inventory: food=15, wood=2, stone=1, ore=0. Discovered 2/6 regions.",
+      "thought": "Aria has supper covered tonight. I can set aside four wheat and still eat for eleven nights; I'd rather people know whose door to knock on before their last meal is gone.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Lean Night Reserve",
+          "rules": "I offer to hold four of my wheat for emergencies. Other keepers may volunteer. List each keeper and their ready stock at Riverbend Exchange; count no promises. Anyone short of supper may ask a keeper "
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Lean Night Reserve': I offer to hold four of my wheat for emergencies. Other keepers may volunteer. List each keeper and their ready stock at Riverbend Exchange; count no promises. Anyone short of supper may ask a keeper  (open for community vote)."
+    },
+    {
+      "index": 5,
+      "trace_id": "d39_aft_kira",
+      "day": 39,
+      "phase": "afternoon",
+      "agent_id": "kira",
+      "agent_name": "Kira",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -20.55,
+        1.77
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (9 people nearby, 47 local structures). Inventory: food=80, wood=0, stone=1, ore=0. Discovered 3/6 regions.",
+      "thought": "Aria shouldn't have to stitch the same supper list together from scratch every afternoon. I'll put up my eight wheat and ask for a renewal rule that keeps stale stock off the tally.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Lean Night Reserve: Renew by Exception",
+          "rules": "Keepers may opt into a standing entry with a pickup spot, hours, and a minimum they commit to keeping on hand. Before dusk, each standing keeper need only confirm 'ready' or report a change. If they s"
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Lean Night Reserve: Renew by Exception': Keepers may opt into a standing entry with a pickup spot, hours, and a minimum they commit to keeping on hand. Before dusk, each standing keeper need only confirm 'ready' or report a change. If they s (open for community vote)."
+    },
+    {
+      "index": 6,
+      "trace_id": "d03_aft_quinn",
+      "day": 3,
+      "phase": "afternoon",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "gpt-6.2-astra",
+      "cognitive_tier": "deep",
+      "region": "harbor_delta",
+      "position": [
+        24.5,
+        60.2
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Southern Harbor Delta (3 people nearby, 0 local structures). Inventory: food=4, wood=6, stone=1, ore=0. Discovered 2/6 regions.",
+      "thought": "I\u2019ve got six wood and four suppers in hand. I want the first boat into this bay to find a place to tie up and trade its catch without paying a toll.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "dock",
+          "region": "harbor_delta",
+          "name": "First Tide Landing",
+          "sign_text": "FIRST TIDE LANDING\nTie up and trade. No toll."
+        }
+      },
+      "outcome": "CONSTRUCTED DOCK 'First Tide Landing' in Southern Harbor Delta at (24.5, 60.2) with sign 'FIRST TIDE LANDING\nTie up and trade. No toll.'."
+    },
+    {
+      "index": 7,
+      "trace_id": "d05_eve_dax",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "dax",
+      "agent_name": "Dax",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        9.59,
+        -18.16
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Central River Basin (14 people nearby, 11 local structures). Inventory: food=6, wood=5, stone=2, ore=0. Discovered 2/6 regions.",
+      "thought": "The basin is thick with farmsteads, but traders still have to knock on doors. I've got exactly enough timber and stone to give them one place to meet.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "market",
+          "region": "central_basin",
+          "name": "Riverbend Exchange",
+          "sign_text": "RIVERBEND EXCHANGE\nBring grain, timber, and stone to barter."
+        }
+      },
+      "outcome": "CONSTRUCTED MARKET 'Riverbend Exchange' in Central River Basin at (9.59, -18.16) with sign 'RIVERBEND EXCHANGE\nBring grain, timber, and stone to barter.'."
+    },
+    {
+      "index": 8,
+      "trace_id": "d08_aft_maya",
+      "day": 8,
+      "phase": "afternoon",
+      "agent_id": "maya",
+      "agent_name": "Maya",
+      "model": "gpt-6.2-astra",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        2.68,
+        -8.0
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Central River Basin (15 people nearby, 13 local structures). Inventory: food=9, wood=8, stone=5, ore=0. Discovered 2/6 regions.",
+      "thought": "I've got all five timbers and three stones for Rivergate. No one needs to haul another load; it's time to lay the deck and give both banks the free crossing I promised.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "bridge",
+          "region": "central_basin",
+          "name": "Rivergate Bridge",
+          "sign_text": "RIVERGATE BRIDGE\nFree crossing for everyone, both ways."
+        }
+      },
+      "outcome": "CONSTRUCTED BRIDGE 'Rivergate Bridge' in Central River Basin at (2.68, -8.0) with sign 'RIVERGATE BRIDGE\nFree crossing for everyone, both ways.'."
+    },
+    {
+      "index": 9,
+      "trace_id": "d12_aft_liam",
+      "day": 12,
+      "phase": "afternoon",
+      "agent_id": "liam",
+      "agent_name": "Liam",
+      "model": "gpt-6.2-astra",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -15.02,
+        15.1
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Central River Basin (13 people nearby, 19 local structures). Inventory: food=18, wood=6, stone=5, ore=0. Discovered 2/6 regions.",
+      "thought": "A roof and a long table would give neighbors a dry place to count grain or talk out a disagreement. I have the timber and stone to build it without asking anyone to chip in.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "town_hall",
+          "region": "central_basin",
+          "name": "Riverbend Common Room",
+          "sign_text": "Come in out of the rain.\nThere's a seat at the table for everyone."
+        }
+      },
+      "outcome": "CONSTRUCTED TOWN_HALL 'Riverbend Common Room' in Central River Basin at (-15.02, 15.1) with sign 'Come in out of the rain.\nThere's a seat at the table for everyon'."
+    },
+    {
+      "index": 10,
+      "trace_id": "d17_aft_soren",
+      "day": 17,
+      "phase": "afternoon",
+      "agent_id": "soren",
+      "agent_name": "Soren",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -18.61,
+        -2.32
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Central River Basin (11 people nearby, 29 local structures). Inventory: food=29, wood=9, stone=2, ore=1. Discovered 2/6 regions.",
+      "thought": "I have enough timber and stone to turn my grain stockpile into a standing business. A market with posted prices can win repeat traders without getting in the way of the supper reserve.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "market",
+          "region": "central_basin",
+          "name": "Millstone Market",
+          "sign_text": "MILLSTONE MARKET\nAsk Soren for wheat-for-wood and stone rates."
+        }
+      },
+      "outcome": "CONSTRUCTED MARKET 'Millstone Market' in Central River Basin at (-18.61, -2.32) with sign 'MILLSTONE MARKET\nAsk Soren for wheat-for-wood and stone rates.'."
+    },
+    {
+      "index": 11,
+      "trace_id": "d19_aft_dax",
+      "day": 19,
+      "phase": "afternoon",
+      "agent_id": "dax",
+      "agent_name": "Dax",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deliberate",
+      "region": "ore_highlands",
+      "position": [
+        60.2,
+        -35.05
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Eastern Ore Highlands (1 people nearby, 2 local structures). Inventory: food=45, wood=5, stone=3, ore=4. Discovered 3/6 regions.",
+      "thought": "Jude\u2019s bench gives traders a reason to come up here. I\u2019ve got the timber and stone for a market, and 45 wheat to put on the table where grain is scarce.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "market",
+          "region": "ore_highlands",
+          "name": "Grain & Grit Exchange",
+          "sign_text": "GRAIN & GRIT EXCHANGE\nWheat for ore and stone"
+        }
+      },
+      "outcome": "CONSTRUCTED MARKET 'Grain & Grit Exchange' in Eastern Ore Highlands at (60.2, -35.05) with sign 'GRAIN & GRIT EXCHANGE\nWheat for ore and stone'."
+    }
+  ]
+}

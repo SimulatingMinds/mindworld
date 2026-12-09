@@ -6,6 +6,35 @@ Built in public by **[@SimulatingMinds](https://www.youtube.com/@SimulatingMinds
 
 ---
 
+## Milestone 6 — Episode 1 Live GPT-6.2 Civilization Experiment (`ep01_live`)
+
+20 free-will GPT-6.2 agents lived for **45 simulated days** across the `240×240` continent with zero pre-assigned jobs, laws, currency, or buildings — and every single turn is published open-source in **[data/ep01_live/traces.jsonl](data/ep01_live/traces.jsonl)** (`900/900` auditable traces, **0 API errors**).
+
+| Metric | Live GPT-6.2 Result (`ep01_live`) |
+| --- | --- |
+| **Duration & Causal Traces** | **45 Days** · **900** auditable `PERCEIVED -> THOUGHT -> ACTION -> OUTCOME` traces |
+| **Survivors (Survived Days 22–27 Drought)** | **20 / 20** |
+| **Agent-Built 3D Structures & Roads** | **92 structures** · **52 roads** across all 6 biomes |
+| **Self-Invented Laws Enacted** | **3 / 3** (`Free Crossing Compact`, `Lean Night Reserve`, `Lean Night Reserve: Renew by Exception`) |
+| **6-Region Fog-of-War Mapped** | **6 / 6** regions discovered by Day 5 |
+| **Final Wealth Inequality (Gini)** | **0.377** |
+| **Total Live OpenAI Spend** | **\$7.89** (`gpt-6.2-sol`: 518 calls / \$2.37 · `gpt-6.2-astra`: 313 calls / \$5.51 · `gpt-6-luna`: 69 calls / \$0.02 · 46.7% Prompt Cache hit rate) |
+
+### Emergent Highlights (100% Unscripted)
+- **Day 1–8 (`Free Crossing Compact` & `Rivergate Bridge`):** Kira proposed a voluntary bridge-funding compact before a single log hit the river; Maya cast the deciding `6Y-0N` vote on Day 4 and built **Rivergate Bridge** on Day 8 with the sign *"Free crossing for everyone, both ways."*
+- **Day 3 (`First Tide Landing`):** Quinn scouted Southern Harbor Delta and built a toll-free coastal dock (*"Tie up and trade. No toll."*).
+- **Day 10–12 (`Lean Night Reserve`):** Gideon and Cora organized a voluntary community grain reserve **10 days before the Days 22–27 severe drought struck**, allowing all 20/20 agents to survive.
+- **Day 17–19 (Cross-Biome Markets):** Soren launched **Millstone Market** with posted exchange rates, while Dax hauled 45 wheat into the food-scarce Eastern Ore Highlands to found **Grain & Grit Exchange** (*"Wheat for ore and stone"*).
+- **Day 39–41 (Self-Amending Governance):** Kira & Elena passed **`Lean Night Reserve: Renew by Exception`** (`6Y-0N`) to purge stale inventory entries from Aria's daily reserve ledger.
+
+**Open-Source Episode 1 Dataset:**
+- Raw causal traces: [data/ep01_live/traces.jsonl](data/ep01_live/traces.jsonl)
+- Full 45-day 3D world snapshots: [data/ep01_live/world_timeline.json](data/ep01_live/world_timeline.json)
+- Emergent telemetry metrics: [data/ep01_live/metrics.json](data/ep01_live/metrics.json)
+- Top 12 Mind-Dive moments: [data/ep01_live/mind_dives.json](data/ep01_live/mind_dives.json)
+
+---
+
 ## Milestone 5 — Cinematic "Mind Dive" Video Renderer, Causal Trace Cards & Emergent Telemetry
 
 Any simulation run (`sim/runs/<run_id>/`) now compiles directly into broadcast-ready 16:9 YouTube documentaries, 9:16 YouTube Shorts, and high-CTR thumbnails via Remotion + Three.js:
@@ -87,8 +116,8 @@ To run a rich 20-agent multi-week civilization cleanly inside a **\$35–\$50** 
 - [x] **Commit 2 — `240×240` 6-Region Continent & GPU Instanced Flora:** Expanded playable world ~8× into 6 distinct regions (Harbor Delta, Central Basin, Golden Plains, Ore Highlands, Western Timberlands, Alpine Peaks), endless ocean horizon, camera-tracking crisp shadows, and ~1,300+ GPU-instanced props.
 - [x] **Commit 3 — Articulated 3D Agents, A* Road Network & Modular Town Architecture:** Deterministic `120×120` A* terrain/bridge pathfinding, terrain-hugging cobblestone & dirt roads, 9 multi-part architectural building types, custom wooden signposts, automatic tree clearing, and 20 articulated 3D agents.
 - [x] **Commit 4 — Free-Will Cognitive Engine & Causal Trace Logger:** Zero-forced-role Python simulation (`sim/mindworld_sim/`), fog-of-war region discovery, open-ended building/speech/trade/institution-voting tools, `traces.jsonl` causal logger, 3-tier GPT-6.2 Cognitive Router, `BudgetGuard` (`--max-usd` + `--resume`), and emergent analytics (`metrics.json` + `mind_dives.json`).
-- [x] **Commit 5 — Cinematic "Mind Dive" Video Renderer** *(this commit)*: Wired real `world_timeline.json`, `metrics.json`, and `mind_dives.json` straight into Remotion (`MindWorldEpisode`, `MindDiveShort`, `EpisodeThumbnail`), added 3D Mind-Dive beacon camera swoops, glassmorphic `PERCEIVED -> THOUGHT -> ACTION -> OUTCOME` causal trace cards, `@remotion/paths` animated Gini telemetry outro, `tools/sync_run.py`, and `tools/clean_voiceover.sh`.
-- [ ] **Commit 6 — Episode 1 Live GPT-6.2 Experiment:** Run the live GPT-6.2 civilization experiment, publish the complete raw open-source trace dataset, and release Episode 1 on [@SimulatingMinds](https://www.youtube.com/@SimulatingMinds).
+- [x] **Commit 5 — Cinematic "Mind Dive" Video Renderer:** Wired real `world_timeline.json`, `metrics.json`, and `mind_dives.json` straight into Remotion (`MindWorldEpisode`, `MindDiveShort`, `EpisodeThumbnail`), added 3D Mind-Dive beacon camera swoops, glassmorphic `PERCEIVED -> THOUGHT -> ACTION -> OUTCOME` causal trace cards, `@remotion/paths` animated Gini telemetry outro, `tools/sync_run.py`, and `tools/clean_voiceover.sh`.
+- [x] **Commit 6 — Episode 1 Live GPT-6.2 Experiment** *(this commit)*: Hardened the live GPT-6.2 engine (strict structured output schema, reasoning token budgets, calibrated 3-tier router, case-insensitive agent resolution), ran the 20-agent × 45-day live civilization (`ep01_live`, **\$7.89 total spend**, 900 traces, 0 errors, 92 structures, 3/3 enacted laws), published the complete raw open-source dataset under `data/ep01_live/`, and rendered the Episode 1 documentary + top 3 vertical Shorts for [@SimulatingMinds](https://www.youtube.com/@SimulatingMinds).
 
 ---
 

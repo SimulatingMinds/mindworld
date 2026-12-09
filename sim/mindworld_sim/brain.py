@@ -46,6 +46,7 @@ TOOLS (return strict JSON matching FreeWillDecision):
 - take_or_dispute: attempt to seize resources from target_agent_id (risks retaliation & reputation loss)
 - rest: recover
 
+Notes: `target_agent_id` accepts any nearby person's `id` or `name`. `build_structure` creates permanent 3D landmarks visible across the continent with an optional 2-line `sign_text` (e.g. "RIVERGATE BRIDGE\nFREE CROSSING").
 Always write a candid, vivid `thought` explaining WHY you chose this action."""
 
 
@@ -84,7 +85,7 @@ class OpenAICognitiveBrain:
     ) -> float:
         total = 0.0
         for _, _, _, tier, model in routed:
-            out_est = 360 if tier == "deep" else (240 if tier == "deliberate" else 160)
+            out_est = 600 if tier == "deep" else (420 if tier == "deliberate" else 280)
             total += self.budget.estimate_call_usd(
                 model=model,
                 prompt_tokens=1300,
@@ -106,6 +107,7 @@ class OpenAICognitiveBrain:
             f"PERCEIVED WORLD STATE JSON:\n{json.dumps(context, separators=(',', ':'))}"
         )
         is_reasoning = model.startswith(("gpt-6", "gpt-5", "o1", "o3", "o4"))
+        max_tok = 1600 if tier == "deep" else (1000 if tier == "deliberate" else 800)
         kwargs: dict = {
             "model": model,
             "messages": [
@@ -113,11 +115,11 @@ class OpenAICognitiveBrain:
                 {"role": "user", "content": user_msg},
             ],
             "response_format": FreeWillDecision,
-            "max_completion_tokens": 420,
+            "max_completion_tokens": max_tok,
         }
         if not is_reasoning:
             kwargs["temperature"] = 0.75
-        elif tier == "deep" and "astra" in model:
+        else:
             kwargs["reasoning_effort"] = "low"
 
         last_err: Exception | None = None
@@ -153,9 +155,13 @@ class OpenAICognitiveBrain:
                     return agent_id, parsed, tier, model, tok, cost
                 except Exception as exc:
                     last_err = exc
+                    msg = str(exc)
+                    print(f"[warn] {agent_id} ({model}) attempt {attempt + 1}: {type(exc).__name__}: {msg[:180]}")
                     # If reasoning_effort isn't supported on a model alias, drop it and retry cleanly
-                    if "reasoning_effort" in str(exc) and "reasoning_effort" in kwargs:
+                    if "reasoning_effort" in msg and "reasoning_effort" in kwargs:
                         kwargs.pop("reasoning_effort", None)
+                    elif "length" in msg.lower() or type(exc).__name__ == "LengthFinishReasonError":
+                        kwargs["max_completion_tokens"] = int(kwargs.get("max_completion_tokens", max_tok)) + 600
                     await asyncio.sleep(0.6 * (attempt + 1))
 
         fallback = FreeWillDecision(
@@ -204,6 +210,7 @@ async def probe_available_models(api_key: str | None = None) -> dict[str, str]:
         "gpt-5-mini",
         "gpt-4.1",
     ]
+    router_set = {models.routine, models.deliberate, models.deep}
     seen: set[str] = set()
     status: dict[str, str] = {}
     for m in candidates:
@@ -211,14 +218,39 @@ async def probe_available_models(api_key: str | None = None) -> dict[str, str]:
             continue
         seen.add(m)
         try:
-            await client.chat.completions.create(
-                model=m,
-                messages=[{"role": "user", "content": "ok"}],
-                max_completion_tokens=8,
-            )
-            status[m] = "OK"
+            if m in router_set:
+                req: dict = {
+                    "model": m,
+                    "messages": [
+                        {"role": "system", "content": "Return a valid FreeWillDecision JSON."},
+                        {"role": "user", "content": "Gather food in central_basin."},
+                    ],
+                    "response_format": FreeWillDecision,
+                    "max_completion_tokens": 600,
+                }
+                if m.startswith(("gpt-6", "gpt-5", "o1", "o3", "o4")):
+                    req["reasoning_effort"] = "low"
+                try:
+                    resp = await client.beta.chat.completions.parse(**req)
+                except Exception as inner_exc:
+                    if "reasoning_effort" in str(inner_exc) and "reasoning_effort" in req:
+                        req.pop("reasoning_effort", None)
+                        resp = await client.beta.chat.completions.parse(**req)
+                    else:
+                        raise
+                parsed = resp.choices[0].message.parsed
+                if parsed is None:
+                    raise RuntimeError("parsed FreeWillDecision was None")
+                status[m] = f"OK (structured parse -> tool={parsed.tool})"
+            else:
+                await client.chat.completions.create(
+                    model=m,
+                    messages=[{"role": "user", "content": "ok"}],
+                    max_completion_tokens=64,
+                )
+                status[m] = "OK"
         except Exception as exc:
-            status[m] = f"UNAVAILABLE ({type(exc).__name__}: {str(exc)[:90]})"
+            status[m] = f"UNAVAILABLE ({type(exc).__name__}: {str(exc)[:110]})"
     return status
 
 

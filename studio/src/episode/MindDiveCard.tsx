@@ -14,6 +14,12 @@ const TIER_BADGE: Record<CognitiveTier, { bg: string; color: string; label: stri
   routine: { bg: "rgba(52, 211, 153, 0.22)", color: "#6EE7B7", label: "ROUTINE" },
 };
 
+function clipText(text: string, maxLen: number): string {
+  const clean = text.replace(/\s+/g, " ").trim();
+  if (clean.length <= maxLen) return clean;
+  return clean.slice(0, maxLen - 1).trimEnd() + "…";
+}
+
 function formatActionSummary(action: { tool: string; args: Record<string, unknown> }): string {
   const tool = action.tool;
   const args = action.args || {};
@@ -43,6 +49,9 @@ export const MindDiveCard: React.FC<MindDiveCardProps> = ({
 
   const actionCall = formatActionSummary(dive.action);
   const regionLabel = dive.region.replace(/_/g, " ").toUpperCase();
+  const perceivedText = clipText(dive.perceived, 165);
+  const thoughtText = clipText(dive.thought, 210);
+  const outcomeText = clipText(dive.outcome, 190);
 
   if (layout === "vertical") {
     return (
@@ -118,7 +127,7 @@ export const MindDiveCard: React.FC<MindDiveCardProps> = ({
               01 · PRIVATE THOUGHT
             </div>
             <div style={{ fontSize: 27, fontWeight: 700, lineHeight: 1.3, marginTop: 6 }}>
-              &ldquo;{dive.thought}&rdquo;
+              &ldquo;{thoughtText}&rdquo;
             </div>
           </div>
 
@@ -165,7 +174,7 @@ export const MindDiveCard: React.FC<MindDiveCardProps> = ({
               03 · WORLD OUTCOME ({regionLabel})
             </div>
             <div style={{ fontSize: 26, fontWeight: 700, lineHeight: 1.3, marginTop: 6 }}>
-              {dive.outcome}
+              {outcomeText}
             </div>
           </div>
 
@@ -322,7 +331,7 @@ export const MindDiveCard: React.FC<MindDiveCardProps> = ({
           }}
         >
           <span style={{ color: "#94A3B8", fontWeight: 800, marginRight: 10 }}>PERCEIVED:</span>
-          {dive.perceived}
+          {perceivedText}
         </div>
 
         {/* 01 THOUGHT */}
@@ -340,7 +349,7 @@ export const MindDiveCard: React.FC<MindDiveCardProps> = ({
             01 · PRIVATE THOUGHT
           </div>
           <div style={{ fontSize: 25, fontWeight: 700, lineHeight: 1.35, marginTop: 8 }}>
-            &ldquo;{dive.thought}&rdquo;
+            &ldquo;{thoughtText}&rdquo;
           </div>
         </div>
 
@@ -387,7 +396,7 @@ export const MindDiveCard: React.FC<MindDiveCardProps> = ({
             03 · WORLD OUTCOME
           </div>
           <div style={{ fontSize: 24, fontWeight: 700, lineHeight: 1.35, marginTop: 8 }}>
-            {dive.outcome}
+            {outcomeText}
           </div>
         </div>
 

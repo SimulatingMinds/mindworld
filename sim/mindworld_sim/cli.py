@@ -14,8 +14,11 @@ from mindworld_sim.engine import run_mindworld
 
 
 def main() -> None:
-    repo_root = Path(__file__).resolve().parent.parent.parent
-    load_dotenv(repo_root / ".env")
+    sim_dir = Path(__file__).resolve().parent.parent
+    repo_root = sim_dir.parent
+    for env_path in (sim_dir / ".env", repo_root / ".env", repo_root.parent / ".env"):
+        if env_path.exists():
+            load_dotenv(env_path, override=False)
 
     parser = argparse.ArgumentParser(
         prog="mindworld_sim",

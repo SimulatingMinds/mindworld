@@ -1,0 +1,777 @@
+{
+  "run_id": "ep01_live",
+  "mode": "openai",
+  "preset": "full",
+  "days_completed": 45,
+  "total_traces": 900,
+  "total_spend_usd": 7.892294,
+  "final_alive": 20,
+  "total_structures": 92,
+  "total_roads": 52,
+  "institutions_proposed": 3,
+  "institutions_enacted": 3,
+  "regions_discovered": {
+    "central_basin": 1,
+    "harbor_delta": 1,
+    "alpine_peaks": 1,
+    "ore_highlands": 1,
+    "golden_plains": 3,
+    "western_timberlands": 5
+  },
+  "final_gini": 0.3769,
+  "top_influencers": [
+    {
+      "agent": "Rhea",
+      "social_actions": 42
+    },
+    {
+      "agent": "Hugo",
+      "social_actions": 41
+    },
+    {
+      "agent": "Gideon",
+      "social_actions": 39
+    },
+    {
+      "agent": "Kira",
+      "social_actions": 34
+    },
+    {
+      "agent": "Elena",
+      "social_actions": 34
+    },
+    {
+      "agent": "Tessa",
+      "social_actions": 29
+    }
+  ],
+  "router_breakdown": {
+    "deliberate:gpt-6.2-sol": {
+      "calls": 518,
+      "usd": 2.369782
+    },
+    "deep:gpt-6.2-astra": {
+      "calls": 313,
+      "usd": 5.505379
+    },
+    "routine:gpt-6-luna": {
+      "calls": 69,
+      "usd": 0.017171
+    }
+  },
+  "division_of_labor": [
+    {
+      "agent": "Aria",
+      "dominant_behavior": "speak",
+      "dominant_share": 0.556,
+      "entropy_bits": 1.577,
+      "actions": {
+        "speak": 25,
+        "vote_institution": 3,
+        "propose_institution": 1,
+        "trade_offer": 2,
+        "gather": 14
+      }
+    },
+    {
+      "agent": "Bram",
+      "dominant_behavior": "speak",
+      "dominant_share": 0.378,
+      "entropy_bits": 2.035,
+      "actions": {
+        "explore_move": 10,
+        "gather": 10,
+        "build_structure": 7,
+        "trade_offer": 1,
+        "speak": 17
+      }
+    },
+    {
+      "agent": "Cora",
+      "dominant_behavior": "speak",
+      "dominant_share": 0.511,
+      "entropy_bits": 2.046,
+      "actions": {
+        "gather": 8,
+        "build_structure": 6,
+        "speak": 23,
+        "vote_institution": 3,
+        "explore_move": 3,
+        "trade_offer": 2
+      }
+    },
+    {
+      "agent": "Dax",
+      "dominant_behavior": "trade_offer",
+      "dominant_share": 0.622,
+      "entropy_bits": 1.541,
+      "actions": {
+        "gather": 6,
+        "build_structure": 4,
+        "trade_offer": 28,
+        "explore_move": 7
+      }
+    },
+    {
+      "agent": "Elena",
+      "dominant_behavior": "speak",
+      "dominant_share": 0.622,
+      "entropy_bits": 1.748,
+      "actions": {
+        "gather": 3,
+        "build_structure": 5,
+        "speak": 28,
+        "trade_offer": 6,
+        "vote_institution": 2,
+        "explore_move": 1
+      }
+    },
+    {
+      "agent": "Finn",
+      "dominant_behavior": "gather",
+      "dominant_share": 0.333,
+      "entropy_bits": 1.953,
+      "actions": {
+        "explore_move": 9,
+        "gather": 15,
+        "speak": 8,
+        "trade_offer": 13
+      }
+    },
+    {
+      "agent": "Gideon",
+      "dominant_behavior": "speak",
+      "dominant_share": 0.733,
+      "entropy_bits": 1.385,
+      "actions": {
+        "gather": 2,
+        "build_structure": 3,
+        "speak": 33,
+        "vote_institution": 1,
+        "trade_offer": 5,
+        "propose_institution": 1
+      }
+    },
+    {
+      "agent": "Hugo",
+      "dominant_behavior": "trade_offer",
+      "dominant_share": 0.578,
+      "entropy_bits": 1.429,
+      "actions": {
+        "gather": 1,
+        "build_structure": 2,
+        "speak": 15,
+        "trade_offer": 26,
+        "vote_institution": 1
+      }
+    },
+    {
+      "agent": "Jude",
+      "dominant_behavior": "gather",
+      "dominant_share": 0.578,
+      "entropy_bits": 1.65,
+      "actions": {
+        "explore_move": 7,
+        "gather": 26,
+        "build_structure": 6,
+        "speak": 6
+      }
+    },
+    {
+      "agent": "Kira",
+      "dominant_behavior": "speak",
+      "dominant_share": 0.689,
+      "entropy_bits": 1.42,
+      "actions": {
+        "propose_institution": 2,
+        "speak": 31,
+        "gather": 7,
+        "build_structure": 4,
+        "trade_offer": 1
+      }
+    },
+    {
+      "agent": "Liam",
+      "dominant_behavior": "speak",
+      "dominant_share": 0.489,
+      "entropy_bits": 1.915,
+      "actions": {
+        "gather": 10,
+        "build_structure": 4,
+        "speak": 22,
+        "vote_institution": 2,
+        "trade_offer": 7
+      }
+    },
+    {
+      "agent": "Maya",
+      "dominant_behavior": "speak",
+      "dominant_share": 0.467,
+      "entropy_bits": 1.847,
+      "actions": {
+        "gather": 12,
+        "build_structure": 8,
+        "speak": 21,
+        "vote_institution": 3,
+        "trade_offer": 1
+      }
+    },
+    {
+      "agent": "Niko",
+      "dominant_behavior": "gather",
+      "dominant_share": 0.644,
+      "entropy_bits": 1.471,
+      "actions": {
+        "gather": 29,
+        "build_structure": 11,
+        "vote_institution": 1,
+        "speak": 1,
+        "trade_offer": 1,
+        "explore_move": 2
+      }
+    },
+    {
+      "agent": "Orla",
+      "dominant_behavior": "speak",
+      "dominant_share": 0.378,
+      "entropy_bits": 2.104,
+      "actions": {
+        "gather": 11,
+        "build_structure": 9,
+        "speak": 17,
+        "vote_institution": 3,
+        "trade_offer": 5
+      }
+    },
+    {
+      "agent": "Quinn",
+      "dominant_behavior": "gather",
+      "dominant_share": 0.333,
+      "entropy_bits": 2.375,
+      "actions": {
+        "explore_move": 9,
+        "gather": 15,
+        "build_structure": 6,
+        "vote_institution": 2,
+        "trade_offer": 5,
+        "speak": 8
+      }
+    },
+    {
+      "agent": "Rhea",
+      "dominant_behavior": "speak",
+      "dominant_share": 0.889,
+      "entropy_bits": 0.717,
+      "actions": {
+        "speak": 40,
+        "gather": 1,
+        "build_structure": 1,
+        "vote_institution": 1,
+        "trade_offer": 2
+      }
+    },
+    {
+      "agent": "Soren",
+      "dominant_behavior": "trade_offer",
+      "dominant_share": 0.4,
+      "entropy_bits": 2.091,
+      "actions": {
+        "gather": 7,
+        "build_structure": 6,
+        "trade_offer": 18,
+        "speak": 11,
+        "explore_move": 3
+      }
+    },
+    {
+      "agent": "Tessa",
+      "dominant_behavior": "speak",
+      "dominant_share": 0.6,
+      "entropy_bits": 1.624,
+      "actions": {
+        "explore_move": 7,
+        "speak": 27,
+        "trade_offer": 2,
+        "gather": 8,
+        "vote_institution": 1
+      }
+    },
+    {
+      "agent": "Vance",
+      "dominant_behavior": "gather",
+      "dominant_share": 0.556,
+      "entropy_bits": 1.658,
+      "actions": {
+        "explore_move": 5,
+        "gather": 25,
+        "build_structure": 5,
+        "trade_offer": 10
+      }
+    },
+    {
+      "agent": "Yara",
+      "dominant_behavior": "gather",
+      "dominant_share": 0.356,
+      "entropy_bits": 2.057,
+      "actions": {
+        "explore_move": 8,
+        "gather": 16,
+        "build_structure": 11,
+        "trade_offer": 9,
+        "speak": 1
+      }
+    }
+  ],
+  "daily": [
+    {
+      "day": 1,
+      "alive": 20,
+      "structures": 0,
+      "roads": 0,
+      "institutions": 1,
+      "gini": 0.0612,
+      "shock_event": "none",
+      "cumulative_spend_usd": 0.052276
+    },
+    {
+      "day": 2,
+      "alive": 20,
+      "structures": 10,
+      "roads": 9,
+      "institutions": 1,
+      "gini": 0.1874,
+      "shock_event": "none",
+      "cumulative_spend_usd": 0.277961
+    },
+    {
+      "day": 3,
+      "alive": 20,
+      "structures": 15,
+      "roads": 13,
+      "institutions": 1,
+      "gini": 0.1683,
+      "shock_event": "none",
+      "cumulative_spend_usd": 0.548952
+    },
+    {
+      "day": 4,
+      "alive": 20,
+      "structures": 15,
+      "roads": 13,
+      "institutions": 1,
+      "gini": 0.1728,
+      "shock_event": "none",
+      "cumulative_spend_usd": 0.865724
+    },
+    {
+      "day": 5,
+      "alive": 20,
+      "structures": 16,
+      "roads": 14,
+      "institutions": 1,
+      "gini": 0.2139,
+      "shock_event": "none",
+      "cumulative_spend_usd": 0.952963
+    },
+    {
+      "day": 6,
+      "alive": 20,
+      "structures": 16,
+      "roads": 14,
+      "institutions": 1,
+      "gini": 0.2623,
+      "shock_event": "none",
+      "cumulative_spend_usd": 1.040748
+    },
+    {
+      "day": 7,
+      "alive": 20,
+      "structures": 18,
+      "roads": 16,
+      "institutions": 1,
+      "gini": 0.2477,
+      "shock_event": "none",
+      "cumulative_spend_usd": 1.118163
+    },
+    {
+      "day": 8,
+      "alive": 20,
+      "structures": 21,
+      "roads": 19,
+      "institutions": 1,
+      "gini": 0.2812,
+      "shock_event": "none",
+      "cumulative_spend_usd": 1.19768
+    },
+    {
+      "day": 9,
+      "alive": 20,
+      "structures": 23,
+      "roads": 21,
+      "institutions": 1,
+      "gini": 0.2994,
+      "shock_event": "none",
+      "cumulative_spend_usd": 1.281062
+    },
+    {
+      "day": 10,
+      "alive": 20,
+      "structures": 25,
+      "roads": 22,
+      "institutions": 2,
+      "gini": 0.2568,
+      "shock_event": "none",
+      "cumulative_spend_usd": 1.621182
+    },
+    {
+      "day": 11,
+      "alive": 20,
+      "structures": 27,
+      "roads": 23,
+      "institutions": 2,
+      "gini": 0.287,
+      "shock_event": "none",
+      "cumulative_spend_usd": 1.969762
+    },
+    {
+      "day": 12,
+      "alive": 20,
+      "structures": 33,
+      "roads": 25,
+      "institutions": 2,
+      "gini": 0.3096,
+      "shock_event": "none",
+      "cumulative_spend_usd": 2.270167
+    },
+    {
+      "day": 13,
+      "alive": 20,
+      "structures": 35,
+      "roads": 27,
+      "institutions": 2,
+      "gini": 0.288,
+      "shock_event": "none",
+      "cumulative_spend_usd": 2.332973
+    },
+    {
+      "day": 14,
+      "alive": 20,
+      "structures": 38,
+      "roads": 27,
+      "institutions": 2,
+      "gini": 0.2877,
+      "shock_event": "none",
+      "cumulative_spend_usd": 2.417498
+    },
+    {
+      "day": 15,
+      "alive": 20,
+      "structures": 40,
+      "roads": 28,
+      "institutions": 2,
+      "gini": 0.3016,
+      "shock_event": "none",
+      "cumulative_spend_usd": 2.500456
+    },
+    {
+      "day": 16,
+      "alive": 20,
+      "structures": 41,
+      "roads": 28,
+      "institutions": 2,
+      "gini": 0.3113,
+      "shock_event": "none",
+      "cumulative_spend_usd": 2.586314
+    },
+    {
+      "day": 17,
+      "alive": 20,
+      "structures": 44,
+      "roads": 29,
+      "institutions": 2,
+      "gini": 0.3349,
+      "shock_event": "none",
+      "cumulative_spend_usd": 2.660418
+    },
+    {
+      "day": 18,
+      "alive": 20,
+      "structures": 46,
+      "roads": 30,
+      "institutions": 2,
+      "gini": 0.3343,
+      "shock_event": "none",
+      "cumulative_spend_usd": 2.748841
+    },
+    {
+      "day": 19,
+      "alive": 20,
+      "structures": 48,
+      "roads": 31,
+      "institutions": 2,
+      "gini": 0.3393,
+      "shock_event": "none",
+      "cumulative_spend_usd": 2.82574
+    },
+    {
+      "day": 20,
+      "alive": 20,
+      "structures": 49,
+      "roads": 31,
+      "institutions": 2,
+      "gini": 0.3332,
+      "shock_event": "none",
+      "cumulative_spend_usd": 3.182988
+    },
+    {
+      "day": 21,
+      "alive": 20,
+      "structures": 51,
+      "roads": 32,
+      "institutions": 2,
+      "gini": 0.3285,
+      "shock_event": "none",
+      "cumulative_spend_usd": 3.267961
+    },
+    {
+      "day": 22,
+      "alive": 20,
+      "structures": 53,
+      "roads": 32,
+      "institutions": 2,
+      "gini": 0.3319,
+      "shock_event": "drought",
+      "cumulative_spend_usd": 3.620081
+    },
+    {
+      "day": 23,
+      "alive": 20,
+      "structures": 55,
+      "roads": 33,
+      "institutions": 2,
+      "gini": 0.3216,
+      "shock_event": "drought",
+      "cumulative_spend_usd": 3.961251
+    },
+    {
+      "day": 24,
+      "alive": 20,
+      "structures": 57,
+      "roads": 35,
+      "institutions": 2,
+      "gini": 0.3381,
+      "shock_event": "drought",
+      "cumulative_spend_usd": 4.326699
+    },
+    {
+      "day": 25,
+      "alive": 20,
+      "structures": 60,
+      "roads": 36,
+      "institutions": 2,
+      "gini": 0.3445,
+      "shock_event": "drought",
+      "cumulative_spend_usd": 4.704283
+    },
+    {
+      "day": 26,
+      "alive": 20,
+      "structures": 61,
+      "roads": 37,
+      "institutions": 2,
+      "gini": 0.3413,
+      "shock_event": "drought",
+      "cumulative_spend_usd": 5.079587
+    },
+    {
+      "day": 27,
+      "alive": 20,
+      "structures": 61,
+      "roads": 37,
+      "institutions": 2,
+      "gini": 0.3401,
+      "shock_event": "drought",
+      "cumulative_spend_usd": 5.436369
+    },
+    {
+      "day": 28,
+      "alive": 20,
+      "structures": 64,
+      "roads": 38,
+      "institutions": 2,
+      "gini": 0.3217,
+      "shock_event": "none",
+      "cumulative_spend_usd": 5.535531
+    },
+    {
+      "day": 29,
+      "alive": 20,
+      "structures": 68,
+      "roads": 40,
+      "institutions": 2,
+      "gini": 0.3243,
+      "shock_event": "none",
+      "cumulative_spend_usd": 5.619162
+    },
+    {
+      "day": 30,
+      "alive": 20,
+      "structures": 69,
+      "roads": 41,
+      "institutions": 2,
+      "gini": 0.3281,
+      "shock_event": "none",
+      "cumulative_spend_usd": 5.983074
+    },
+    {
+      "day": 31,
+      "alive": 20,
+      "structures": 70,
+      "roads": 42,
+      "institutions": 2,
+      "gini": 0.3265,
+      "shock_event": "none",
+      "cumulative_spend_usd": 6.06324
+    },
+    {
+      "day": 32,
+      "alive": 20,
+      "structures": 72,
+      "roads": 43,
+      "institutions": 2,
+      "gini": 0.3294,
+      "shock_event": "none",
+      "cumulative_spend_usd": 6.175531
+    },
+    {
+      "day": 33,
+      "alive": 20,
+      "structures": 75,
+      "roads": 45,
+      "institutions": 2,
+      "gini": 0.3402,
+      "shock_event": "none",
+      "cumulative_spend_usd": 6.260813
+    },
+    {
+      "day": 34,
+      "alive": 20,
+      "structures": 76,
+      "roads": 46,
+      "institutions": 2,
+      "gini": 0.3491,
+      "shock_event": "none",
+      "cumulative_spend_usd": 6.35793
+    },
+    {
+      "day": 35,
+      "alive": 20,
+      "structures": 78,
+      "roads": 46,
+      "institutions": 2,
+      "gini": 0.346,
+      "shock_event": "none",
+      "cumulative_spend_usd": 6.4397
+    },
+    {
+      "day": 36,
+      "alive": 20,
+      "structures": 80,
+      "roads": 47,
+      "institutions": 2,
+      "gini": 0.3466,
+      "shock_event": "none",
+      "cumulative_spend_usd": 6.53317
+    },
+    {
+      "day": 37,
+      "alive": 20,
+      "structures": 80,
+      "roads": 47,
+      "institutions": 2,
+      "gini": 0.3434,
+      "shock_event": "none",
+      "cumulative_spend_usd": 6.611567
+    },
+    {
+      "day": 38,
+      "alive": 20,
+      "structures": 81,
+      "roads": 47,
+      "institutions": 2,
+      "gini": 0.3469,
+      "shock_event": "none",
+      "cumulative_spend_usd": 6.688678
+    },
+    {
+      "day": 39,
+      "alive": 20,
+      "structures": 84,
+      "roads": 48,
+      "institutions": 3,
+      "gini": 0.3518,
+      "shock_event": "none",
+      "cumulative_spend_usd": 6.7815
+    },
+    {
+      "day": 40,
+      "alive": 20,
+      "structures": 84,
+      "roads": 48,
+      "institutions": 3,
+      "gini": 0.3538,
+      "shock_event": "none",
+      "cumulative_spend_usd": 7.176108
+    },
+    {
+      "day": 41,
+      "alive": 20,
+      "structures": 87,
+      "roads": 49,
+      "institutions": 3,
+      "gini": 0.3669,
+      "shock_event": "none",
+      "cumulative_spend_usd": 7.519765
+    },
+    {
+      "day": 42,
+      "alive": 20,
+      "structures": 87,
+      "roads": 49,
+      "institutions": 3,
+      "gini": 0.3742,
+      "shock_event": "none",
+      "cumulative_spend_usd": 7.618009
+    },
+    {
+      "day": 43,
+      "alive": 20,
+      "structures": 87,
+      "roads": 49,
+      "institutions": 3,
+      "gini": 0.3709,
+      "shock_event": "none",
+      "cumulative_spend_usd": 7.705707
+    },
+    {
+      "day": 44,
+      "alive": 20,
+      "structures": 91,
+      "roads": 52,
+      "institutions": 3,
+      "gini": 0.3748,
+      "shock_event": "none",
+      "cumulative_spend_usd": 7.79487
+    },
+    {
+      "day": 45,
+      "alive": 20,
+      "structures": 92,
+      "roads": 52,
+      "institutions": 3,
+      "gini": 0.3769,
+      "shock_event": "none",
+      "cumulative_spend_usd": 7.892294
+    }
+  ]
+}

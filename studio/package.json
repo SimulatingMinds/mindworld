@@ -10,7 +10,7 @@
     "render:town": "remotion render TownLifeFlyover out/town_life.mp4",
     "render:flyover": "remotion render GenesisFlyover out/continent_flyover.mp4",
     "still:episode-dive": "remotion still MindWorldEpisode ../docs/previews/episode_mind_dive.png --frame=219",
-    "still:episode-telemetry": "remotion still MindWorldEpisode ../docs/previews/episode_telemetry.png --frame=1375",
+    "still:episode-telemetry": "remotion still MindWorldEpisode ../docs/previews/episode_telemetry.png --frame=2095",
     "still:thumb": "remotion still EpisodeThumbnail ../docs/previews/episode_thumbnail.png",
     "still:short-dive": "remotion still MindDiveShort ../docs/previews/short_mind_dive.png --frame=240",
     "still:town-golden": "remotion still StillTownGolden ../docs/previews/town_golden_hour.png",

@@ -53,18 +53,22 @@ class CognitiveRouter:
         stone = int(self_state.get("stone", 0))
         food = int(self_state.get("food", 0))
 
-        # Tier 3 (Deep — gpt-6.2-astra): laws/institutions, major shocks, periodic evening reflections,
+        # Tier 3 (Deep — gpt-6.2-astra): laws/institutions, peak crisis decisions, milestone reflections,
         # or founding major landmarks (bridge / town hall / dock)
-        if pending_votes or shock != "none":
+        if pending_votes:
             return "deep", self.models.deep
-        if phase == "evening" and day % 5 == 0:
+        if shock != "none" and (food <= 5 or day % 2 == 0 or phase == "evening"):
             return "deep", self.models.deep
-        if wood >= 6 and stone >= 4:
+        if phase == "evening" and day % 10 == 0:
+            return "deep", self.models.deep
+        if wood >= 6 and stone >= 4 and day % 2 == 0:
             return "deep", self.models.deep
 
-        # Tier 2 (Deliberate — gpt-6.2-sol): social interactions, building, scarcity tension
-        if len(nearby_agents) >= 2 or food <= 2 or wood >= 4 or (heard_messages and day <= 2):
+        # Tier 2 (Deliberate — gpt-6.2-sol): social days, building readiness, drought tension, or low food
+        if shock != "none" or food <= 3 or wood >= 4:
+            return "deliberate", self.models.deliberate
+        if len(nearby_agents) >= 2 and (day == 1 or day % 3 == 0):
             return "deliberate", self.models.deliberate
 
-        # Tier 1 (Routine — gpt-6-luna): calm gathering & navigation
+        # Tier 1 (Routine — gpt-6-luna): calm gathering, exploration & routine navigation
         return "routine", self.models.routine
