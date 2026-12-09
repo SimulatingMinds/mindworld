@@ -2,8 +2,10 @@ import React from "react";
 import { Composition, Still } from "remotion";
 import {
   GenesisFlyover,
+  StillContinentOverview,
   StillGoldenHour,
-  StillRiverCloseup,
+  StillHarborDelta,
+  StillOreHighlands,
   StillTwilight,
 } from "./compositions/GenesisFlyover";
 
@@ -13,8 +15,14 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="GenesisFlyover"
         component={GenesisFlyover}
-        durationInFrames={300}
+        durationInFrames={360}
         fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="StillContinentOverview"
+        component={StillContinentOverview}
         width={1920}
         height={1080}
       />
@@ -25,8 +33,14 @@ export const RemotionRoot: React.FC = () => {
         height={1080}
       />
       <Still
-        id="StillRiverCloseup"
-        component={StillRiverCloseup}
+        id="StillHarborDelta"
+        component={StillHarborDelta}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="StillOreHighlands"
+        component={StillOreHighlands}
         width={1920}
         height={1080}
       />

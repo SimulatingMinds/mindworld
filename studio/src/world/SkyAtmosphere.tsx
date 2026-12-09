@@ -24,17 +24,17 @@ export interface AtmosphereTheme {
 
 export const ATMOSPHERE_THEMES: Record<TimeOfDayPreset, AtmosphereTheme> = {
   golden_hour: {
-    sunDir: [-36, 18, 8],
+    sunDir: [-55, 30, 14],
     sunColor: "#FFD08A",
-    sunIntensity: 2.75,
+    sunIntensity: 2.7,
     hemiSky: "#A5D8FF",
     hemiGround: "#6B573D",
     hemiIntensity: 0.96,
     zenithColor: "#1D4E89",
     horizonColor: "#F6B882",
-    fogColor: "#D9A984",
-    fogNear: 50,
-    fogFar: 140,
+    fogColor: "#D8AE8D",
+    fogNear: 125,
+    fogFar: 410,
     waterShallow: "#34D3C2",
     waterDeep: "#14597A",
     cloudTint: "#FFF7ED",
@@ -42,7 +42,7 @@ export const ATMOSPHERE_THEMES: Record<TimeOfDayPreset, AtmosphereTheme> = {
     starOpacity: 0.0,
   },
   midday: {
-    sunDir: [22, 34, 18],
+    sunDir: [34, 58, 26],
     sunColor: "#FFFDF5",
     sunIntensity: 2.45,
     hemiSky: "#BAE6FD",
@@ -51,8 +51,8 @@ export const ATMOSPHERE_THEMES: Record<TimeOfDayPreset, AtmosphereTheme> = {
     zenithColor: "#1E6BB8",
     horizonColor: "#BFE4F8",
     fogColor: "#B7DEF2",
-    fogNear: 52,
-    fogFar: 145,
+    fogNear: 135,
+    fogFar: 440,
     waterShallow: "#2DD4BF",
     waterDeep: "#0E5A7A",
     cloudTint: "#FFFFFF",
@@ -60,7 +60,7 @@ export const ATMOSPHERE_THEMES: Record<TimeOfDayPreset, AtmosphereTheme> = {
     starOpacity: 0.0,
   },
   twilight: {
-    sunDir: [-30, 15, 6],
+    sunDir: [-46, 26, 12],
     sunColor: "#93C5FD",
     sunIntensity: 1.85,
     hemiSky: "#4B86E8",
@@ -69,8 +69,8 @@ export const ATMOSPHERE_THEMES: Record<TimeOfDayPreset, AtmosphereTheme> = {
     zenithColor: "#081024",
     horizonColor: "#2C4575",
     fogColor: "#1A2B4C",
-    fogNear: 46,
-    fogFar: 130,
+    fogNear: 115,
+    fogFar: 370,
     waterShallow: "#2285A6",
     waterDeep: "#0D2D52",
     cloudTint: "#5B6D88",
@@ -105,21 +105,17 @@ const SKY_FRAGMENT_SHADER = /* glsl */ `
   void main() {
     vec3 d = normalize(vDir);
     float h = clamp(d.y, 0.0, 1.0);
-    // Smooth Rayleigh sky gradient
-    vec3 sky = mix(uHorizon, uZenith, pow(h, 0.52));
+    vec3 sky = mix(uHorizon, uZenith, pow(h, 0.5));
 
-    // Warm horizon haze band
-    float horizonBand = exp(-abs(d.y) * 9.0);
-    sky = mix(sky, uHorizon * 1.12, horizonBand * 0.35);
+    float horizonBand = exp(-abs(d.y) * 8.5);
+    sky = mix(sky, uHorizon * 1.12, horizonBand * 0.36);
 
-    // Mie scattering glow + solar/lunar disc
     vec3 sunD = normalize(uSunDir);
     float sunDot = max(dot(d, sunD), 0.0);
     float halo = pow(sunDot, 10.0) * 0.38 + pow(sunDot, 72.0) * 0.55;
     float disc = smoothstep(0.9965, 0.9992, sunDot);
     sky += uSunColor * halo + mix(uSunColor, vec3(1.0), 0.5) * disc * 1.6;
 
-    // Crisp pinpoint procedural stars during twilight
     if (uStarOpacity > 0.01 && d.y > 0.05) {
       vec3 g = d * 210.0;
       vec3 cell = floor(g);
@@ -133,21 +129,31 @@ const SKY_FRAGMENT_SHADER = /* glsl */ `
   }
 `;
 
+// 12 volumetric-style clouds distributed high across the 240x240 continent sky
 const CLOUDS: { x: number; y: number; z: number; scale: number; speed: number }[] = [
-  { x: -18, y: 16.5, z: -34, scale: 3.6, speed: 0.03 },
-  { x: 10, y: 18.2, z: -38, scale: 4.3, speed: 0.025 },
-  { x: -30, y: 15.8, z: -18, scale: 3.1, speed: 0.035 },
-  { x: 24, y: 17.5, z: -26, scale: 3.5, speed: 0.028 },
-  { x: -4, y: 19.8, z: -46, scale: 4.8, speed: 0.02 },
-  { x: 30, y: 16.5, z: 6, scale: 3.0, speed: 0.032 },
+  { x: -92, y: 46, z: -98, scale: 8.6, speed: 0.05 },
+  { x: -24, y: 52, z: -115, scale: 10.2, speed: 0.045 },
+  { x: 48, y: 49, z: -102, scale: 9.0, speed: 0.052 },
+  { x: 108, y: 45, z: -80, scale: 7.8, speed: 0.048 },
+  { x: -104, y: 44, z: -36, scale: 7.4, speed: 0.06 },
+  { x: -46, y: 54, z: -58, scale: 8.8, speed: 0.042 },
+  { x: 34, y: 55, z: -50, scale: 9.4, speed: 0.046 },
+  { x: 98, y: 47, z: -18, scale: 7.8, speed: 0.054 },
+  { x: -82, y: 46, z: 26, scale: 7.8, speed: 0.055 },
+  { x: 64, y: 46, z: 42, scale: 7.6, speed: 0.058 },
+  { x: -52, y: 45, z: 82, scale: 7.6, speed: 0.052 },
+  { x: 96, y: 44, z: 84, scale: 7.2, speed: 0.062 },
 ];
 
 const BIRDS: { radius: number; y: number; speed: number; phase: number; cx: number; cz: number }[] = [
-  { radius: 9.5, y: 10.5, speed: 0.024, phase: 0.0, cx: -2, cz: 2 },
-  { radius: 10.8, y: 11.2, speed: 0.022, phase: 0.55, cx: -1, cz: 3 },
-  { radius: 8.6, y: 9.8, speed: 0.026, phase: 1.2, cx: 0, cz: 1 },
-  { radius: 12.2, y: 12.4, speed: 0.019, phase: 3.4, cx: 4, cz: -5 },
-  { radius: 11.4, y: 11.8, speed: 0.021, phase: 3.9, cx: 5, cz: -4 },
+  // Flock 1 over Central River Basin
+  { radius: 14, y: 14, speed: 0.022, phase: 0.0, cx: -2, cz: 4 },
+  { radius: 15.5, y: 15, speed: 0.02, phase: 0.55, cx: 0, cz: 5 },
+  { radius: 12.5, y: 13.5, speed: 0.024, phase: 1.2, cx: 2, cz: 2 },
+  // Flock 2 over Southern Harbor Delta
+  { radius: 18, y: 12.5, speed: 0.019, phase: 2.1, cx: 6, cz: 68 },
+  { radius: 16.5, y: 13.4, speed: 0.021, phase: 2.7, cx: 8, cz: 70 },
+  { radius: 19.5, y: 14.0, speed: 0.018, phase: 3.3, cx: 4, cz: 66 },
 ];
 
 interface SkyAtmosphereProps {
@@ -175,9 +181,9 @@ export const SkyAtmosphere: React.FC<SkyAtmosphereProps> = ({ frame, theme }) =>
 
   return (
     <group>
-      {/* Atmospheric Sky Dome */}
+      {/* Massive Atmospheric Sky Dome */}
       <mesh>
-        <sphereGeometry args={[185, 32, 20]} />
+        <sphereGeometry args={[560, 36, 24]} />
         <shaderMaterial
           vertexShader={SKY_VERTEX_SHADER}
           fragmentShader={SKY_FRAGMENT_SHADER}
@@ -187,11 +193,15 @@ export const SkyAtmosphere: React.FC<SkyAtmosphereProps> = ({ frame, theme }) =>
         />
       </mesh>
 
-      {/* Drifting Multi-Puff Volumetric-Style Clouds */}
+      {/* Drifting Multi-Puff Clouds Across the Continent */}
       {CLOUDS.map((c, idx) => {
-        const driftX = ((c.x + frame * c.speed + 55) % 110) - 55;
+        const driftX = ((c.x + frame * c.speed + 160) % 320) - 160;
         return (
-          <group key={`cloud-${idx}`} position={[driftX, c.y, c.z]} scale={[c.scale, c.scale * 0.52, c.scale * 0.72]}>
+          <group
+            key={`cloud-${idx}`}
+            position={[driftX, c.y, c.z]}
+            scale={[c.scale, c.scale * 0.44, c.scale * 0.68]}
+          >
             <mesh position={[0, 0.25, 0]}>
               <dodecahedronGeometry args={[1.15, 1]} />
               <meshStandardMaterial
@@ -203,18 +213,18 @@ export const SkyAtmosphere: React.FC<SkyAtmosphereProps> = ({ frame, theme }) =>
                 opacity={0.86}
               />
             </mesh>
-            <mesh position={[-1.05, 0.0, 0.15]} scale={[0.82, 0.75, 0.8]}>
+            <mesh position={[-1.05, 0.0, 0.15]} scale={[0.84, 0.74, 0.8]}>
               <dodecahedronGeometry args={[1.0, 1]} />
               <meshStandardMaterial
                 color={theme.cloudTint}
                 emissive={theme.cloudRim}
-                emissiveIntensity={0.26}
+                emissiveIntensity={0.25}
                 roughness={1.0}
                 transparent
                 opacity={0.84}
               />
             </mesh>
-            <mesh position={[1.1, -0.05, -0.1]} scale={[0.88, 0.72, 0.82]}>
+            <mesh position={[1.12, -0.05, -0.1]} scale={[0.9, 0.72, 0.82]}>
               <dodecahedronGeometry args={[1.0, 1]} />
               <meshStandardMaterial
                 color={theme.cloudTint}
@@ -229,21 +239,21 @@ export const SkyAtmosphere: React.FC<SkyAtmosphereProps> = ({ frame, theme }) =>
         );
       })}
 
-      {/* Graceful Circling Birds Above the Valley */}
+      {/* Circling Bird Flocks */}
       {BIRDS.map((b, i) => {
         const ang = b.phase + frame * b.speed;
         const bx = b.cx + Math.cos(ang) * b.radius;
         const bz = b.cz + Math.sin(ang) * b.radius;
-        const by = b.y + Math.sin(frame * 0.06 + i * 1.4) * 0.45;
+        const by = b.y + Math.sin(frame * 0.06 + i * 1.4) * 0.5;
         const flap = Math.sin(frame * 0.35 + i * 2.1) * 0.42;
         return (
           <group key={`bird-${i}`} position={[bx, by, bz]} rotation={[0, -ang, 0]}>
-            <mesh position={[-0.22, 0, 0]} rotation={[0, 0, flap]}>
-              <boxGeometry args={[0.45, 0.03, 0.12]} />
+            <mesh position={[-0.28, 0, 0]} rotation={[0, 0, flap]}>
+              <boxGeometry args={[0.56, 0.04, 0.15]} />
               <meshStandardMaterial color="#1E293B" />
             </mesh>
-            <mesh position={[0.22, 0, 0]} rotation={[0, 0, -flap]}>
-              <boxGeometry args={[0.45, 0.03, 0.12]} />
+            <mesh position={[0.28, 0, 0]} rotation={[0, 0, -flap]}>
+              <boxGeometry args={[0.56, 0.04, 0.15]} />
               <meshStandardMaterial color="#1E293B" />
             </mesh>
           </group>

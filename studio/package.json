@@ -1,13 +1,15 @@
 {
   "name": "mindworld-studio",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "scripts": {
     "dev": "remotion studio",
     "typecheck": "tsc --noEmit",
-    "render:flyover": "remotion render GenesisFlyover out/genesis_flyover.mp4",
+    "render:flyover": "remotion render GenesisFlyover out/continent_flyover.mp4",
+    "still:overview": "remotion still StillContinentOverview ../docs/previews/continent_overview.png",
     "still:golden": "remotion still StillGoldenHour ../docs/previews/golden_hour.png",
-    "still:river": "remotion still StillRiverCloseup ../docs/previews/river_closeup.png",
+    "still:harbor": "remotion still StillHarborDelta ../docs/previews/harbor_delta.png",
+    "still:highlands": "remotion still StillOreHighlands ../docs/previews/ore_highlands.png",
     "still:twilight": "remotion still StillTwilight ../docs/previews/twilight.png"
   },
   "dependencies": {
@@ -16,7 +18,6 @@
     "@remotion/three": "4.0.549",
     "react": "18.3.1",
     "react-dom": "18.3.1",
-    "remotion": "4.0.549",
     "three": "0.169.0"
   },
   "devDependencies": {

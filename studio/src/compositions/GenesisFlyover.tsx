@@ -12,10 +12,14 @@ const GL_CONFIG = {
 };
 
 interface ValleyHudBadgeProps {
+  title?: string;
   subtitle: string;
 }
 
-const ValleyHudBadge: React.FC<ValleyHudBadgeProps> = ({ subtitle }) => (
+const ValleyHudBadge: React.FC<ValleyHudBadgeProps> = ({
+  title = "MINDWORLD · 240×240 CONTINENT",
+  subtitle,
+}) => (
   <div
     style={{
       position: "absolute",
@@ -24,8 +28,8 @@ const ValleyHudBadge: React.FC<ValleyHudBadgeProps> = ({ subtitle }) => (
       display: "flex",
       alignItems: "center",
       gap: 16,
-      background: "rgba(11, 15, 25, 0.72)",
-      border: "1px solid rgba(56, 189, 248, 0.35)",
+      background: "rgba(11, 15, 25, 0.76)",
+      border: "1px solid rgba(56, 189, 248, 0.38)",
       borderRadius: 14,
       padding: "12px 22px",
       fontFamily:
@@ -51,7 +55,7 @@ const ValleyHudBadge: React.FC<ValleyHudBadgeProps> = ({ subtitle }) => (
           color: "#38BDF8",
         }}
       >
-        MINDWORLD · GENESIS VALLEY
+        {title}
       </div>
       <div style={{ fontSize: 14, color: "#CBD5E1", marginTop: 2 }}>
         {subtitle}
@@ -60,30 +64,41 @@ const ValleyHudBadge: React.FC<ValleyHudBadgeProps> = ({ subtitle }) => (
   </div>
 );
 
-/** 10-second sweeping cinematic golden-hour drone flight over Genesis Valley. */
+/** 12-second multi-region drone tour: Harbor Bay -> Central Basin -> Golden Plains & Ore Highlands -> Alpine Peaks. */
 export const GenesisFlyover: React.FC = () => {
   const frame = useCurrentFrame();
   const { width, height, durationInFrames } = useVideoConfig();
 
   const p = frame / Math.max(1, durationInFrames);
-  const angle = interpolate(p, [0, 1], [0.42, 1.38]);
-  const radius = interpolate(p, [0, 0.5, 1], [34, 24, 29]);
-  const camY = interpolate(p, [0, 0.5, 1], [15.5, 9.8, 13.0]);
-  const targetZ = interpolate(p, [0, 1], [6, -6]);
+  const camX = interpolate(p, [0, 0.35, 0.72, 1], [-12, 24, 58, 12]);
+  const camY = interpolate(p, [0, 0.35, 0.72, 1], [19, 26, 28, 36]);
+  const camZ = interpolate(p, [0, 0.35, 0.72, 1], [104, 48, 4, -22]);
 
-  const camPos: [number, number, number] = [
-    Math.cos(angle) * radius,
-    camY,
-    Math.sin(angle) * radius + 4,
-  ];
+  const targetX = interpolate(p, [0, 0.35, 0.72, 1], [4, 6, 46, -4]);
+  const targetZ = interpolate(p, [0, 0.35, 0.72, 1], [48, 4, -34, -76]);
+  const target: [number, number, number] = [targetX, 3.0, targetZ];
+
+  const regionSubtitle =
+    p < 0.28
+      ? "SOUTHERN HARBOR DELTA · SHELTERED BAY & COASTAL COVES"
+      : p < 0.58
+        ? "CENTRAL RIVER BASIN · WIDE STARTING MEADOWS & TIMBERLANDS"
+        : p < 0.84
+          ? "GOLDEN PLAINS & EASTERN ORE HIGHLANDS · FARMLAND MEETS MINERAL MESAS"
+          : "NORTHERN ALPINE PEAKS · GLACIAL HEADWATER LAKE & MOUNTAIN PASS";
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#0B0F19" }}>
       <ThreeCanvas width={width} height={height} shadows="soft" gl={GL_CONFIG}>
-        <CameraRig position={camPos} target={[0, 1.8, targetZ]} fov={40} />
-        <GenesisValley3D frame={frame} timeOfDay="golden_hour" />
+        <CameraRig position={[camX, camY, camZ]} target={target} fov={44} />
+        <GenesisValley3D
+          frame={frame}
+          timeOfDay="golden_hour"
+          shadowTarget={target}
+          shadowSpan={85}
+        />
       </ThreeCanvas>
-      <ValleyHudBadge subtitle="DAY 0 · UNTOUCHED WORLD — ZERO LAWS · ZERO JOBS · ZERO BUILDINGS" />
+      <ValleyHudBadge subtitle={regionSubtitle} />
     </AbsoluteFill>
   );
 };
@@ -93,6 +108,8 @@ interface ValleyStillProps {
   cameraPos: [number, number, number];
   cameraTarget: [number, number, number];
   fov?: number;
+  shadowSpan?: number;
+  title?: string;
   subtitle: string;
 }
 
@@ -100,7 +117,9 @@ const ValleyStillScene: React.FC<ValleyStillProps> = ({
   timeOfDay,
   cameraPos,
   cameraTarget,
-  fov = 40,
+  fov = 44,
+  shadowSpan = 82,
+  title,
   subtitle,
 }) => {
   const { width, height } = useVideoConfig();
@@ -108,39 +127,74 @@ const ValleyStillScene: React.FC<ValleyStillProps> = ({
     <AbsoluteFill style={{ backgroundColor: "#0B0F19" }}>
       <ThreeCanvas width={width} height={height} shadows="soft" gl={GL_CONFIG}>
         <CameraRig position={cameraPos} target={cameraTarget} fov={fov} />
-        <GenesisValley3D frame={90} timeOfDay={timeOfDay} />
+        <GenesisValley3D
+          frame={90}
+          timeOfDay={timeOfDay}
+          shadowTarget={cameraTarget}
+          shadowSpan={shadowSpan}
+        />
       </ThreeCanvas>
-      <ValleyHudBadge subtitle={subtitle} />
+      <ValleyHudBadge title={title} subtitle={subtitle} />
     </AbsoluteFill>
   );
 };
 
-export const StillGoldenHour: React.FC = () => (
+export const StillContinentOverview: React.FC = () => (
   <ValleyStillScene
     timeOfDay="golden_hour"
-    cameraPos={[23, 13.5, 29]}
-    cameraTarget={[0, 2.0, -4]}
-    fov={40}
-    subtitle="GOLDEN HOUR · SCULPTED VALLEY, WINDING RIVER & ALPINE RIDGES"
+    cameraPos={[14, 58, 136]}
+    cameraTarget={[4, 2, -16]}
+    fov={46}
+    shadowSpan={115}
+    title="MINDWORLD · FULL 6-REGION CONTINENT (240×240)"
+    subtitle="HARBOR DELTA · CENTRAL BASIN · GOLDEN PLAINS · ORE HIGHLANDS · WESTERN TIMBERLANDS · ALPINE PEAKS"
   />
 );
 
-export const StillRiverCloseup: React.FC = () => (
+export const StillGoldenHour: React.FC = () => (
   <ValleyStillScene
     timeOfDay="golden_hour"
-    cameraPos={[8.5, 4.2, 16.5]}
-    cameraTarget={[-1.5, 1.2, -5.0]}
+    cameraPos={[32, 22, 46]}
+    cameraTarget={[0, 2.5, -14]}
+    fov={42}
+    shadowSpan={76}
+    title="REGION 1 · CENTRAL RIVER BASIN"
+    subtitle="WIDE BUILDABLE SUNLIT MEADOWS & STEPPING-STONE FORD — STARTING CAPITAL ZONE"
+  />
+);
+
+export const StillHarborDelta: React.FC = () => (
+  <ValleyStillScene
+    timeOfDay="golden_hour"
+    cameraPos={[-38, 17, 108]}
+    cameraTarget={[12, 1.5, 48]}
     fov={44}
-    subtitle="RIVERBEND CLOSEUP · ANIMATED GLSL WATER, FOAM, BOULDERS & MEADOW OAKS"
+    shadowSpan={80}
+    title="REGION 5 · SOUTHERN HARBOR DELTA"
+    subtitle="TURQUOISE COASTAL BAY, SANDY BEACHES, SEA STACKS & FUTURE TRADE PORT"
+  />
+);
+
+export const StillOreHighlands: React.FC = () => (
+  <ValleyStillScene
+    timeOfDay="golden_hour"
+    cameraPos={[96, 22, 24]}
+    cameraTarget={[52, 4.5, -36]}
+    fov={44}
+    shadowSpan={80}
+    title="REGIONS 2 & 3 · GOLDEN PLAINS → EASTERN ORE HIGHLANDS"
+    subtitle="ROLLING SUNLIT FARMLAND BORDERING TERRACED MINERAL MESAS & GOLD VEINS"
   />
 );
 
 export const StillTwilight: React.FC = () => (
   <ValleyStillScene
     timeOfDay="twilight"
-    cameraPos={[-22, 12.0, 26]}
-    cameraTarget={[2, 2.0, -5]}
-    fov={42}
-    subtitle="TWILIGHT CYCLE · STARFIELD SKY DOME & MOONLIT WATER REFLECTIONS"
+    cameraPos={[-24, 26, 48]}
+    cameraTarget={[24, 3.5, -26]}
+    fov={44}
+    shadowSpan={86}
+    title="TWILIGHT CYCLE · STARFIELD & GLOWING ORE RIDGES"
+    subtitle="MOONLIT RIVER BASIN LOOKING NORTHEAST TOWARD THE EASTERN ORE HIGHLANDS"
   />
 );

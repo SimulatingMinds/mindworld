@@ -1,21 +1,87 @@
 /**
- * Deterministic procedural terrain, winding river, biome classification,
- * and organic prop placement for MindWorld's Genesis Valley.
- * Pure math — 100% deterministic across headless Remotion frames.
+ * MindWorld 240x240 Multi-Region Continent Terrain Engine
+ * 6 distinct discoverable regions with natural economic geography:
+ *  1. Central River Basin   (starting sunlit valley & capital river meadows)
+ *  2. Golden Plains         (sprawling eastern agricultural grasslands)
+ *  3. Eastern Ore Highlands (rocky mesas & glowing copper/gold veins)
+ *  4. Western Timberlands   (dense rolling conifer & oak forest hills)
+ *  5. Southern Harbor Delta (wide coastal bay, sandy beaches & sea stacks)
+ *  6. Northern Alpine Peaks (snow-capped mountains & glacial headwater lake)
  */
 
-export const WORLD_SIZE = 84;
+export const WORLD_SIZE = 240;
 export const HALF_WORLD = WORLD_SIZE / 2;
 
+export type RegionId =
+  | "central_basin"
+  | "golden_plains"
+  | "ore_highlands"
+  | "western_timberlands"
+  | "harbor_delta"
+  | "alpine_peaks";
+
+export interface RegionSpec {
+  id: RegionId;
+  label: string;
+  center: [number, number];
+  radius: number;
+  summary: string;
+}
+
+export const REGIONS: RegionSpec[] = [
+  {
+    id: "central_basin",
+    label: "Central River Basin",
+    center: [0, 4],
+    radius: 34,
+    summary: "Spacious terraced meadows straddling the winding river — ideal starting capital.",
+  },
+  {
+    id: "golden_plains",
+    label: "Golden Plains",
+    center: [56, 18],
+    radius: 38,
+    summary: "Vast sun-drenched grasslands built for farms, windmills, and agricultural towns.",
+  },
+  {
+    id: "ore_highlands",
+    label: "Eastern Ore Highlands",
+    center: [62, -46],
+    radius: 34,
+    summary: "Terraced mineral mesas packed with iron, stone, and glowing gold seams.",
+  },
+  {
+    id: "western_timberlands",
+    label: "Western Timberlands",
+    center: [-58, -4],
+    radius: 40,
+    summary: "Dense pine and oak forest hills for lumber camps and frontier settlements.",
+  },
+  {
+    id: "harbor_delta",
+    label: "Southern Harbor Delta",
+    center: [4, 72],
+    radius: 42,
+    summary: "Sheltered turquoise coastal bay with sandy coves for docks and trade ports.",
+  },
+  {
+    id: "alpine_peaks",
+    label: "Northern Alpine Peaks",
+    center: [-6, -86],
+    radius: 52,
+    summary: "Towering snow-capped granite ridges cradling a secluded glacial headwater lake.",
+  },
+];
+
 export type BiomeType =
-  | "river"
-  | "shore"
-  | "fertile_bend"
-  | "meadow"
-  | "forest_slope"
-  | "mineral_ridge"
+  | "water"
+  | "beach"
+  | "basin_meadow"
+  | "golden_plains"
+  | "timberlands"
+  | "ore_highlands"
   | "cliff"
-  | "mountain_peak";
+  | "alpine_peak";
 
 function hash2D(ix: number, iz: number): number {
   const n = Math.sin(ix * 127.1 + iz * 311.7) * 43758.5453123;
@@ -72,69 +138,96 @@ export function ridgedNoise2D(x: number, z: number, octaves = 4): number {
   return value / norm;
 }
 
-/** Winding S-curve river centerline running roughly North (-Z) to South (+Z). */
+/** Winding river centerline running from the Northern Alpine Lake down to the Southern Harbor Bay. */
 export function riverCenterX(z: number): number {
-  return 5.4 * Math.sin(z * 0.088 + 0.35) + 2.1 * Math.cos(z * 0.042 - 0.5);
+  return 9.5 * Math.sin(z * 0.042 + 0.3) + 4.2 * Math.cos(z * 0.021 - 0.6);
 }
 
-/** Variable river half-width (widens gently into a basin in the south). */
+/** River half-width — widens dramatically into the Southern Harbor Delta past z > 38. */
 export function riverHalfWidth(z: number): number {
-  const southernLagoon = smoothstep(14, 34, z) * 4.2;
-  const ripple = 0.65 * Math.sin(z * 0.17 + 1.1);
-  return 3.25 + ripple + southernLagoon;
+  const ripple = 1.0 * Math.sin(z * 0.09 + 1.2);
+  const deltaFlare = smoothstep(34, 86, z) * 32.0;
+  const upperNarrow = 1.0 - smoothstep(-32, -62, z) * 0.35;
+  return (4.6 + ripple) * upperNarrow + deltaFlare;
 }
 
-/** Signed distance to river bank (< 0 inside river, > 0 on land). */
 export function distanceToRiverBank(x: number, z: number): number {
-  const cx = riverCenterX(z);
-  const hw = riverHalfWidth(z);
-  return Math.abs(x - cx) - hw;
+  return Math.abs(x - riverCenterX(z)) - riverHalfWidth(z);
 }
 
 /**
- * Shared 3D heightfield for Genesis Valley.
- * Water surface rests at y = 0.0.
+ * Shared 240x240 heightfield for MindWorld. Water surface rests at y = 0.0.
  */
 export function valleyHeight(x: number, z: number): number {
-  const riverDx = Math.abs(x - riverCenterX(z));
-  const hw = riverHalfWidth(z);
+  const rEdge = Math.max(Math.abs(x), Math.abs(z));
 
-  // Rolling valley floor & buildable terraced meadows
-  const macroHills = fbm2D(x * 0.032 + 4.1, z * 0.032 - 2.7, 4) * 2.1;
-  const microDetail = fbm2D(x * 0.14 - 1.3, z * 0.14 + 3.4, 3) * 0.28;
+  // Broad macro rolling elevation + micro surface relief
+  const macro = fbm2D(x * 0.016 + 3.2, z * 0.016 - 4.1, 4) * 2.8;
+  const detail = fbm2D(x * 0.075 - 1.7, z * 0.075 + 2.9, 3) * 0.42;
 
-  // Dramatic alpine mountain amphitheater wrapping North (-Z), West (-X), and Far East (+X)
-  const northWall = smoothstep(-8, -36, z);
-  const westWall = smoothstep(-14, -38, x);
-  const eastWall = smoothstep(16, 39, x);
-  const rimWeight = Math.min(1.0, northWall * 1.15 + westWall * 0.85 + eastWall * 0.72);
-  const mountainRidges =
-    rimWeight * rimWeight * (5.5 + 8.5 * ridgedNoise2D(x * 0.065 + 7.2, z * 0.065 - 5.1, 4));
+  // 1. Central Basin flattening (spacious sunlit buildable terraces around [-28..28, -22..30])
+  const basinWeight = Math.exp(-((x * x) / 1400 + ((z - 4) * (z - 4)) / 1100));
+  const baseElevation = 2.0 + macro * (1.0 - basinWeight * 0.58) + detail * (1.0 - basinWeight * 0.4);
 
-  // Eastern mineral outcrop ridge (ore & copper/gold vein landmark)
-  const mineralBump =
-    3.1 * Math.exp(-((x - 16.5) * (x - 16.5) + (z + 6.5) * (z + 6.5)) / 52.0);
+  // 2. Golden Plains (East): gentle elevated sunlit rolling prairie
+  const plainsMask = Math.exp(-(((x - 58) * (x - 58)) / 1800 + ((z - 18) * (z - 18)) / 1700));
+  const plainsLift = plainsMask * (1.4 + 0.9 * Math.sin(x * 0.06) * Math.cos(z * 0.05));
 
-  // Gentle western sunlit bluff overlooking the river bend
-  const westMeadowTerrace =
-    0.85 * Math.exp(-((x + 11.5) * (x + 11.5) + (z - 4.0) * (z - 4.0)) / 95.0);
+  // 3. Eastern Ore Highlands (Northeast): terraced rocky mineral mesas
+  const oreMask = Math.exp(-(((x - 64) * (x - 64)) / 1350 + ((z + 46) * (z + 46)) / 1250));
+  const rawMesa = 5.5 + 5.5 * ridgedNoise2D(x * 0.042 + 1.4, z * 0.042 - 2.2, 4);
+  // Subtle mesa terracing steps
+  const terracedMesa = rawMesa * 0.72 + Math.floor(rawMesa / 2.2) * 2.2 * 0.28;
+  const oreLift = oreMask * terracedMesa;
 
-  // Southern lake opening so the river flows naturally out toward the horizon
-  const southSlope = smoothstep(20, 41, z) * 2.4;
+  // 4. Western Timberlands (West): rolling wooded hills
+  const timberMask = Math.exp(-(((x + 62) * (x + 62)) / 2100 + ((z + 4) * (z + 4)) / 2400));
+  const timberLift = timberMask * (2.6 + 2.8 * fbm2D(x * 0.032 - 5.1, z * 0.032 + 2.3, 4));
 
-  let h = 1.45 + macroHills * 0.65 + microDetail + mountainRidges + mineralBump + westMeadowTerrace - southSlope;
+  // 5. Northern Alpine Peaks (North): towering snow-capped mountain amphitheater
+  const northRamp = smoothstep(-36, -104, z);
+  const nwCorner = smoothstep(-58, -112, x) * smoothstep(-10, -70, z);
+  const neCorner = smoothstep(66, 114, x) * smoothstep(-15, -75, z);
+  const mountainWeight = Math.min(1.0, northRamp * 1.15 + nwCorner * 0.75 + neCorner * 0.65);
+  const alpineLift =
+    mountainWeight *
+    mountainWeight *
+    (9.5 + 16.5 * ridgedNoise2D(x * 0.032 + 7.4, z * 0.032 - 6.1, 4));
 
-  // Carve smooth river channel & gentle sandy floodbanks
-  const bankFactor = smoothstep(hw * 0.45, hw + 5.2, riverDx);
-  const bedDepth = -1.65 + 0.22 * valueNoise2D(x * 0.3, z * 0.3);
-  h = bedDepth + (h - bedDepth) * bankFactor;
+  let h = baseElevation + plainsLift + oreLift + timberLift + alpineLift;
+
+  // 6. Secluded Northern Alpine Glacial Lake nestled at (-12, -68)
+  const lakeDist = Math.hypot((x + 12) * 0.78, (z + 68) * 1.15);
+  if (lakeDist < 17.0) {
+    const lakeFactor = smoothstep(7.5, 16.5, lakeDist);
+    h = -1.75 + (h + 1.75) * lakeFactor;
+  }
+
+  // 7. Winding River + Southern Harbor Delta Bay carving
+  if (z > -72) {
+    const rDx = Math.abs(x - riverCenterX(z));
+    const hw = riverHalfWidth(z);
+    const bankBlend = smoothstep(hw * 0.42, hw + 7.5, rDx);
+    const riverBed = -2.2 + 0.3 * valueNoise2D(x * 0.16, z * 0.16);
+    h = riverBed + (h - riverBed) * bankBlend;
+  }
+
+  // 8. Southern Coastal Bay & Endless Ocean Taper (so coastlines curve naturally into the sea)
+  const southOcean = smoothstep(68, 108, z);
+  const westOcean = smoothstep(82, 118, -x) * smoothstep(22, 80, z);
+  const eastOcean = smoothstep(84, 118, x) * smoothstep(26, 84, z);
+  const outerDrop = smoothstep(106, 120, rEdge);
+  const oceanFactor = Math.min(1.0, Math.max(southOcean, westOcean, eastOcean, outerDrop * 0.85));
+  if (oceanFactor > 0) {
+    const seaFloor = -3.4;
+    h = h * (1.0 - oceanFactor) + seaFloor * oceanFactor;
+  }
 
   return h;
 }
 
-/** Surface slope magnitude (0 = flat, > 0.75 = steep rocky cliff). */
 export function terrainSlope(x: number, z: number): number {
-  const eps = 0.45;
+  const eps = 0.85;
   const hx = (valleyHeight(x + eps, z) - valleyHeight(x - eps, z)) / (2 * eps);
   const hz = (valleyHeight(x, z + eps) - valleyHeight(x, z - eps)) / (2 * eps);
   return Math.hypot(hx, hz);
@@ -143,18 +236,19 @@ export function terrainSlope(x: number, z: number): number {
 export function getBiomeAt(x: number, z: number): BiomeType {
   const h = valleyHeight(x, z);
   const slope = terrainSlope(x, z);
-  const bankDist = distanceToRiverBank(x, z);
+  if (h < -0.04) return "water";
+  if (h < 0.65) return "beach";
+  if (h > 12.2) return "alpine_peak";
+  if (slope > 0.56) return "cliff";
 
-  if (h < -0.05) return "river";
-  if (h < 0.42 || bankDist < 1.35) return "shore";
-  if (h > 8.6) return "mountain_peak";
-  if (slope > 0.72) return "cliff";
+  const oreDist = Math.hypot(x - 64, z + 46);
+  if (oreDist < 36 && h > 3.2) return "ore_highlands";
 
-  const mineralDist = Math.hypot(x - 16.5, z + 6.5);
-  if (mineralDist < 6.8 && h > 2.2) return "mineral_ridge";
-  if (bankDist < 6.2 && h < 2.2) return "fertile_bend";
-  if (h > 3.1) return "forest_slope";
-  return "meadow";
+  const plainsDist = Math.hypot(x - 56, z - 18);
+  if (plainsDist < 42 && z > -18 && h < 6.0) return "golden_plains";
+
+  if (x < -26) return "timberlands";
+  return "basin_meadow";
 }
 
 function mulberry32(seed: number): () => number {
@@ -176,7 +270,7 @@ export interface TreeProp {
   rotY: number;
   leanX: number;
   leanZ: number;
-  tint: number; // 0..1 shade/season variation
+  tint: number;
   kind: "pine" | "oak";
 }
 
@@ -190,7 +284,7 @@ export interface RockProp {
   rotX: number;
   rotY: number;
   rotZ: number;
-  mossy: boolean;
+  kind: "mossy" | "granite" | "seastack";
 }
 
 export interface ReedProp {
@@ -221,8 +315,9 @@ export interface CrystalProp {
   tiltZ: number;
 }
 
-export interface ValleyProps {
-  trees: TreeProp[];
+export interface WorldProps {
+  pines: TreeProp[];
+  oaks: TreeProp[];
   rocks: RockProp[];
   reeds: ReedProp[];
   logs: LogProp[];
@@ -230,41 +325,59 @@ export interface ValleyProps {
   steppingStones: RockProp[];
 }
 
-export function generateValleyProps(seed = 2026): ValleyProps {
+export function generateWorldProps(seed = 2026): WorldProps {
   const rng = mulberry32(seed);
-  const trees: TreeProp[] = [];
+  const pines: TreeProp[] = [];
+  const oaks: TreeProp[] = [];
   const rocks: RockProp[] = [];
   const reeds: ReedProp[] = [];
   const logs: LogProp[] = [];
   const crystals: CrystalProp[] = [];
   const steppingStones: RockProp[] = [];
 
-  const isTooClose = (x: number, z: number, list: { x: number; z: number }[], minDist: number) =>
-    list.some((p) => Math.hypot(p.x - x, p.z - z) < minDist);
+  // Fast spatial grid hash for O(1) spacing checks across 1,300+ props
+  const occupied = new Set<string>();
+  const cellKey = (x: number, z: number, cell: number) =>
+    `${Math.floor(x / cell)},${Math.floor(z / cell)}`;
 
-  // Keep two generous sunlit meadows open along the river bend for future agent town building
-  const isClearMeadow = (x: number, z: number) =>
-    Math.hypot(x + 9.5, z - 3.5) < 5.8 || Math.hypot(x - 10.0, z - 5.5) < 5.5;
+  const claimSpace = (x: number, z: number, cell: number): boolean => {
+    const cx = Math.floor(x / cell);
+    const cz = Math.floor(z / cell);
+    for (let dx = -1; dx <= 1; dx++) {
+      for (let dz = -1; dz <= 1; dz++) {
+        if (occupied.has(`${cx + dx},${cz + dz}`)) return false;
+      }
+    }
+    occupied.add(`${cx},${cz}`);
+    return true;
+  };
 
-  // 1. Alpine Conifers (highland slopes & forest groves)
-  for (let i = 0; i < 650 && trees.length < 118; i++) {
-    const x = (rng() * 2 - 1) * (HALF_WORLD - 5);
-    const z = (rng() * 2 - 1) * (HALF_WORLD - 5);
+  // Preserve open buildable clearings for future agent towns in Central Basin & Golden Plains
+  const isTownClearing = (x: number, z: number) =>
+    Math.hypot(x + 15, z - 4) < 12.0 ||
+    Math.hypot(x - 16, z - 8) < 11.5 ||
+    Math.hypot(x - 54, z - 20) < 18.0;
+
+  // 1. Alpine Conifers (~620 dense across Western Timberlands, northern foothills & highland edges)
+  for (let i = 0; i < 4200 && pines.length < 620; i++) {
+    const x = (rng() * 2 - 1) * (HALF_WORLD - 12);
+    const z = (rng() * 2 - 1) * (HALF_WORLD - 12);
     const h = valleyHeight(x, z);
     const slope = terrainSlope(x, z);
     const biome = getBiomeAt(x, z);
-    if (h < 0.7 || h > 7.6 || slope > 0.62) continue;
-    if (biome === "river" || biome === "shore" || biome === "mineral_ridge") continue;
-    if (isClearMeadow(x, z)) continue;
-    // Prefer pines on slopes and northern half
-    if (biome === "meadow" && z > 2 && rng() < 0.72) continue;
-    if (isTooClose(x, z, trees, 2.2)) continue;
+    if (h < 0.85 || h > 11.4 || slope > 0.56) continue;
+    if (biome === "water" || biome === "beach" || biome === "ore_highlands") continue;
+    if (isTownClearing(x, z)) continue;
+    // Keep Golden Plains airy & pastoral (mostly oaks, rare pines)
+    if (biome === "golden_plains" && rng() < 0.92) continue;
+    if (biome === "basin_meadow" && z > 10 && rng() < 0.55) continue;
+    if (!claimSpace(x, z, 2.5)) continue;
 
-    trees.push({
+    pines.push({
       x,
-      y: h - 0.12,
+      y: h - 0.14,
       z,
-      scale: 0.85 + rng() * 0.72,
+      scale: 0.95 + rng() * 0.95,
       rotY: rng() * Math.PI * 2,
       leanX: (rng() - 0.5) * 0.08,
       leanZ: (rng() - 0.5) * 0.08,
@@ -273,137 +386,155 @@ export function generateValleyProps(seed = 2026): ValleyProps {
     });
   }
 
-  // 2. Broadleaf Oaks & Birches (warm meadows & fertile river bends)
-  const pineCount = trees.length;
-  for (let i = 0; i < 450 && trees.length < pineCount + 46; i++) {
-    const x = (rng() * 2 - 1) * (HALF_WORLD - 6);
-    const z = (rng() * 2 - 1) * (HALF_WORLD - 6);
+  // 2. Broadleaf Meadow & Prairie Oaks (~185 across Central Basin, Golden Plains, Harbor bluffs)
+  for (let i = 0; i < 2400 && oaks.length < 185; i++) {
+    const x = (rng() * 2 - 1) * (HALF_WORLD - 14);
+    const z = (rng() * 2 - 1) * (HALF_WORLD - 14);
     const h = valleyHeight(x, z);
     const slope = terrainSlope(x, z);
     const biome = getBiomeAt(x, z);
-    if (h < 0.45 || h > 4.2 || slope > 0.48) continue;
-    if (biome !== "meadow" && biome !== "fertile_bend") continue;
-    if (isClearMeadow(x, z) && rng() < 0.85) continue;
-    if (isTooClose(x, z, trees, 2.7)) continue;
+    if (h < 0.7 || h > 5.8 || slope > 0.42) continue;
+    if (biome !== "basin_meadow" && biome !== "golden_plains" && biome !== "timberlands") continue;
+    if (isTownClearing(x, z) && rng() < 0.82) continue;
+    if (biome === "timberlands" && rng() < 0.72) continue;
+    if (!claimSpace(x, z, 3.1)) continue;
 
-    trees.push({
+    oaks.push({
       x,
-      y: h - 0.1,
+      y: h - 0.12,
       z,
-      scale: 0.88 + rng() * 0.62,
+      scale: 0.95 + rng() * 0.85,
       rotY: rng() * Math.PI * 2,
       leanX: (rng() - 0.5) * 0.06,
       leanZ: (rng() - 0.5) * 0.06,
-      tint: rng(),
+      tint: biome === "golden_plains" ? 0.55 + rng() * 0.45 : rng() * 0.85,
       kind: "oak",
     });
   }
 
-  // 3. Mossy Boulders (riverbanks, cliff bases, mineral ridge)
-  for (let i = 0; i < 450 && rocks.length < 88; i++) {
-    const x = (rng() * 2 - 1) * (HALF_WORLD - 4);
-    const z = (rng() * 2 - 1) * (HALF_WORLD - 4);
+  // 3. Boulders, Cliff Rocks & Coastal Sea Stacks (~240)
+  const rockCells = new Set<string>();
+  for (let i = 0; i < 2600 && rocks.length < 240; i++) {
+    const x = (rng() * 2 - 1) * (HALF_WORLD - 10);
+    const z = (rng() * 2 - 1) * (HALF_WORLD - 10);
     const h = valleyHeight(x, z);
     const slope = terrainSlope(x, z);
     const bankDist = distanceToRiverBank(x, z);
-    const nearBank = bankDist > -0.9 && bankDist < 2.2;
-    const nearCliff = slope > 0.48 && h > 1.2 && h < 8.5;
-    if (!nearBank && !nearCliff) continue;
-    if (isTooClose(x, z, rocks, 1.5)) continue;
 
-    const base = nearBank ? 0.35 + rng() * 0.65 : 0.6 + rng() * 1.15;
-    rocks.push({
-      x,
-      y: h - 0.14 * base,
-      z,
-      sx: base * (0.85 + rng() * 0.45),
-      sy: base * (0.55 + rng() * 0.45),
-      sz: base * (0.85 + rng() * 0.45),
-      rotX: rng() * 0.5,
-      rotY: rng() * Math.PI * 2,
-      rotZ: rng() * 0.5,
-      mossy: nearBank || h < 4.5,
-    });
+    const isCoastalStack = z > 46 && h > -1.35 && h < 0.35 && rng() < 0.16;
+    const isRiverBank = z <= 55 && bankDist > -1.2 && bankDist < 3.2 && h > -0.4 && h < 2.2;
+    const isHighlandRock = (slope > 0.42 || getBiomeAt(x, z) === "ore_highlands") && h > 1.5 && h < 12.5;
+    if (!isCoastalStack && !isRiverBank && !isHighlandRock) continue;
+
+    const k = cellKey(x, z, 2.4);
+    if (rockCells.has(k)) continue;
+    rockCells.add(k);
+
+    if (isCoastalStack) {
+      const s = 1.6 + rng() * 2.4;
+      rocks.push({
+        x,
+        y: h + s * 0.35,
+        z,
+        sx: s * (0.8 + rng() * 0.5),
+        sy: s * (1.1 + rng() * 0.8),
+        sz: s * (0.8 + rng() * 0.5),
+        rotX: rng() * 0.3,
+        rotY: rng() * Math.PI * 2,
+        rotZ: rng() * 0.3,
+        kind: "seastack",
+      });
+    } else {
+      const s = isRiverBank ? 0.45 + rng() * 0.85 : 0.85 + rng() * 1.55;
+      rocks.push({
+        x,
+        y: h - 0.15 * s,
+        z,
+        sx: s * (0.85 + rng() * 0.45),
+        sy: s * (0.55 + rng() * 0.48),
+        sz: s * (0.85 + rng() * 0.45),
+        rotX: rng() * 0.5,
+        rotY: rng() * Math.PI * 2,
+        rotZ: rng() * 0.5,
+        kind: isRiverBank || h < 4.8 ? "mossy" : "granite",
+      });
+    }
   }
 
-  // 4. Riverside Reeds & Meadow Wildflower Clusters
+  // 4. Riverside Reeds & Meadow Wildflower Patches (~240)
   const flowerPalette = ["#FDE047", "#F8FAFC", "#C084FC", "#FB923C"];
-  for (let i = 0; i < 520 && reeds.length < 115; i++) {
-    const x = (rng() * 2 - 1) * (HALF_WORLD - 6);
-    const z = (rng() * 2 - 1) * (HALF_WORLD - 6);
+  for (let i = 0; i < 2000 && reeds.length < 240; i++) {
+    const x = (rng() * 2 - 1) * (HALF_WORLD - 14);
+    const z = (rng() * 2 - 1) * (HALF_WORLD - 14);
     const h = valleyHeight(x, z);
     const bankDist = distanceToRiverBank(x, z);
-    const isBankReed = bankDist > -0.25 && bankDist < 2.4 && h > -0.02 && h < 0.9;
-    const isMeadowFlower = h > 0.6 && h < 2.6 && terrainSlope(x, z) < 0.32 && rng() < 0.35;
-    if (!isBankReed && !isMeadowFlower) continue;
-    if (isTooClose(x, z, reeds, 1.1)) continue;
-
+    const isReed = bankDist > -0.3 && bankDist < 3.4 && h > -0.02 && h < 1.1;
+    const isWildflower = h > 0.8 && h < 4.0 && terrainSlope(x, z) < 0.3 && rng() < 0.38;
+    if (!isReed && !isWildflower) continue;
     reeds.push({
       x,
       y: h - 0.04,
       z,
-      scale: 0.75 + rng() * 0.65,
+      scale: 0.85 + rng() * 0.75,
       rotY: rng() * Math.PI * 2,
-      hasFlower: isMeadowFlower,
+      hasFlower: isWildflower,
       flowerColor: flowerPalette[Math.floor(rng() * flowerPalette.length)],
     });
   }
 
-  // 5. Fallen Mossy Timber Logs in forest clearings
-  for (let i = 0; i < 80 && logs.length < 10; i++) {
-    const x = (rng() * 2 - 1) * 24;
-    const z = (rng() * 2 - 1) * 24;
+  // 5. Fallen Mossy Timber Logs (~18)
+  for (let i = 0; i < 200 && logs.length < 18; i++) {
+    const x = -85 + rng() * 110;
+    const z = -45 + rng() * 90;
     const h = valleyHeight(x, z);
-    if (h < 0.7 || h > 3.6 || terrainSlope(x, z) > 0.28) continue;
-    if (isTooClose(x, z, trees, 1.5)) continue;
+    if (h < 1.0 || h > 5.0 || terrainSlope(x, z) > 0.28) continue;
     logs.push({
       x,
-      y: h + 0.12,
+      y: h + 0.14,
       z,
       rotY: rng() * Math.PI,
-      length: 1.8 + rng() * 1.2,
+      length: 2.2 + rng() * 1.6,
     });
   }
 
-  // 6. Glowing Golden/Copper Mineral Outcrops on the Eastern Ridge
-  for (let i = 0; i < 16; i++) {
-    const ang = (i / 16) * Math.PI * 2 + rng() * 0.4;
-    const r = 1.0 + rng() * 4.4;
-    const x = 16.5 + Math.cos(ang) * r;
-    const z = -6.5 + Math.sin(ang) * r;
+  // 6. Glowing Amber/Gold Ore Crystals across the Eastern Ore Highlands (~48)
+  for (let i = 0; i < 180 && crystals.length < 48; i++) {
+    const ang = rng() * Math.PI * 2;
+    const r = 3.0 + rng() * 26.0;
+    const x = 62 + Math.cos(ang) * r;
+    const z = -46 + Math.sin(ang) * r;
     const h = valleyHeight(x, z);
+    if (h < 3.4 || terrainSlope(x, z) > 0.72) continue;
     crystals.push({
       x,
       y: h - 0.1,
       z,
-      scale: 0.55 + rng() * 0.75,
+      scale: 0.75 + rng() * 1.1,
       rotY: rng() * Math.PI * 2,
-      tiltX: (rng() - 0.5) * 0.4,
-      tiltZ: (rng() - 0.5) * 0.4,
+      tiltX: (rng() - 0.5) * 0.42,
+      tiltZ: (rng() - 0.5) * 0.42,
     });
   }
 
-  // 7. Natural River Ford Stepping Stones (near z = 3.0 where future bridge will go)
-  const fordZ = 3.0;
+  // 7. Natural River Ford Stepping Stones in Central River Basin (z = 4.0)
+  const fordZ = 4.0;
   const fordCx = riverCenterX(fordZ);
   const fordHw = riverHalfWidth(fordZ);
-  for (let i = 0; i < 7; i++) {
-    const frac = -0.82 + (i / 6) * 1.64;
-    const sx = fordCx + frac * fordHw;
-    const sz = fordZ + Math.sin(i * 1.3) * 0.55;
+  for (let i = 0; i < 8; i++) {
+    const frac = -0.84 + (i / 7) * 1.68;
     steppingStones.push({
-      x: sx,
-      y: 0.04,
-      z: sz,
-      sx: 0.58 + rng() * 0.25,
-      sy: 0.22,
-      sz: 0.5 + rng() * 0.22,
+      x: fordCx + frac * fordHw,
+      y: 0.05,
+      z: fordZ + Math.sin(i * 1.2) * 0.6,
+      sx: 0.65 + rng() * 0.25,
+      sy: 0.24,
+      sz: 0.56 + rng() * 0.24,
       rotX: 0,
       rotY: rng() * Math.PI,
       rotZ: 0,
-      mossy: true,
+      kind: "mossy",
     });
   }
 
-  return { trees, rocks, reeds, logs, crystals, steppingStones };
+  return { pines, oaks, rocks, reeds, logs, crystals, steppingStones };
 }
