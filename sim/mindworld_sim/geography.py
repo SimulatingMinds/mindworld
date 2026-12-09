@@ -254,22 +254,29 @@ def find_build_plot(
         return 24.5, 60.2, -0.92, None
 
     spec = REGIONS.get(region_id, REGIONS["central_basin"])
-    min_spacing = 7.5 if kind in ("town_hall", "market", "farmstead") else 5.2
-    for _ in range(60):
-        ang = rng.uniform(0.0, 2.0 * math.pi)
-        r = rng.uniform(4.5, spec.radius * 0.78)
-        x = max(-96.0, min(96.0, spec.center_x + math.cos(ang) * r))
-        z = max(-80.0, min(78.0, spec.center_z + math.sin(ang) * r))
-        h = valley_height(x, z)
-        if h < 0.85 or terrain_slope(x, z) > 0.36:
-            continue
-        # Keep land buildings cleanly off the riverbank edge
-        if abs(x - river_center_x(z)) < river_half_width(z) + 4.5 and z > -65.0:
-            continue
-        if any(math.hypot(x - ex, z - ez) < min_spacing for ex, ez in existing_coords):
-            continue
-        rot = round(rng.uniform(-math.pi, math.pi), 2)
-        return round(x, 2), round(z, 2), rot, None
+    if kind in ("town_hall", "market", "farmstead"):
+        min_spacing = 8.5
+    elif kind in ("workshop", "watchtower"):
+        min_spacing = 6.5
+    else:
+        min_spacing = 5.2
+
+    for spacing in (min_spacing, min_spacing * 0.72):
+        for _ in range(60):
+            ang = rng.uniform(0.0, 2.0 * math.pi)
+            r = rng.uniform(4.5, spec.radius * 0.82)
+            x = max(-96.0, min(96.0, spec.center_x + math.cos(ang) * r))
+            z = max(-80.0, min(78.0, spec.center_z + math.sin(ang) * r))
+            h = valley_height(x, z)
+            if h < 0.85 or terrain_slope(x, z) > 0.36:
+                continue
+            # Keep land buildings cleanly off the riverbank edge
+            if abs(x - river_center_x(z)) < river_half_width(z) + 4.5 and z > -65.0:
+                continue
+            if any(math.hypot(x - ex, z - ez) < spacing for ex, ez in existing_coords):
+                continue
+            rot = round(rng.uniform(-math.pi, math.pi), 2)
+            return round(x, 2), round(z, 2), rot, None
 
     # Safe fallback inside region
     fx, fz = sample_region_point(region_id, rng)

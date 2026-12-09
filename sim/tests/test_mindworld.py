@@ -108,3 +108,50 @@ def test_end_to_end_free_will_mock_run_and_causal_traces(tmp_path: Path) -> None
     assert len(metrics["division_of_labor"]) == 20
     assert len(dives["mind_dives"]) >= 8
     assert compute_gini([10.0, 10.0, 10.0]) == 0.0
+
+
+def test_scarcity_preset_farm_cap_and_storm_shock() -> None:
+    from mindworld_sim.models import FreeWillDecision, TokenUsage
+
+    world = MindWorldState(preset=PRESETS["scarcity"], seed=7)
+    assert world.active_shock(15) == "drought"
+    assert world.active_shock(31) == "storm"
+    assert world.active_shock(5) == "none"
+
+    # Give 6 agents enough resources to try building 6 farmsteads in central_basin
+    agents = list(world.agents.values())[:6]
+    routed = {}
+    perceived = {}
+    for ag in agents:
+        ag.wood = 10
+        ag.food = 10
+        dec = FreeWillDecision(
+            thought="Claiming fertile land!",
+            tool="build_structure",
+            target_region="central_basin",
+            building_kind="farmstead",
+            building_name=f"{ag.name} Farm",
+        )
+        routed[ag.id] = (dec, "deliberate", "gpt-6.2-sol", TokenUsage(), 0.0)
+        perceived[ag.id] = "test"
+
+    snap, _ = world.resolve_day(1, "afternoon", routed, perceived, 0.0, 0.0)
+    farms = [s for s in snap.structures if s.kind == "farmstead"]
+    assert len(farms) == 4  # Strictly capped at max_farmsteads == 4!
+
+    # Verify unsheltered storm doubles nightly food cost to 2
+    lone = agents[0]
+    lone.food = 5
+    lone.wheat = 0
+    lone.region = "ore_highlands"  # No house or town_hall here
+    routed_storm = {
+        lone.id: (
+            FreeWillDecision(thought="Waiting out storm", tool="rest", target_region="ore_highlands"),
+            "routine",
+            "gpt-6-luna",
+            TokenUsage(),
+            0.0,
+        )
+    }
+    world.resolve_day(31, "afternoon", routed_storm, {lone.id: "storm"}, 0.0, 0.0)
+    assert lone.food == 3  # 5 - 2 = 3 unsheltered storm consumption!

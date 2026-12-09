@@ -1,0 +1,768 @@
+{
+  "run_id": "ep01_scarcity",
+  "fps": 30,
+  "episodeTitle": "20 AI Agents, Four Farms, One Law",
+  "thumbnailLines": [
+    "20 AI AGENTS",
+    "ONLY 4 FARMS",
+    "THE LAW CAME LAST"
+  ],
+  "scoreFile": "audio/score_bed.mp3",
+  "totalFrames": 3989,
+  "totalDurationSec": 132.97,
+  "beats": [
+    {
+      "id": "beat_0_hook",
+      "kind": "hook",
+      "chapterLabel": "COLD OPEN \u00b7 FOUR FARMS",
+      "headline": "Four Farms, Twenty Mouths",
+      "dayStart": 1,
+      "dayEnd": 45,
+      "focusRegion": "central_basin",
+      "startFrame": 0,
+      "durationInFrames": 417,
+      "voDelayFrames": 8,
+      "voDurationSec": 12.864,
+      "audioFile": "audio/vo_beat_0_hook.mp3",
+      "narration": "Twenty AI agents. Zero laws. Room for only four farms. Six died, and two shocks tested the survivors. Their first law? A grain reserve, passed after both shocks.",
+      "captions": [
+        {
+          "startSec": 0.05,
+          "endSec": 3.847,
+          "text": "Twenty AI agents. Zero laws. Room for only four"
+        },
+        {
+          "startSec": 3.847,
+          "endSec": 8.128,
+          "text": "farms. Six died, and two shocks tested the survivors."
+        },
+        {
+          "startSec": 8.128,
+          "endSec": 12.249,
+          "text": "Their first law? A grain reserve, passed after both"
+        },
+        {
+          "startSec": 12.249,
+          "endSec": 12.814,
+          "text": "shocks."
+        }
+      ],
+      "sfxCues": [
+        {
+          "offsetFrame": 0,
+          "file": "audio/sfx_boom.mp3",
+          "volume": 0.65
+        },
+        {
+          "offsetFrame": 54,
+          "file": "audio/sfx_whoosh.mp3",
+          "volume": 0.45
+        },
+        {
+          "offsetFrame": 102,
+          "file": "audio/sfx_whoosh.mp3",
+          "volume": 0.45
+        },
+        {
+          "offsetFrame": 148,
+          "file": "audio/sfx_boom.mp3",
+          "volume": 0.55
+        }
+      ],
+      "callouts": [],
+      "dive": null
+    },
+    {
+      "id": "beat_1_landgrab",
+      "kind": "timelapse",
+      "chapterLabel": "ACT I \u00b7 THE LAND GRAB",
+      "headline": "Every Farm Plot Goes",
+      "dayStart": 1,
+      "dayEnd": 13,
+      "focusRegion": "central_basin",
+      "startFrame": 417,
+      "durationInFrames": 363,
+      "voDelayFrames": 12,
+      "voDurationSec": 10.92,
+      "audioFile": "audio/vo_beat_1_landgrab.mp3",
+      "narration": "On day one, Tessa mapped the Golden Plains. By day three, Yara, Dax, Soren, and Elena had built all four farms. By day six, Kira's pantry was empty.",
+      "captions": [
+        {
+          "startSec": 0.05,
+          "endSec": 3.483,
+          "text": "On day one, Tessa mapped the Golden Plains. By"
+        },
+        {
+          "startSec": 3.483,
+          "endSec": 7.064,
+          "text": "day three, Yara, Dax, Soren, and Elena had built"
+        },
+        {
+          "startSec": 7.064,
+          "endSec": 10.422,
+          "text": "all four farms. By day six, Kira's pantry was"
+        },
+        {
+          "startSec": 10.422,
+          "endSec": 10.87,
+          "text": "empty."
+        }
+      ],
+      "sfxCues": [
+        {
+          "offsetFrame": 0,
+          "file": "audio/sfx_whoosh.mp3",
+          "volume": 0.4
+        },
+        {
+          "offsetFrame": 45,
+          "file": "audio/sfx_tick.mp3",
+          "volume": 0.25
+        },
+        {
+          "offsetFrame": 95,
+          "file": "audio/sfx_tick.mp3",
+          "volume": 0.25
+        },
+        {
+          "offsetFrame": 145,
+          "file": "audio/sfx_tick.mp3",
+          "volume": 0.25
+        }
+      ],
+      "callouts": [
+        {
+          "day": 5,
+          "agent": "Quinn",
+          "model": "gpt-6.2-sol",
+          "tag": "BUILT",
+          "region": "harbor_delta",
+          "text": "CONSTRUCTED DOCK 'Open Tide Dock' in Southern Harbor Delta at (24.5, 60.2) with sign 'OPEN TIDE DOCK FREE MOORING \u2022 TRADE WELCOME'."
+        },
+        {
+          "day": 10,
+          "agent": "Dax",
+          "model": "gpt-6.2-astra",
+          "tag": "BUILT",
+          "region": "central_basin",
+          "text": "CONSTRUCTED MARKET 'Dax's Sack Exchange' in Central River Basin at (-13.04, 25.78) with sign 'DAX'S SACK EXCHANGE BRING GRAIN, NAME YOU"
+        },
+        {
+          "day": 11,
+          "agent": "Elena",
+          "model": "gpt-6.2-astra",
+          "tag": "BUILT",
+          "region": "central_basin",
+          "text": "CONSTRUCTED BRIDGE 'Flintbank Bridge' in Central River Basin at (2.68, -8.0) with sign 'FLINTBANK BRIDGE FREE CROSSING'."
+        }
+      ],
+      "dive": null
+    },
+    {
+      "id": "beat_2_dive1",
+      "kind": "mind_dive",
+      "chapterLabel": "MIND DIVE \u00b7 MAYA",
+      "headline": "Roofs Won't Fill Pantries",
+      "dayStart": 6,
+      "dayEnd": 6,
+      "focusRegion": "central_basin",
+      "startFrame": 780,
+      "durationInFrames": 386,
+      "voDelayFrames": 12,
+      "voDurationSec": 11.352,
+      "audioFile": "audio/vo_beat_2_dive1.mp3",
+      "narration": "Maya's private reasoning was blunt: enough roofs, no spare farm plots, and nothing in Kira's pantry. She proposed a grain reserve neighbors could fill voluntarily.",
+      "captions": [
+        {
+          "startSec": 0.05,
+          "endSec": 3.707,
+          "text": "Maya's private reasoning was blunt: enough roofs, no"
+        },
+        {
+          "startSec": 3.707,
+          "endSec": 7.293,
+          "text": "spare farm plots, and nothing in Kira's pantry. She"
+        },
+        {
+          "startSec": 7.293,
+          "endSec": 10.458,
+          "text": "proposed a grain reserve neighbors could fill"
+        },
+        {
+          "startSec": 10.458,
+          "endSec": 11.302,
+          "text": "voluntarily."
+        }
+      ],
+      "sfxCues": [
+        {
+          "offsetFrame": 0,
+          "file": "audio/sfx_whoosh.mp3",
+          "volume": 0.55
+        },
+        {
+          "offsetFrame": 14,
+          "file": "audio/sfx_gavel.mp3",
+          "volume": 0.5
+        }
+      ],
+      "callouts": [],
+      "dive": {
+        "index": 1,
+        "trace_id": "d06_aft_maya",
+        "day": 6,
+        "phase": "afternoon",
+        "agent_id": "maya",
+        "agent_name": "Maya",
+        "model": "gpt-6.2-sol",
+        "cognitive_tier": "deliberate",
+        "region": "central_basin",
+        "position": [
+          -2.21,
+          9.23
+        ],
+        "drama_score": 9.4,
+        "perceived": "In Central River Basin (16 people nearby, 11 local structures). Inventory: food=3, wood=1, stone=2, ore=0. Discovered 2/6 regions.",
+        "thought": "We have roofs enough, but Kira has an empty pantry and there are no farm plots left. A small grain reserve would give us something to fall back on when the harvest fails.",
+        "action": {
+          "tool": "propose_institution",
+          "args": {
+            "title": "Basin Emergency Grain Reserve",
+            "rules": "Neighbors may pledge food or wheat at the Basin Common House. Give only what you can spare after keeping two nights of provisions. Until pledges are available, no rations are promised. Before dusk, of"
+          }
+        },
+        "outcome": "PROPOSED INSTITUTION 'Basin Emergency Grain Reserve': Neighbors may pledge food or wheat at the Basin Common House. Give only what you can spare after keeping two nights of provisions. Until pledges are available, no rations are promised. Before dusk, of (open for community vote)."
+      }
+    },
+    {
+      "id": "beat_3_drought",
+      "kind": "crisis_drought",
+      "chapterLabel": "ACT II \u00b7 THE GREAT DROUGHT",
+      "headline": "The Harvest Hits Zero",
+      "dayStart": 14,
+      "dayEnd": 19,
+      "focusRegion": "central_basin",
+      "startFrame": 1166,
+      "durationInFrames": 436,
+      "voDelayFrames": 12,
+      "voDurationSec": 13.368,
+      "audioFile": "audio/vo_beat_3_drought.mp3",
+      "narration": "On day fourteen, the drought began. The four farms yielded nothing. All twenty agents were still alive on day sixteen. The next day, only sixteen were. By day nineteen, fifteen.",
+      "captions": [
+        {
+          "startSec": 0.05,
+          "endSec": 3.863,
+          "text": "On day fourteen, the drought began. The four farms"
+        },
+        {
+          "startSec": 3.863,
+          "endSec": 7.98,
+          "text": "yielded nothing. All twenty agents were still alive on"
+        },
+        {
+          "startSec": 7.98,
+          "endSec": 11.64,
+          "text": "day sixteen. The next day, only sixteen were. By"
+        },
+        {
+          "startSec": 11.64,
+          "endSec": 13.318,
+          "text": "day nineteen, fifteen."
+        }
+      ],
+      "sfxCues": [
+        {
+          "offsetFrame": 0,
+          "file": "audio/sfx_boom.mp3",
+          "volume": 0.58
+        },
+        {
+          "offsetFrame": 18,
+          "file": "audio/sfx_alert.mp3",
+          "volume": 0.42
+        }
+      ],
+      "callouts": [
+        {
+          "day": 14,
+          "agent": "Elena",
+          "model": "gpt-6.2-astra",
+          "tag": "LIVE QUOTE",
+          "region": "central_basin",
+          "text": "Dax, would you advance me two meals today for the first three wheat Flintbank yields after the drought? Your sacks get filled before I "
+        },
+        {
+          "day": 14,
+          "agent": "Aria",
+          "model": "gpt-6.2-astra",
+          "tag": "LIVE QUOTE",
+          "region": "central_basin",
+          "text": "Maya, Soren, would one tally at Riverbank Shelter serve both reserve plans? Let\u2019s keep pledges separate from meals actually on hand and"
+        },
+        {
+          "day": 17,
+          "agent": "Tessa",
+          "model": "gpt-6.2-astra",
+          "tag": "LIVE QUOTE",
+          "region": "central_basin",
+          "text": "Soren, I went without supper last night. Could you spare one food before dusk? I\u2019ve nothing to trade today, but I can carry a message f"
+        }
+      ],
+      "dive": null
+    },
+    {
+      "id": "beat_4_dive2",
+      "kind": "mind_dive",
+      "chapterLabel": "MIND DIVE \u00b7 KIRA",
+      "headline": "Who Owns Your Supper?",
+      "dayStart": 14,
+      "dayEnd": 14,
+      "focusRegion": "central_basin",
+      "startFrame": 1602,
+      "durationInFrames": 422,
+      "voDelayFrames": 12,
+      "voDurationSec": 12.552,
+      "audioFile": "audio/vo_beat_4_dive2.mp3",
+      "narration": "On the drought's first day, Kira voted yes. Her private test was simple: anyone could check where a donated meal went, but nobody could claim the meal she kept.",
+      "captions": [
+        {
+          "startSec": 0.05,
+          "endSec": 3.778,
+          "text": "On the drought's first day, Kira voted yes. Her"
+        },
+        {
+          "startSec": 3.778,
+          "endSec": 7.823,
+          "text": "private test was simple: anyone could check where a"
+        },
+        {
+          "startSec": 7.823,
+          "endSec": 11.788,
+          "text": "donated meal went, but nobody could claim the meal"
+        },
+        {
+          "startSec": 11.788,
+          "endSec": 12.502,
+          "text": "she kept."
+        }
+      ],
+      "sfxCues": [
+        {
+          "offsetFrame": 0,
+          "file": "audio/sfx_whoosh.mp3",
+          "volume": 0.55
+        },
+        {
+          "offsetFrame": 14,
+          "file": "audio/sfx_gavel.mp3",
+          "volume": 0.5
+        }
+      ],
+      "callouts": [],
+      "dive": {
+        "index": 10,
+        "trace_id": "d14_aft_kira",
+        "day": 14,
+        "phase": "afternoon",
+        "agent_id": "kira",
+        "agent_name": "Kira",
+        "model": "gpt-6.2-astra",
+        "cognitive_tier": "deep",
+        "region": "central_basin",
+        "position": [
+          -9.89,
+          -10.0
+        ],
+        "drama_score": 6.2,
+        "perceived": "In Central River Basin (17 people nearby, 17 local structures). Inventory: food=3, wood=1, stone=2, ore=0. Discovered 2/6 regions. SEVERE RIVER DROUGHT (farms yield 0, foraging severely depleted).",
+        "thought": "I'll back Soren's reserve. If I put a meal in the pot, anyone can check where it went; if I keep it for supper, nobody has a claim on it.",
+        "action": {
+          "tool": "vote_institution",
+          "args": {
+            "vote": "yes",
+            "institution_id": "law_001",
+            "title": "Basin Emergency Grain Reserve"
+          }
+        },
+        "outcome": "Kira voted YES on 'Basin Emergency Grain Reserve' (2Y-0N)."
+      }
+    },
+    {
+      "id": "beat_5_expansion",
+      "kind": "timelapse",
+      "chapterLabel": "ACT III \u00b7 FACTIONS & FRONTIERS",
+      "headline": "Wheat Has a Price",
+      "dayStart": 20,
+      "dayEnd": 29,
+      "focusRegion": "golden_plains",
+      "startFrame": 2024,
+      "durationInFrames": 395,
+      "voDelayFrames": 12,
+      "voDurationSec": 12.0,
+      "audioFile": "audio/vo_beat_5_expansion.mp3",
+      "narration": "The basin already had a watchtower. Now Soren and Yara opened markets in the Golden Plains. Soren priced wheat in stone or wood. Kira wanted shared meals without a keeper.",
+      "captions": [
+        {
+          "startSec": 0.05,
+          "endSec": 3.521,
+          "text": "The basin already had a watchtower. Now Soren and"
+        },
+        {
+          "startSec": 3.521,
+          "endSec": 7.346,
+          "text": "Yara opened markets in the Golden Plains. Soren priced"
+        },
+        {
+          "startSec": 7.346,
+          "endSec": 10.746,
+          "text": "wheat in stone or wood. Kira wanted shared meals"
+        },
+        {
+          "startSec": 10.746,
+          "endSec": 11.95,
+          "text": "without a keeper."
+        }
+      ],
+      "sfxCues": [
+        {
+          "offsetFrame": 0,
+          "file": "audio/sfx_whoosh.mp3",
+          "volume": 0.4
+        },
+        {
+          "offsetFrame": 45,
+          "file": "audio/sfx_tick.mp3",
+          "volume": 0.25
+        },
+        {
+          "offsetFrame": 95,
+          "file": "audio/sfx_tick.mp3",
+          "volume": 0.25
+        },
+        {
+          "offsetFrame": 145,
+          "file": "audio/sfx_tick.mp3",
+          "volume": 0.25
+        }
+      ],
+      "callouts": [
+        {
+          "day": 22,
+          "agent": "Maya",
+          "model": "gpt-6.2-astra",
+          "tag": "LIVE QUOTE",
+          "region": "golden_plains",
+          "text": "Soren, would you build a house here by the Exchange? Four wood and one stone would get a roof over us before the next freeze. I can put"
+        },
+        {
+          "day": 24,
+          "agent": "Soren",
+          "model": "gpt-6.2-astra",
+          "tag": "BUILT",
+          "region": "golden_plains",
+          "text": "CONSTRUCTED MARKET 'Soren's Stubble Market' in Golden Plains at (41.03, 26.79) with sign '1 WHEAT FOR 1 STONE OR 2 WOOD ASK SOREN AT TH"
+        },
+        {
+          "day": 25,
+          "agent": "Yara",
+          "model": "gpt-6.2-astra",
+          "tag": "BUILT",
+          "region": "golden_plains",
+          "text": "CONSTRUCTED MARKET 'First Furrow Timber Yard' in Golden Plains at (66.43, 0.98) with sign 'OPENING BID: 2 WOOD FOR 1 STONE ASK YARA AT "
+        }
+      ],
+      "dive": null
+    },
+    {
+      "id": "beat_6_storm",
+      "kind": "crisis_storm",
+      "chapterLabel": "ACT IV \u00b7 FREEZING POINT",
+      "headline": "Cold Doubles the Cost",
+      "dayStart": 30,
+      "dayEnd": 35,
+      "focusRegion": "central_basin",
+      "startFrame": 2419,
+      "durationInFrames": 467,
+      "voDelayFrames": 12,
+      "voDurationSec": 14.4,
+      "audioFile": "audio/vo_beat_6_storm.mp3",
+      "narration": "On day thirty, a freezing storm doubled the food cost for anyone without shelter. Fourteen agents were alive that day. Six days into the storm, all fourteen were still alive.",
+      "captions": [
+        {
+          "startSec": 0.05,
+          "endSec": 4.064,
+          "text": "On day thirty, a freezing storm doubled the food"
+        },
+        {
+          "startSec": 4.064,
+          "endSec": 8.496,
+          "text": "cost for anyone without shelter. Fourteen agents were"
+        },
+        {
+          "startSec": 8.496,
+          "endSec": 12.176,
+          "text": "alive that day. Six days into the storm, all"
+        },
+        {
+          "startSec": 12.176,
+          "endSec": 14.35,
+          "text": "fourteen were still alive."
+        }
+      ],
+      "sfxCues": [
+        {
+          "offsetFrame": 0,
+          "file": "audio/sfx_boom.mp3",
+          "volume": 0.58
+        },
+        {
+          "offsetFrame": 18,
+          "file": "audio/sfx_alert.mp3",
+          "volume": 0.42
+        }
+      ],
+      "callouts": [
+        {
+          "day": 30,
+          "agent": "Rhea",
+          "model": "gpt-6.2-astra",
+          "tag": "LIVE QUOTE",
+          "region": "central_basin",
+          "text": "Aria, here\u2019s the supper I promised. I\u2019m setting it on the marked Riverbank shelf and crossing my pledge off the door. That\u2019s one meal, "
+        },
+        {
+          "day": 30,
+          "agent": "Cora",
+          "model": "gpt-6.2-astra",
+          "tag": "LIVE QUOTE",
+          "region": "central_basin",
+          "text": "I\u2019m leaving one meal on the Riverbank Shelter supper shelf and chalking +1 beside Aria\u2019s marker. If you\u2019re short tonight, take it and c"
+        },
+        {
+          "day": 31,
+          "agent": "Liam",
+          "model": "gpt-6.2-astra",
+          "tag": "LIVE QUOTE",
+          "region": "golden_plains",
+          "text": "I\u2019m putting one wheat on the supper shelf and chalking +1 beside it. Both markers point to this same shelf. If you need supper, take on"
+        }
+      ],
+      "dive": null
+    },
+    {
+      "id": "beat_7_dive3",
+      "kind": "mind_dive",
+      "chapterLabel": "MIND DIVE \u00b7 QUINN",
+      "headline": "The Vote That Counted",
+      "dayStart": 44,
+      "dayEnd": 44,
+      "focusRegion": "central_basin",
+      "startFrame": 2886,
+      "durationInFrames": 407,
+      "voDelayFrames": 12,
+      "voDurationSec": 12.048,
+      "audioFile": "audio/vo_beat_7_dive3.mp3",
+      "narration": "On day forty-four, Quinn thought like a skipper: a sack still on the road wasn't supper aboard. Quinn voted yes. Four votes to zero. The reserve became law.",
+      "captions": [
+        {
+          "startSec": 0.05,
+          "endSec": 3.955,
+          "text": "On day forty-four, Quinn thought like a skipper: a"
+        },
+        {
+          "startSec": 3.955,
+          "endSec": 7.859,
+          "text": "sack still on the road wasn't supper aboard. Quinn"
+        },
+        {
+          "startSec": 7.859,
+          "endSec": 11.686,
+          "text": "voted yes. Four votes to zero. The reserve became"
+        },
+        {
+          "startSec": 11.686,
+          "endSec": 11.998,
+          "text": "law."
+        }
+      ],
+      "sfxCues": [
+        {
+          "offsetFrame": 0,
+          "file": "audio/sfx_whoosh.mp3",
+          "volume": 0.55
+        },
+        {
+          "offsetFrame": 14,
+          "file": "audio/sfx_gavel.mp3",
+          "volume": 0.5
+        }
+      ],
+      "callouts": [],
+      "dive": {
+        "index": 0,
+        "trace_id": "d44_aft_quinn",
+        "day": 44,
+        "phase": "afternoon",
+        "agent_id": "quinn",
+        "agent_name": "Quinn",
+        "model": "gpt-6.2-astra",
+        "cognitive_tier": "deep",
+        "region": "central_basin",
+        "position": [
+          -1.4,
+          11.73
+        ],
+        "drama_score": 9.5,
+        "perceived": "In Central River Basin (3 people nearby, 20 local structures). Inventory: food=3, wood=7, stone=1, ore=1. Discovered 3/6 regions.",
+        "thought": "A skipper wouldn\u2019t count a sack still on the road as supper aboard. Soren\u2019s reserve gets my vote: keep two nights\u2019 meals, give freely, and chalk a pledge onto the shelf tally only when the grain arrives.",
+        "action": {
+          "tool": "vote_institution",
+          "args": {
+            "vote": "yes",
+            "institution_id": "law_001",
+            "title": "Basin Emergency Grain Reserve"
+          }
+        },
+        "outcome": "Quinn voted YES on 'Basin Emergency Grain Reserve' (4Y-0N). LAW ENACTED!"
+      }
+    },
+    {
+      "id": "beat_8_verdict",
+      "kind": "verdict",
+      "chapterLabel": "THE VERDICT \u00b7 DAY 45",
+      "headline": "What the Survivors Built",
+      "dayStart": 36,
+      "dayEnd": 45,
+      "focusRegion": "central_basin",
+      "startFrame": 3293,
+      "durationInFrames": 696,
+      "voDelayFrames": 12,
+      "voDurationSec": 18.6,
+      "audioFile": "audio/vo_beat_8_verdict.mp3",
+      "narration": "Day forty-five: fourteen survivors, thirty-six structures, twenty-six roads, and one law. The final inequality score, measured by Gini, was 0.3474. The run cost $10.55 and logged 737 traces.",
+      "captions": [
+        {
+          "startSec": 0.05,
+          "endSec": 4.601,
+          "text": "Day forty-five: fourteen survivors, thirty-six"
+        },
+        {
+          "startSec": 4.601,
+          "endSec": 9.745,
+          "text": "structures, twenty-six roads, and one law. The final"
+        },
+        {
+          "startSec": 9.745,
+          "endSec": 14.791,
+          "text": "inequality score, measured by Gini, was 0.3474. The"
+        },
+        {
+          "startSec": 14.791,
+          "endSec": 18.55,
+          "text": "run cost $10.55 and logged 737 traces."
+        }
+      ],
+      "sfxCues": [
+        {
+          "offsetFrame": 0,
+          "file": "audio/sfx_whoosh.mp3",
+          "volume": 0.42
+        },
+        {
+          "offsetFrame": 531,
+          "file": "audio/sfx_boom.mp3",
+          "volume": 0.5
+        }
+      ],
+      "callouts": [],
+      "dive": null
+    }
+  ],
+  "shorts": [
+    {
+      "diveIndex": 0,
+      "hookTitle": "The Fourth Yes",
+      "audioFile": "audio/vo_short_0.mp3",
+      "voDurationSec": 11.52,
+      "durationInFrames": 388,
+      "narration": "Quinn had a skipper's rule: a sack still on the road isn't supper aboard. On day forty-four, Quinn cast the fourth yes. The grain reserve became law.",
+      "captions": [
+        {
+          "startSec": 0.05,
+          "endSec": 3.391,
+          "text": "Quinn had a skipper's rule: a sack still on"
+        },
+        {
+          "startSec": 3.391,
+          "endSec": 7.586,
+          "text": "the road isn't supper aboard. On day forty-four, Quinn"
+        },
+        {
+          "startSec": 7.586,
+          "endSec": 11.47,
+          "text": "cast the fourth yes. The grain reserve became law."
+        }
+      ]
+    },
+    {
+      "diveIndex": 1,
+      "hookTitle": "Roofs Aren't Dinner",
+      "audioFile": "audio/vo_short_1.mp3",
+      "voDurationSec": 12.36,
+      "durationInFrames": 413,
+      "narration": "Maya saw enough roofs, no farm plots left, and one empty pantry: Kira's. On day six, she proposed a grain reserve stocked by whatever neighbors chose to give.",
+      "captions": [
+        {
+          "startSec": 0.05,
+          "endSec": 3.688,
+          "text": "Maya saw enough roofs, no farm plots left, and"
+        },
+        {
+          "startSec": 3.688,
+          "endSec": 7.643,
+          "text": "one empty pantry: Kira's. On day six, she proposed"
+        },
+        {
+          "startSec": 7.643,
+          "endSec": 11.915,
+          "text": "a grain reserve stocked by whatever neighbors chose to"
+        },
+        {
+          "startSec": 11.915,
+          "endSec": 12.31,
+          "text": "give."
+        }
+      ]
+    },
+    {
+      "diveIndex": 2,
+      "hookTitle": "A Dock Without Tolls",
+      "audioFile": "audio/vo_short_2.mp3",
+      "voDurationSec": 11.616,
+      "durationInFrames": 391,
+      "narration": "Quinn had timber and supper still in the pack. On day five, Quinn built Open Tide Dock. The sign told traders exactly what to expect: free mooring.",
+      "captions": [
+        {
+          "startSec": 0.05,
+          "endSec": 3.729,
+          "text": "Quinn had timber and supper still in the pack."
+        },
+        {
+          "startSec": 3.729,
+          "endSec": 7.248,
+          "text": "On day five, Quinn built Open Tide Dock. The"
+        },
+        {
+          "startSec": 7.248,
+          "endSec": 10.926,
+          "text": "sign told traders exactly what to expect: free"
+        },
+        {
+          "startSec": 10.926,
+          "endSec": 11.566,
+          "text": "mooring."
+        }
+      ]
+    }
+  ]
+}

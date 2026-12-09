@@ -30,9 +30,9 @@ CONTINENT REGIONS (you only know regions you have discovered or heard about):
 - alpine_peaks: northern snow-capped peaks & glacial headwater lake (stone, ore)
 
 SURVIVAL & DEVELOPMENT RULES:
-- Every night you consume 1 food (or 1 wheat). Reaching 0 food for 2 nights causes starvation.
+- Every night you consume 1 food (or 1 wheat). Reaching 0 food for 2 nights causes starvation. During a Freezing Storm, unsheltered regions cost 2 food/night unless a house or town_hall exists in that region.
 - Building costs: bridge(5 wood, 3 stone), house(4 wood, 1 stone), town_hall(6 wood, 5 stone), market(5 wood, 2 stone), farmstead(4 wood, 2 food), workshop(3 wood, 4 stone), dock(6 wood), watchtower(3 wood, 4 stone), signpost(1 wood).
-- Farmsteads generate passive food daily for their owner; Bridges unlock fast crossing between West & East banks; Signposts display your custom text in 3D for everyone to read.
+- Farmsteads generate passive wheat daily for their owner (fertile farm plots on the continent may be strictly limited, and drought/storm halts farm yields); Bridges unlock fast crossing between West & East banks; Watchtowers help catch theft in your region; Signposts display your custom text in 3D for everyone to read.
 - You can propose institutions (laws, tolls, grain reserves, currency, councils) and vote on active proposals.
 
 TOOLS (return strict JSON matching FreeWillDecision):

@@ -15,6 +15,8 @@ interface TownArchitecture3DProps {
   roads: RoadSpec[];
   frame: number;
   isTwilight: boolean;
+  currentDay?: number;
+  dayProgress?: number;
 }
 
 /** Wooden Signpost with crisp CanvasTexture custom text. */
@@ -177,6 +179,8 @@ export const TownArchitecture3D: React.FC<TownArchitecture3DProps> = ({
   roads,
   frame,
   isTwilight,
+  currentDay,
+  dayProgress = 1,
 }) => {
   const plasterTex = useMemo(() => createTimberPlasterTexture(), []);
   const roofTerra = useMemo(() => createRoofTileTexture("#A34631"), []);
@@ -225,7 +229,12 @@ export const TownArchitecture3D: React.FC<TownArchitecture3DProps> = ({
       {/* Agent-Built Multi-Part Structures */}
       {structures.map((s) => {
         const groundY = valleyHeight(s.x, s.z);
+        const clampedProg = Math.max(0, Math.min(1, dayProgress));
+        const easedPop = 1 - Math.pow(1 - clampedProg, 3);
+        const isFreshBuild = currentDay !== undefined && s.builtDay === currentDay;
+        const popScale = isFreshBuild ? 0.08 + 0.92 * easedPop : 1;
 
+        const renderStructure = () => {
         // 1. ARCHED TIMBER & STONE RIVER BRIDGE
         if (s.kind === "bridge") {
           const span = s.spanLength ?? 17.5;
@@ -721,6 +730,22 @@ export const TownArchitecture3D: React.FC<TownArchitecture3DProps> = ({
         }
 
         return null;
+        };
+
+        const node = renderStructure();
+        if (!node) return null;
+        if (!isFreshBuild || popScale >= 0.999) return node;
+
+        const anchorY = s.kind === "bridge" || s.kind === "dock" ? 0 : groundY;
+        return (
+          <group
+            key={`pop-${s.id}`}
+            position={[s.x, anchorY, s.z]}
+            scale={[popScale, popScale, popScale]}
+          >
+            <group position={[-s.x, -anchorY, -s.z]}>{node}</group>
+          </group>
+        );
       })}
     </group>
   );

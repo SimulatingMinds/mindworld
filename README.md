@@ -6,6 +6,30 @@ Built in public by **[@SimulatingMinds](https://www.youtube.com/@SimulatingMinds
 
 ---
 
+## Milestone 7 — High-Stakes Scarcity Experiment (`ep01_scarcity`) & Fern/Veritasium Audio-Scored Documentary Engine
+
+To test how 20 free-will GPT-6.2 agents behave under genuine survival pressure, the **`scarcity`** preset introduces **only 4 fertile farm plots across the entire `240×240` continent**, a **6-day Great Drought** (Days 14–19, farms yield 0), and a **6-day Freezing Storm** (Days 30–35, nightly food cost doubles to 2 in unsheltered regions).
+
+### What Happened (100% Unscripted — [data/ep01_scarcity/traces.jsonl](data/ep01_scarcity/traces.jsonl))
+- **Days 1–3 (The 4-Farm Monopoly):** Within 72 hours, **Yara**, **Dax**, **Soren**, and **Elena** claimed all 4 arable farm plots on the continent — locking the other 16 agents out of farming permanently.
+- **Day 6 (Political Deadlock):** **Maya** proposed the *Basin Emergency Grain Reserve*, but farm owner **Soren** proposed a competing *Voluntary Basin Grain Reserve* on the exact same day — stalling community consensus.
+- **Days 14–20 (The Great Drought):** With farm yields at zero and no enacted reserve, **6 agents starved to death** (`Tessa`, `Niko`, `Finn`, `Orla`, `Bram`, `Hugo`) while survivors bartered across **206 trades**.
+- **Days 30–35 (The Freezing Storm) & Day 44 Finale:** All **14/20 survivors** sheltered through the Freezing Storm across **36 structures** and **26 roads** — and on **Day 44**, **Quinn** finally cast the deciding `4Y-0N` vote enacting the *Basin Emergency Grain Reserve* (**27 days after the famine**).
+- **Total Live GPT-6.2 Cost:** **\$10.55** across **737 auditable traces** (`0` API errors; final Gini **0.347**).
+
+### Fern / Veritasium Audio-Scored Documentary Pipeline (`tools/build_episode_audio.py`)
+- **Automated Script & Expressive Voiceover:** `gpt-6.2-sol` authors a factual 9-beat documentary script + 3 vertical Short scripts directly from `traces.jsonl`; OpenAI `gpt-4o-mini-tts` synthesizes frame-timed narration MP3s with synced captions.
+- **100% Copyright-Free Procedural Sound Design:** Synthesizes a seamless D-minor dark-synth tension score (`score_bed.mp3`) + sub-bass boom drops, air-sweep whooshes, drought/storm sonar alerts, gavel hits, and UI telemetry ticks layered via `@remotion/media` `<Audio>`.
+- **Multi-Angle 3D Director:** Cold-open flash montage, 2.8s multi-biome camera cuts, building construction pop-in springs, live bottom-left agent quote ticker, drought/storm atmospheric grading, and glowing Mind-Dive causal trace cards.
+
+### Cold-Open Hook (`MindWorldEpisode`, 2m 13s Scored Documentary)
+![Documentary Cold Open Hook](docs/previews/episode_hook.png)
+
+### Great Drought Crisis Grading + Live GPT-6.2 Agent Quote Ticker
+![Great Drought Crisis & Live Ticker](docs/previews/episode_crisis.png)
+
+---
+
 ## Milestone 6 — Episode 1 Live GPT-6.2 Civilization Experiment (`ep01_live`)
 
 20 free-will GPT-6.2 agents lived for **45 simulated days** across the `240×240` continent with zero pre-assigned jobs, laws, currency, or buildings — and every single turn is published open-source in **[data/ep01_live/traces.jsonl](data/ep01_live/traces.jsonl)** (`900/900` auditable traces, **0 API errors**).
@@ -117,7 +141,8 @@ To run a rich 20-agent multi-week civilization cleanly inside a **\$35–\$50** 
 - [x] **Commit 3 — Articulated 3D Agents, A* Road Network & Modular Town Architecture:** Deterministic `120×120` A* terrain/bridge pathfinding, terrain-hugging cobblestone & dirt roads, 9 multi-part architectural building types, custom wooden signposts, automatic tree clearing, and 20 articulated 3D agents.
 - [x] **Commit 4 — Free-Will Cognitive Engine & Causal Trace Logger:** Zero-forced-role Python simulation (`sim/mindworld_sim/`), fog-of-war region discovery, open-ended building/speech/trade/institution-voting tools, `traces.jsonl` causal logger, 3-tier GPT-6.2 Cognitive Router, `BudgetGuard` (`--max-usd` + `--resume`), and emergent analytics (`metrics.json` + `mind_dives.json`).
 - [x] **Commit 5 — Cinematic "Mind Dive" Video Renderer:** Wired real `world_timeline.json`, `metrics.json`, and `mind_dives.json` straight into Remotion (`MindWorldEpisode`, `MindDiveShort`, `EpisodeThumbnail`), added 3D Mind-Dive beacon camera swoops, glassmorphic `PERCEIVED -> THOUGHT -> ACTION -> OUTCOME` causal trace cards, `@remotion/paths` animated Gini telemetry outro, `tools/sync_run.py`, and `tools/clean_voiceover.sh`.
-- [x] **Commit 6 — Episode 1 Live GPT-6.2 Experiment** *(this commit)*: Hardened the live GPT-6.2 engine (strict structured output schema, reasoning token budgets, calibrated 3-tier router, case-insensitive agent resolution), ran the 20-agent × 45-day live civilization (`ep01_live`, **\$7.89 total spend**, 900 traces, 0 errors, 92 structures, 3/3 enacted laws), published the complete raw open-source dataset under `data/ep01_live/`, and rendered the Episode 1 documentary + top 3 vertical Shorts for [@SimulatingMinds](https://www.youtube.com/@SimulatingMinds).
+- [x] **Commit 6 — Episode 1 Live GPT-6.2 Experiment:** Hardened the live GPT-6.2 engine (strict structured output schema, reasoning token budgets, calibrated 3-tier router, case-insensitive agent resolution), ran the 20-agent × 45-day live civilization (`ep01_live`, **\$7.89 total spend**, 900 traces, 0 errors, 92 structures, 3/3 enacted laws), and published the complete raw open-source dataset under `data/ep01_live/`.
+- [x] **Commit 7 — High-Stakes Scarcity Experiment & Fern/Veritasium Audio-Scored Documentary Engine** *(this commit)*: Added natural ecological scarcity (`scarcity` preset: 4-farm cap, Great Drought + Freezing Storm shocks, wider 3D spacing), ran `ep01_scarcity` (**\$10.55**, 737 traces, 6 deaths, 14/20 survivors, Day 44 reserve enactment), built `tools/build_episode_audio.py` (`gpt-4o-mini-tts` narration + procedural dark-synth score & SFX), and upgraded Remotion with cold-open flash cuts, multi-biome director, crisis grading, live quote ticker, and synced subtitles.
 
 ---
 
@@ -143,8 +168,11 @@ uv run python -m mindworld_sim.cli run --mode openai --preset full --max-usd 45.
 
 ### 2. Sync a Run & Render Videos (`tools/` + `studio/`, Node 20+)
 ```bash
-# Sync any simulation run (mock or live GPT-6.2) into studio/src/data/
-python3 tools/sync_run.py mock_ep01
+# Sync any simulation run (mock, ep01_live, or ep01_scarcity) into studio/src/data/
+python3 tools/sync_run.py ep01_scarcity
+
+# Generate Fern/Veritasium narration (gpt-4o-mini-tts), procedural dark-synth score, SFX & storyboard
+sim/.venv/bin/python tools/build_episode_audio.py ep01_scarcity
 
 # Optional: clean a voiceover recording with FFmpeg loudness normalization + noise reduction
 ./tools/clean_voiceover.sh raw_voiceover.wav clean_voiceover.wav

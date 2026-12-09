@@ -125,16 +125,28 @@ def analyze_mindworld_run(run_dir: Path) -> tuple[Path, Path]:
         "daily": daily_series,
     }
 
-    # 4. Extract Top 12 "Mind Dive" Moments (diverse across days & tools for cinematic video cards!)
+    # 4. Extract Top 12 "Mind Dive" Moments prioritizing narrative diversity
+    # (conflicts/thefts, rejected & enacted laws, proposals, landmarks, shock speeches, discoveries)
     ranked = sorted(traces, key=lambda t: (-t.drama_score, t.day))
     mind_dives: list[dict] = []
+    seen_ids: set[str] = set()
+    tool_cap: dict[str, int] = {
+        "take_or_dispute": 4,
+        "propose_institution": 3,
+        "vote_institution": 3,
+        "build_structure": 3,
+        "explore_move": 2,
+        "speak": 2,
+        "trade_offer": 2,
+    }
+    tool_used: Counter[str] = Counter()
     seen_day_tool: set[tuple[int, str]] = set()
-    for tr in ranked:
+
+    def _add_dive(tr: CausalTrace) -> None:
+        seen_ids.add(tr.trace_id)
         tool = str(tr.action.get("tool", "rest"))
-        key = (tr.day, tool)
-        if key in seen_day_tool:
-            continue
-        seen_day_tool.add(key)
+        tool_used[tool] += 1
+        seen_day_tool.add((tr.day, tool))
         mind_dives.append(
             {
                 "index": len(mind_dives),
@@ -154,8 +166,25 @@ def analyze_mindworld_run(run_dir: Path) -> tuple[Path, Path]:
                 "outcome": tr.outcome,
             }
         )
+
+    # Pass 1: Respect per-tool caps so conflicts, laws, builds, and discoveries all surface
+    for tr in ranked:
         if len(mind_dives) >= 12:
             break
+        tool = str(tr.action.get("tool", "rest"))
+        if (tr.day, tool) in seen_day_tool:
+            continue
+        if tool_used[tool] >= tool_cap.get(tool, 2):
+            continue
+        _add_dive(tr)
+
+    # Pass 2: Fill remaining slots up to 12 if needed
+    for tr in ranked:
+        if len(mind_dives) >= 12:
+            break
+        if tr.trace_id in seen_ids:
+            continue
+        _add_dive(tr)
 
     metrics_path = run_dir / "metrics.json"
     dives_path = run_dir / "mind_dives.json"

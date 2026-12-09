@@ -64,6 +64,8 @@ interface GenesisValley3DProps {
   shadowTarget?: [number, number, number];
   shadowSpan?: number;
   town?: TownSnapshot;
+  currentDay?: number;
+  dayProgress?: number;
 }
 
 export const GenesisValley3D: React.FC<GenesisValley3DProps> = ({
@@ -73,6 +75,8 @@ export const GenesisValley3D: React.FC<GenesisValley3DProps> = ({
   shadowTarget = [0, 0, 0],
   shadowSpan = 74,
   town,
+  currentDay,
+  dayProgress,
 }) => {
   const theme = ATMOSPHERE_THEMES[timeOfDay];
 
@@ -264,6 +268,8 @@ export const GenesisValley3D: React.FC<GenesisValley3DProps> = ({
             roads={town.roads}
             frame={frame}
             isTwilight={timeOfDay === "twilight"}
+            currentDay={currentDay}
+            dayProgress={dayProgress}
           />
           <ArticulatedAgents3D
             agents={town.agents}

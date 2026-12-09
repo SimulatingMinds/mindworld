@@ -24,7 +24,7 @@ export const EpisodeHud: React.FC<EpisodeHudProps> = ({
         position: "absolute",
         inset: 0,
         pointerEvents: "none",
-        padding: 36,
+        padding: "42px 44px 40px 44px",
         fontFamily:
           '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif',
         color: "#F8FAFC",
@@ -96,18 +96,35 @@ export const EpisodeHud: React.FC<EpisodeHudProps> = ({
         {daySnap.shock_event === "drought" && (
           <div
             style={{
-              background: "rgba(180, 83, 9, 0.34)",
+              background: "rgba(180, 83, 9, 0.42)",
               border: "2px solid #F59E0B",
               borderRadius: 999,
               padding: "12px 28px",
               fontSize: 20,
-              fontWeight: 800,
+              fontWeight: 900,
               letterSpacing: "0.08em",
               color: "#FEF3C7",
-              boxShadow: "0 0 28px rgba(245, 158, 11, 0.45)",
+              boxShadow: "0 0 28px rgba(245, 158, 11, 0.55)",
             }}
           >
-            SEVERE RIVER DROUGHT — FOOD YIELDS -65%
+            ⚠ GREAT DROUGHT — FARMS DRY · FORAGING DEPLETED
+          </div>
+        )}
+        {daySnap.shock_event === "storm" && (
+          <div
+            style={{
+              background: "rgba(12, 74, 110, 0.52)",
+              border: "2px solid #38BDF8",
+              borderRadius: 999,
+              padding: "12px 28px",
+              fontSize: 20,
+              fontWeight: 900,
+              letterSpacing: "0.08em",
+              color: "#E0F2FE",
+              boxShadow: "0 0 28px rgba(56, 189, 248, 0.55)",
+            }}
+          >
+            ❄ FREEZING STORM — 2 FOOD/NIGHT WITHOUT SHELTER
           </div>
         )}
 

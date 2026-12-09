@@ -18,6 +18,7 @@ import {
   MindDiveShort,
   MindWorldEpisode,
   getEpisodeDurationFrames,
+  getShortDurationFrames,
 } from "./compositions/MindWorldEpisode";
 
 export const RemotionRoot: React.FC = () => {
@@ -34,7 +35,10 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="MindDiveShort"
         component={MindDiveShort}
-        durationInFrames={450}
+        durationInFrames={getShortDurationFrames(0)}
+        calculateMetadata={({ props }) => ({
+          durationInFrames: getShortDurationFrames(Number(props.diveIndex ?? 0)),
+        })}
         fps={30}
         width={1080}
         height={1920}

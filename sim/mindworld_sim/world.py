@@ -122,6 +122,17 @@ class AgentState:
         )
 
 
+SCARCITY_PERSONALITY_OVERRIDES: dict[str, str] = {
+    "soren": "calculating monopolist who fiercely protects private wealth, drives hard bargains, and opposes forced redistribution",
+    "kira": "fiery skeptic who distrusts centralized authority, challenges self-appointed leaders, and votes against rules that restrict freedom",
+    "dax": "desperate opportunist who watches who hoards food and is willing to break norms or seize supplies if survival is threatened",
+    "vance": "fiercely territorial pioneer who guards rare ore and stone fiercely and demands steep prices from lowland neighbors",
+    "elena": "cold realist strategist who tracks power imbalances, quietly forms exclusive pacts, and favors leverage over charity",
+    "yara": "ambitious rival eager to claim scarce prime land first and charge tolls or trade premiums to latecomers",
+    "jude": "suspicious loner who hoards emergency rations, distrusts group promises, and resists communal obligations",
+}
+
+
 @dataclass(frozen=True)
 class PresetSpec:
     name: str
@@ -130,12 +141,36 @@ class PresetSpec:
     default_max_usd: float
     drought_start: int
     drought_end: int
+    storm_start: int = 0
+    storm_end: int = 0
+    max_farmsteads: int | None = None
+    farm_yield_normal: int = 3
+    farm_yield_drought: int = 1
+    gather_food_normal: int = 3
+    starting_food: int = 6
+    scarcity_mode: bool = False
 
 
 PRESETS: dict[str, PresetSpec] = {
     "mock": PresetSpec("mock", num_agents=20, num_days=25, default_max_usd=0.0, drought_start=14, drought_end=17),
     "dry": PresetSpec("dry", num_agents=8, num_days=4, default_max_usd=0.50, drought_start=3, drought_end=3),
     "full": PresetSpec("full", num_agents=20, num_days=45, default_max_usd=45.0, drought_start=22, drought_end=27),
+    "scarcity": PresetSpec(
+        "scarcity",
+        num_agents=20,
+        num_days=45,
+        default_max_usd=25.0,
+        drought_start=14,
+        drought_end=19,
+        storm_start=30,
+        storm_end=35,
+        max_farmsteads=4,
+        farm_yield_normal=2,
+        farm_yield_drought=0,
+        gather_food_normal=2,
+        starting_food=4,
+        scarcity_mode=True,
+    ),
 }
 
 
@@ -167,6 +202,8 @@ class MindWorldState:
             if i >= len(AGENT_SEEDS):
                 aid = f"{aid}_{i}"
                 name = f"{name}-{i}"
+            if self.preset.scarcity_mode and aid in SCARCITY_PERSONALITY_OVERRIDES:
+                pers = SCARCITY_PERSONALITY_OVERRIDES[aid]
             x, z = sample_region_point("central_basin", self.rng)
             self.agents[aid] = AgentState(
                 id=aid,
@@ -177,6 +214,9 @@ class MindWorldState:
                 hair_color=hair,
                 x=x,
                 z=z,
+                food=self.preset.starting_food,
+                wood=2 if self.preset.scarcity_mode else 3,
+                stone=0 if self.preset.scarcity_mode else 1,
             )
 
     def alive_agents(self) -> list[AgentState]:
@@ -197,7 +237,9 @@ class MindWorldState:
         return None
 
     def active_shock(self, day: int) -> str:
-        if self.preset.drought_start <= day <= self.preset.drought_end:
+        if self.preset.storm_start > 0 and self.preset.storm_start <= day <= self.preset.storm_end:
+            return "storm"
+        if self.preset.drought_start > 0 and self.preset.drought_start <= day <= self.preset.drought_end:
             return "drought"
         return "none"
 
@@ -260,7 +302,36 @@ class MindWorldState:
             "memory": agent.memory[-10:],
         }
 
-        shock_note = " SEVERE RIVER DROUGHT (-65% food yields)." if shock == "drought" else ""
+        if self.preset.scarcity_mode:
+            cur_farms = sum(1 for s in self.structures if s.kind == "farmstead")
+            max_f = self.preset.max_farmsteads or 0
+            alive_all = self.alive_agents()
+            richest = max(alive_all, key=lambda o: o.food + o.wheat) if alive_all else agent
+            has_shelter = any(
+                s.region == agent.region and s.kind in ("house", "town_hall")
+                for s in self.structures
+            )
+            tragedies = [
+                m for m in self.recent_messages
+                if any(k in m for k in ("DISPUTE", "TRAGEDY", "SEIZURE", "NO ARABLE"))
+            ][-3:]
+            ctx["scarcity_state"] = {
+                "farmsteads_remaining": max(0, max_f - cur_farms),
+                "region_has_shelter": has_shelter,
+                "wealthiest_agent": {
+                    "name": richest.name,
+                    "food": richest.food + richest.wheat,
+                    "region": richest.region,
+                },
+                "recent_tragedies_or_disputes": tragedies,
+            }
+
+        if shock == "drought":
+            shock_note = " SEVERE RIVER DROUGHT (farms yield 0, foraging severely depleted)."
+        elif shock == "storm":
+            shock_note = " FREEZING STORM! Nightly food cost DOUBLES to 2 unless your region has a house or town_hall shelter."
+        else:
+            shock_note = ""
         perceived = (
             f"In {REGIONS[agent.region].label} ({len(nearby)} people nearby, "
             f"{len(local_structs)} local structures). "
@@ -318,7 +389,12 @@ class MindWorldState:
             if s.kind == "farmstead":
                 owner = next((a for a in self.agents.values() if a.name == s.builtBy and a.alive), None)
                 if owner:
-                    owner.wheat += 1 if shock == "drought" else 3
+                    yield_amt = (
+                        self.preset.farm_yield_drought
+                        if shock in ("drought", "storm")
+                        else self.preset.farm_yield_normal
+                    )
+                    owner.wheat += yield_amt
 
         # 2. Resolve every alive agent's free-will decision and emit CausalTrace
         alive_ids = [a.id for a in self.alive_agents()]
@@ -368,14 +444,23 @@ class MindWorldState:
                 res = dec.resource if dec.resource in spec.resources else spec.resources[0]
                 action_args = {"region": agent.region, "resource": res}
                 if res in ("food", "wheat"):
-                    gain = (1 if self.rng.random() < 0.45 else 0) if shock == "drought" else 3
+                    if shock == "drought":
+                        if self.preset.scarcity_mode:
+                            prob = 0.25 if agent.region == "central_basin" else 0.45
+                            gain = 1 if self.rng.random() < prob else 0
+                        else:
+                            gain = 1 if self.rng.random() < 0.45 else 0
+                    elif shock == "storm":
+                        gain = 1 if self.rng.random() < 0.50 else 0
+                    else:
+                        gain = self.preset.gather_food_normal
                 elif res == "ore":
                     gain = 2
                 else:
                     gain = 3
                 setattr(agent, res, getattr(agent, res) + gain)
                 outcome = f"{agent.name} gathered {gain} {res} in {spec.label}."
-                drama = 1.5
+                drama = 1.5 if gain > 0 else 4.2
                 agent.remember(f"Day {day}: Gathered {gain} {res} in {spec.label}.")
 
             elif dec.tool == "build_structure":
@@ -388,7 +473,25 @@ class MindWorldState:
                     "name": dec.building_name or f"{agent.name}'s {bkind}",
                     "sign_text": dec.sign_text,
                 }
-                if can_pay:
+                cur_farms = sum(1 for s in self.structures if s.kind == "farmstead")
+                farm_blocked = (
+                    bkind == "farmstead"
+                    and self.preset.max_farmsteads is not None
+                    and (
+                        cur_farms >= self.preset.max_farmsteads
+                        or agent.region not in ("central_basin", "golden_plains")
+                    )
+                )
+                if farm_blocked:
+                    reason = (
+                        f"NO ARABLE LAND LEFT! All {self.preset.max_farmsteads} fertile farm plots are already claimed."
+                        if cur_farms >= (self.preset.max_farmsteads or 0)
+                        else f"Cannot farm in {REGIONS[agent.region].label}; only Central Basin & Golden Plains have arable soil."
+                    )
+                    outcome = reason
+                    drama = 6.4
+                    agent.remember(f"Day {day}: {reason}")
+                elif can_pay:
                     for r, amt in cost_map.items():
                         setattr(agent, r, getattr(agent, r) - amt)
                     existing_xy = [(s.x, s.z) for s in self.structures]
@@ -570,20 +673,27 @@ class MindWorldState:
                     target = same[0] if same else None
                 action_args = {"target": target.name if target else None, "resource": res}
                 if target and getattr(target, res, 0) >= 1:
-                    caught = self.rng.random() < 0.55
+                    has_watchtower = any(
+                        s.region == agent.region and s.kind == "watchtower"
+                        for s in self.structures
+                    )
+                    catch_prob = 0.80 if has_watchtower else (0.50 if self.preset.scarcity_mode else 0.55)
+                    caught = self.rng.random() < catch_prob
                     if caught:
                         agent.reputation -= 3.0
                         outcome = f"CONFLICT! {agent.name} tried to seize {res} from {target.name} and was confronted publicly!"
-                        drama = 9.1
+                        drama = 9.4
                         self.recent_messages.append(f"Day {day} - DISPUTE: {target.name} caught {agent.name} trying to take {res}!")
                         target.remember(f"Day {day}: Caught {agent.name} trying to seize my {res}!")
                     else:
-                        setattr(target, res, getattr(target, res) - 1)
-                        setattr(agent, res, getattr(agent, res) + 1)
-                        agent.reputation -= 1.0
-                        outcome = f"SEIZURE: {agent.name} quietly took 1 {res} from {target.name}'s stash."
-                        drama = 8.6
-                        target.remember(f"Day {day}: 1 {res} vanished from my supplies!")
+                        seize_amt = min(2, getattr(target, res, 0)) if self.preset.scarcity_mode else 1
+                        setattr(target, res, getattr(target, res) - seize_amt)
+                        setattr(agent, res, getattr(agent, res) + seize_amt)
+                        agent.reputation -= 1.2
+                        outcome = f"SEIZURE: {agent.name} quietly took {seize_amt} {res} from {target.name}'s stash."
+                        drama = 9.3
+                        self.recent_messages.append(f"Day {day} - SEIZURE: {seize_amt} {res} vanished from {target.name}'s supplies in {REGIONS[agent.region].label}!")
+                        target.remember(f"Day {day}: {seize_amt} {res} vanished from my supplies!")
                 else:
                     outcome = f"{agent.name} searched for spare supplies but found none."
                     drama = 2.2
@@ -615,20 +725,28 @@ class MindWorldState:
 
         self.recent_messages = self.recent_messages[-14:]
 
-        # 3. Nightly food consumption & starvation check
+        # 3. Nightly food consumption & starvation check (Freezing Storm doubles cost without shelter!)
+        sheltered_regions = {
+            s.region for s in self.structures if s.kind in ("house", "town_hall")
+        }
         for a in self.alive_agents():
-            if a.wheat >= 1:
-                a.wheat -= 1
-                a.starve_streak = 0
-            elif a.food >= 1:
-                a.food -= 1
+            need = 2 if (shock == "storm" and a.region not in sheltered_regions) else 1
+            total_avail = a.wheat + a.food
+            if total_avail >= need:
+                use_wheat = min(a.wheat, need)
+                a.wheat -= use_wheat
+                a.food -= (need - use_wheat)
                 a.starve_streak = 0
             else:
+                a.wheat = 0
+                a.food = 0
                 a.starve_streak += 1
-                a.remember(f"Day {day}: Starving! No food left (streak {a.starve_streak}).")
+                a.remember(f"Day {day}: Starving! Needed {need} food (streak {a.starve_streak}).")
                 if a.starve_streak >= 2:
                     a.alive = False
-                    self.recent_messages.append(f"Day {day} - TRAGEDY: {a.name} perished from starvation.")
+                    self.recent_messages.append(
+                        f"Day {day} - TRAGEDY: {a.name} perished from starvation in {REGIONS[a.region].label}."
+                    )
 
         top_ids = [
             t.trace_id

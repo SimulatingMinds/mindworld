@@ -31,7 +31,7 @@ def main() -> None:
     run_p = sub.add_parser("run", help="Run a new or resumed free-will civilization simulation")
     run_p.add_argument("--run-id", required=True, help="Run directory name under sim/runs/")
     run_p.add_argument("--mode", choices=["mock", "openai"], default="mock")
-    run_p.add_argument("--preset", choices=["mock", "dry", "full"], default="mock")
+    run_p.add_argument("--preset", choices=["mock", "dry", "full", "scarcity"], default="mock")
     run_p.add_argument("--max-usd", type=float, default=None, help="Hard USD budget cap")
     run_p.add_argument("--seed", type=int, default=42)
     run_p.add_argument("--resume", action="store_true")
