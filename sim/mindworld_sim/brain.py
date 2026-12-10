@@ -67,6 +67,7 @@ class OpenAICognitiveBrain:
         router: CognitiveRouter | None = None,
         concurrency: int = 10,
         api_key: str | None = None,
+        service_tier: str | None = None,
     ) -> None:
         key = api_key or os.getenv("OPENAI_API_KEY")
         if not key:
@@ -78,6 +79,7 @@ class OpenAICognitiveBrain:
         self.budget = budget
         self.router = router or CognitiveRouter()
         self.sem = asyncio.Semaphore(concurrency)
+        self.service_tier = service_tier
 
     def _estimate_batch_usd(
         self,
@@ -107,7 +109,12 @@ class OpenAICognitiveBrain:
             f"PERCEIVED WORLD STATE JSON:\n{json.dumps(context, separators=(',', ':'))}"
         )
         is_reasoning = model.startswith(("gpt-6", "gpt-5", "o1", "o3", "o4"))
-        max_tok = 1600 if tier == "deep" else (1000 if tier == "deliberate" else 800)
+        if "astra" in model or model.startswith(("o1", "o3", "o4")):
+            max_tok = 1200
+        elif is_reasoning:
+            max_tok = 900
+        else:
+            max_tok = 450
         kwargs: dict = {
             "model": model,
             "messages": [
@@ -117,8 +124,10 @@ class OpenAICognitiveBrain:
             "response_format": FreeWillDecision,
             "max_completion_tokens": max_tok,
         }
+        if self.service_tier:
+            kwargs["service_tier"] = self.service_tier
         if not is_reasoning:
-            kwargs["temperature"] = 0.75
+            kwargs["temperature"] = 0.7
         else:
             kwargs["reasoning_effort"] = "low"
 
@@ -138,11 +147,13 @@ class OpenAICognitiveBrain:
                             cached=cached,
                             completion=int(u.completion_tokens or 0),
                         )
+                        actual_tier = getattr(resp, "service_tier", None) or kwargs.get("service_tier")
                         cost = self.budget.record_usage(
                             model=model,
                             prompt_tokens=tok.prompt,
                             cached_tokens=tok.cached,
                             completion_tokens=tok.completion,
+                            is_flex=(actual_tier == "flex"),
                         )
                     parsed = resp.choices[0].message.parsed
                     if parsed is None:
@@ -156,11 +167,21 @@ class OpenAICognitiveBrain:
                 except Exception as exc:
                     last_err = exc
                     msg = str(exc)
-                    print(f"[warn] {agent_id} ({model}) attempt {attempt + 1}: {type(exc).__name__}: {msg[:180]}")
-                    # If reasoning_effort isn't supported on a model alias, drop it and retry cleanly
-                    if "reasoning_effort" in msg and "reasoning_effort" in kwargs:
+                    err_name = type(exc).__name__
+                    print(f"[warn] {agent_id} ({model}) attempt {attempt + 1}: {err_name}: {msg[:180]}")
+                    # Transient flex capacity 429: retry flex once, then fall back for THIS call only
+                    if err_name == "RateLimitError" and kwargs.get("service_tier") == "flex":
+                        if attempt >= 1:
+                            kwargs.pop("service_tier", None)
+                        await asyncio.sleep(1.5 * (attempt + 1))
+                        continue
+                    # Permanent unsupported service_tier / reasoning_effort (400 BadRequestError)
+                    if "service_tier" in msg and "service_tier" in kwargs:
+                        kwargs.pop("service_tier", None)
+                        self.service_tier = None
+                    elif "reasoning_effort" in msg and "reasoning_effort" in kwargs:
                         kwargs.pop("reasoning_effort", None)
-                    elif "length" in msg.lower() or type(exc).__name__ == "LengthFinishReasonError":
+                    elif "length" in msg.lower() or err_name == "LengthFinishReasonError":
                         kwargs["max_completion_tokens"] = int(kwargs.get("max_completion_tokens", max_tok)) + 600
                     await asyncio.sleep(0.6 * (attempt + 1))
 
@@ -252,6 +273,72 @@ async def probe_available_models(api_key: str | None = None) -> dict[str, str]:
         except Exception as exc:
             status[m] = f"UNAVAILABLE ({type(exc).__name__}: {str(exc)[:110]})"
     return status
+
+
+async def probe_models_list(models: list[str], api_key: str | None = None) -> dict[str, dict]:
+    """Probe a list of models for structured FreeWillDecision support AND service_tier='flex' support."""
+    key = api_key or os.getenv("OPENAI_API_KEY")
+    if not key:
+        raise RuntimeError("OPENAI_API_KEY not set in environment or .env")
+    client = AsyncOpenAI(api_key=key)
+    out: dict[str, dict] = {}
+    for m in models:
+        is_reasoning = m.startswith(("gpt-6", "gpt-5", "o1", "o3", "o4"))
+        base_req: dict = {
+            "model": m,
+            "messages": [
+                {"role": "system", "content": "Return a valid FreeWillDecision JSON."},
+                {"role": "user", "content": "Gather food in central_basin."},
+            ],
+            "response_format": FreeWillDecision,
+            "max_completion_tokens": 700 if is_reasoning else 220,
+        }
+        if is_reasoning:
+            base_req["reasoning_effort"] = "low"
+
+        # First test with service_tier='flex' (50% discount) to check flex support simultaneously!
+        flex_supported = False
+        ok = False
+        detail = ""
+        try:
+            flex_req = dict(base_req, service_tier="flex")
+            resp = await client.beta.chat.completions.parse(**flex_req)
+            parsed = resp.choices[0].message.parsed
+            if parsed is not None:
+                ok = True
+                flex_supported = True
+                detail = f"OK [flex=YES] (tool={parsed.tool})"
+        except Exception as flex_exc:
+            # Retry standard tier without service_tier (and strip reasoning_effort if unsupported)
+            std_req = dict(base_req)
+            if "reasoning_effort" in str(flex_exc):
+                std_req.pop("reasoning_effort", None)
+            try:
+                resp = await client.beta.chat.completions.parse(**std_req)
+                parsed = resp.choices[0].message.parsed
+                if parsed is not None:
+                    ok = True
+                    detail = f"OK [flex=NO] (tool={parsed.tool})"
+                else:
+                    detail = "FAILED (parsed=None)"
+            except Exception as std_exc:
+                if "reasoning_effort" in str(std_exc) and "reasoning_effort" in std_req:
+                    std_req.pop("reasoning_effort", None)
+                    try:
+                        resp = await client.beta.chat.completions.parse(**std_req)
+                        parsed = resp.choices[0].message.parsed
+                        if parsed is not None:
+                            ok = True
+                            detail = f"OK [flex=NO, no-effort] (tool={parsed.tool})"
+                        else:
+                            detail = "FAILED (parsed=None)"
+                    except Exception as exc3:
+                        detail = f"UNAVAILABLE ({type(exc3).__name__}: {str(exc3)[:100]})"
+                else:
+                    detail = f"UNAVAILABLE ({type(std_exc).__name__}: {str(std_exc)[:100]})"
+
+        out[m] = {"ok": ok, "flex": flex_supported, "detail": detail}
+    return out
 
 
 class MockCognitiveBrain:

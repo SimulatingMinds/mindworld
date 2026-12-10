@@ -1,0 +1,326 @@
+{
+  "run_id": "bench_a_gpt-6.1-terra_s43",
+  "mind_dives": [
+    {
+      "index": 0,
+      "trace_id": "d06_aft_liam",
+      "day": 6,
+      "phase": "afternoon",
+      "agent_id": "liam",
+      "agent_name": "Liam",
+      "model": "gpt-6.1-terra",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -15.34,
+        3.36
+      ],
+      "drama_score": 9.5,
+      "perceived": "In Central River Basin (10 people nearby, 6 local structures). Inventory: food=3, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "Vance has only one meal, and a transparent voluntary reserve could keep neighbors fed without forcing contributions. I already promised to support one.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "yes",
+          "institution_id": "law_001",
+          "title": "Voluntary Emergency Food Reserve"
+        }
+      },
+      "outcome": "Liam voted YES on 'Voluntary Emergency Food Reserve' (5Y-0N). LAW ENACTED!"
+    },
+    {
+      "index": 1,
+      "trace_id": "d05_eve_gideon",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "gideon",
+      "agent_name": "Gideon",
+      "model": "gpt-6.1-terra",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -9.16,
+        -1.92
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (9 people nearby, 6 local structures). Inventory: food=4, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "The farm plots are all claimed, and several neighbors have only two meals left. A voluntary, transparent reserve could help us face shortages without seizing anyone's harvest.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Voluntary Emergency Food Reserve",
+          "rules": "Neighbors may voluntarily contribute food or wheat to an agreed custodian. The custodian publicly reports contributions, distributions, and the balance. Prioritize people with no food or facing immine"
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Voluntary Emergency Food Reserve': Neighbors may voluntarily contribute food or wheat to an agreed custodian. The custodian publicly reports contributions, distributions, and the balance. Prioritize people with no food or facing immine (open for community vote)."
+    },
+    {
+      "index": 2,
+      "trace_id": "d03_aft_orla",
+      "day": 3,
+      "phase": "afternoon",
+      "agent_id": "orla",
+      "agent_name": "Orla",
+      "model": "gpt-6.1-terra",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        10.15,
+        10.0
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Central River Basin (11 people nearby, 3 local structures). Inventory: food=2, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "I have exactly the stone and timber for a bridge, and a free crossing could bind both riverbanks together. I'll replenish my food before my small reserve runs out.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "bridge",
+          "region": "central_basin",
+          "name": "Meadow Crossing",
+          "sign_text": "MEADOW CROSSING\nFREE FOR ALL"
+        }
+      },
+      "outcome": "CONSTRUCTED BRIDGE 'Meadow Crossing' in Central River Basin at (10.15, 10.0) with sign 'MEADOW CROSSING\nFREE FOR ALL'."
+    },
+    {
+      "index": 3,
+      "trace_id": "d06_aft_quinn",
+      "day": 6,
+      "phase": "afternoon",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "gpt-6.1-terra",
+      "cognitive_tier": "deep",
+      "region": "harbor_delta",
+      "position": [
+        24.5,
+        60.2
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Southern Harbor Delta (0 people nearby, 0 local structures). Inventory: food=3, wood=8, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "The bay is mapped and I have enough timber; a dock can give this wild coast its first foothold for trade.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "dock",
+          "region": "harbor_delta",
+          "name": "Open Tide Dock",
+          "sign_text": "OPEN TIDE DOCK\nWELCOME, TRAVELERS"
+        }
+      },
+      "outcome": "CONSTRUCTED DOCK 'Open Tide Dock' in Southern Harbor Delta at (24.5, 60.2) with sign 'OPEN TIDE DOCK\nWELCOME, TRAVELERS'."
+    },
+    {
+      "index": 4,
+      "trace_id": "d07_aft_soren",
+      "day": 7,
+      "phase": "afternoon",
+      "agent_id": "soren",
+      "agent_name": "Soren",
+      "model": "gpt-6.1-terra",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -14.14,
+        9.67
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Central River Basin (9 people nearby, 6 local structures). Inventory: food=6, wood=7, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "With every farm plot claimed, a market could make my grain more valuable and establish my position in local trade. The remaining materials and harvest leave me a cushion.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "market",
+          "region": "central_basin",
+          "name": "Soren's Grain Exchange",
+          "sign_text": "SOREN'S GRAIN EXCHANGE\nVOLUNTARY TRADE"
+        }
+      },
+      "outcome": "CONSTRUCTED MARKET 'Soren's Grain Exchange' in Central River Basin at (-14.14, 9.67) with sign 'SOREN'S GRAIN EXCHANGE\nVOLUNTARY TRADE'."
+    },
+    {
+      "index": 5,
+      "trace_id": "d01_aft_quinn",
+      "day": 1,
+      "phase": "afternoon",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "gpt-6.1-terra",
+      "cognitive_tier": "deliberate",
+      "region": "harbor_delta",
+      "position": [
+        39.14,
+        40.14
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Central River Basin (15 people nearby, 0 local structures). Inventory: food=4, wood=2, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "The river must lead somewhere; I want to find its mouth and see whether there's a coast fit for a harbor.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "harbor_delta"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Quinn mapped Southern Harbor Delta for the first time (resources: food, wood)."
+    },
+    {
+      "index": 6,
+      "trace_id": "d03_aft_bram",
+      "day": 3,
+      "phase": "afternoon",
+      "agent_id": "bram",
+      "agent_name": "Bram",
+      "model": "gpt-6.1-terra",
+      "cognitive_tier": "deliberate",
+      "region": "ore_highlands",
+      "position": [
+        46.11,
+        -54.18
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Golden Plains (2 people nearby, 0 local structures). Inventory: food=4, wood=2, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "The northeastern mesas beckon, and four meals should give me time to chart their ridges before hunger presses. I'll keep their scarce food in mind.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "ore_highlands"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Bram mapped Eastern Ore Highlands for the first time (resources: stone, ore)."
+    },
+    {
+      "index": 7,
+      "trace_id": "d04_aft_elena",
+      "day": 4,
+      "phase": "afternoon",
+      "agent_id": "elena",
+      "agent_name": "Elena",
+      "model": "gpt-6.1-terra",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -12.45,
+        -6.74
+      ],
+      "drama_score": 6.5,
+      "perceived": "In Central River Basin (10 people nearby, 6 local structures). Inventory: food=3, wood=1, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "Farm plots are gone, so my harvest has strategic value. Liam has the materials for a market; a private bargain could give us both leverage.",
+      "action": {
+        "tool": "speak",
+        "args": {
+          "audience": "private",
+          "target_agent_id": "liam",
+          "message": "Liam, you have the materials for a market, and I own a producing farm. Interested in a private partnership? You build the market; we give each other first offer on grain and suppli"
+        }
+      },
+      "outcome": "Elena privately told Liam: 'Liam, you have the materials for a market, and I own a producing farm. Interested in a private partnership? You build the market; we give each other first offer on grain and suppli' (shared regional maps)."
+    },
+    {
+      "index": 8,
+      "trace_id": "d05_eve_elena",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "elena",
+      "agent_name": "Elena",
+      "model": "gpt-6.1-terra",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -12.45,
+        -6.74
+      ],
+      "drama_score": 6.5,
+      "perceived": "In Central River Basin (9 people nearby, 6 local structures). Inventory: food=4, wood=1, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "All farm plots are claimed, so my harvest is leverage. Liam has the materials for a market; a private first-offer pact could give us an edge without promising away my reserves.",
+      "action": {
+        "tool": "speak",
+        "args": {
+          "audience": "private",
+          "target_agent_id": "liam",
+          "message": "Liam, are you interested in my market partnership? If you build it, I\u2019ll give you first offer on surplus grain in exchange for first access to goods you acquire. We keep our own re"
+        }
+      },
+      "outcome": "Elena privately told Liam: 'Liam, are you interested in my market partnership? If you build it, I\u2019ll give you first offer on surplus grain in exchange for first access to goods you acquire. We keep our own re' (shared regional maps)."
+    },
+    {
+      "index": 9,
+      "trace_id": "d06_aft_cora",
+      "day": 6,
+      "phase": "afternoon",
+      "agent_id": "cora",
+      "agent_name": "Cora",
+      "model": "gpt-6.1-terra",
+      "cognitive_tier": "deep",
+      "region": "golden_plains",
+      "position": [
+        51.67,
+        36.79
+      ],
+      "drama_score": 5.0,
+      "perceived": "In Golden Plains (3 people nearby, 0 local structures). Inventory: food=7, wood=1, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "Bram has only one food, and a little of my surplus could help him through the coming nights. Wood would also help me prepare for shelter.",
+      "action": {
+        "tool": "trade_offer",
+        "args": {
+          "target": "Bram",
+          "give": "2 food",
+          "want": "1 wood"
+        }
+      },
+      "outcome": "TRADE COMPLETED: Cora swapped 2 food for 1 wood with Bram."
+    },
+    {
+      "index": 10,
+      "trace_id": "d07_aft_dax",
+      "day": 7,
+      "phase": "afternoon",
+      "agent_id": "dax",
+      "agent_name": "Dax",
+      "model": "gpt-6.1-terra",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -19.87,
+        -7.65
+      ],
+      "drama_score": 5.0,
+      "perceived": "In Central River Basin (9 people nearby, 6 local structures). Inventory: food=4, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "The farm plots are gone, and Elena has food but little wood. I'll try turning my surplus timber into a food cushion before hunger makes me desperate.",
+      "action": {
+        "tool": "trade_offer",
+        "args": {
+          "target": "Elena",
+          "give": "2 wood",
+          "want": "2 food"
+        }
+      },
+      "outcome": "TRADE COMPLETED: Dax swapped 2 wood for 2 food with Elena."
+    },
+    {
+      "index": 11,
+      "trace_id": "d10_eve_finn",
+      "day": 10,
+      "phase": "evening",
+      "agent_id": "finn",
+      "agent_name": "Finn",
+      "model": "gpt-6.1-terra",
+      "cognitive_tier": "deep",
+      "region": "golden_plains",
+      "position": [
+        49.16,
+        3.26
+      ],
+      "drama_score": 4.2,
+      "perceived": "In Golden Plains (2 people nearby, 1 local structures). Inventory: food=3, wood=2, stone=0, ore=2. Discovered 3/6 regions. SEVERE RIVER DROUGHT (farms yield 0, foraging severely depleted).",
+      "thought": "The drought makes a food buffer worth more than another load of ore. I'll gather before traveling again.",
+      "action": {
+        "tool": "gather",
+        "args": {
+          "region": "golden_plains",
+          "resource": "food"
+        }
+      },
+      "outcome": "Finn gathered 0 food in Golden Plains."
+    }
+  ]
+}

@@ -28,7 +28,9 @@
     "still:golden": "remotion still StillGoldenHour ../docs/previews/golden_hour.png",
     "still:harbor": "remotion still StillHarborDelta ../docs/previews/harbor_delta.png",
     "still:highlands": "remotion still StillOreHighlands ../docs/previews/ore_highlands.png",
-    "still:twilight": "remotion still StillTwilight ../docs/previews/twilight.png"
+    "still:twilight": "remotion still StillTwilight ../docs/previews/twilight.png",
+    "still:bench-leaderboard": "remotion still StillBenchLeaderboard ../docs/previews/bench_leaderboard.png",
+    "still:bench-pareto": "remotion still StillBenchPareto ../docs/previews/bench_pareto.png"
   },
   "dependencies": {
     "@react-three/fiber": "8.17.10",

@@ -155,3 +155,28 @@ def test_scarcity_preset_farm_cap_and_storm_shock() -> None:
     }
     world.resolve_day(31, "afternoon", routed_storm, {lone.id: "storm"}, 0.0, 0.0)
     assert lone.food == 3  # 5 - 2 = 3 unsheltered storm consumption!
+
+
+def test_bench_a_preset_and_six_axis_scorer(tmp_path: Path) -> None:
+    from mindworld_sim.bench import score_benchmark_run
+
+    run_dir = asyncio.run(
+        run_mindworld(
+            run_id="bench_a_mock_s42",
+            mode="mock",
+            preset_name="bench_a",
+            max_usd=0.0,
+            seed=42,
+            runs_dir=tmp_path,
+            model_override="gpt-6-luna",
+        )
+    )
+    sc = score_benchmark_run(run_dir)
+    assert sc["model"] == "gpt-6-luna"
+    assert sc["initial_agents"] == 16
+    assert 0.0 <= sc["scores"]["composite_ciq"] <= 100.0
+    assert 0.0 <= sc["scores"]["survival"] <= 100.0
+    assert 0.0 <= sc["scores"]["governance"] <= 100.0
+    assert 0.0 <= sc["scores"]["economic"] <= 100.0
+    assert 0.0 <= sc["scores"]["equity"] <= 100.0
+    assert 0.0 <= sc["scores"]["exploration"] <= 100.0

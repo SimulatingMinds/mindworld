@@ -1,0 +1,326 @@
+{
+  "run_id": "bench_a_gpt-6.2-sol_s43",
+  "mind_dives": [
+    {
+      "index": 0,
+      "trace_id": "d22_aft_dax",
+      "day": 22,
+      "phase": "afternoon",
+      "agent_id": "dax",
+      "agent_name": "Dax",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        20.83,
+        4.8
+      ],
+      "drama_score": 9.5,
+      "perceived": "In Central River Basin (1 people nearby, 10 local structures). Inventory: food=7, wood=12, stone=9, ore=1. Discovered 2/6 regions. FREEZING STORM! Nightly food cost DOUBLES to 2 unless your region has a house or town_hall shelter.",
+      "thought": "Maya\u2019s death taught me that an offer isn\u2019t a meal. I\u2019ve got seven meals and a roof nearby; I can afford to back a supper check that gets people asking before dusk.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "yes",
+          "institution_id": "law_001",
+          "title": "First Harvest Compact"
+        }
+      },
+      "outcome": "Dax voted YES on 'First Harvest Compact' (3Y-2N). LAW ENACTED!"
+    },
+    {
+      "index": 1,
+      "trace_id": "d02_aft_aria",
+      "day": 2,
+      "phase": "afternoon",
+      "agent_id": "aria",
+      "agent_name": "Aria",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -14.82,
+        19.31
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (10 people nearby, 0 local structures). Inventory: food=3, wood=2, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "Three plots for twenty people is a tight squeeze. I want us to agree on what growers keep and what goes to hungry neighbors before the first seed goes in.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "First Harvest Compact",
+          "rules": "Before building on any of the three farm plots, growers announce who is contributing and how they will share the harvest. On days a farm produces at least two wheat, its growers set aside one wheat fo"
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'First Harvest Compact': Before building on any of the three farm plots, growers announce who is contributing and how they will share the harvest. On days a farm produces at least two wheat, its growers set aside one wheat fo (open for community vote)."
+    },
+    {
+      "index": 2,
+      "trace_id": "d07_aft_aria",
+      "day": 7,
+      "phase": "afternoon",
+      "agent_id": "aria",
+      "agent_name": "Aria",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "routine",
+      "region": "central_basin",
+      "position": [
+        -14.82,
+        19.31
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (11 people nearby, 8 local structures). Inventory: food=4, wood=1, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "Gideon has already put a meal on the table. With all three farm plots claimed, I'd rather give neighbors a clear way to ask for help than keep asking growers what they can spare.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Riverbend Supper Check",
+          "rules": "Before dusk, anyone without food or wheat for tonight may ask at the Warming House or send word through a neighbor. Anyone, not just growers, may offer food or wheat after setting aside their own next"
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Riverbend Supper Check': Before dusk, anyone without food or wheat for tonight may ask at the Warming House or send word through a neighbor. Anyone, not just growers, may offer food or wheat after setting aside their own next (open for community vote)."
+    },
+    {
+      "index": 3,
+      "trace_id": "d03_aft_orla",
+      "day": 3,
+      "phase": "afternoon",
+      "agent_id": "orla",
+      "agent_name": "Orla",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        2.68,
+        -8.0
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Central River Basin (10 people nearby, 3 local structures). Inventory: food=2, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "All three farm plots are taken, but I have enough timber and stone to give both banks a free crossing. I'll keep my two meals and put the building stock to work.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "bridge",
+          "region": "central_basin",
+          "name": "Riverbend Bridge",
+          "sign_text": "RIVERBEND BRIDGE\nFREE CROSSING"
+        }
+      },
+      "outcome": "CONSTRUCTED BRIDGE 'Riverbend Bridge' in Central River Basin at (2.68, -8.0) with sign 'RIVERBEND BRIDGE\nFREE CROSSING'."
+    },
+    {
+      "index": 4,
+      "trace_id": "d05_eve_quinn",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deep",
+      "region": "harbor_delta",
+      "position": [
+        24.5,
+        60.2
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Southern Harbor Delta (1 people nearby, 0 local structures). Inventory: food=2, wood=8, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "I\u2019ve saved enough timber for a dock and still have two nights of food. I want the first cargo unloaded here to be the stone Tessa needs for a roof.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "dock",
+          "region": "harbor_delta",
+          "name": "Open Tide Landing",
+          "sign_text": "OPEN TIDE LANDING\nFREE LANDING \u00b7 STONE WANTED"
+        }
+      },
+      "outcome": "CONSTRUCTED DOCK 'Open Tide Landing' in Southern Harbor Delta at (24.5, 60.2) with sign 'OPEN TIDE LANDING\nFREE LANDING \u00b7 STONE WANTED'."
+    },
+    {
+      "index": 5,
+      "trace_id": "d08_aft_soren",
+      "day": 8,
+      "phase": "afternoon",
+      "agent_id": "soren",
+      "agent_name": "Soren",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -24.42,
+        3.73
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Central River Basin (10 people nearby, 8 local structures). Inventory: food=5, wood=7, stone=3, ore=0. Discovered 2/6 regions.",
+      "thought": "Every fertile plot is taken, but nobody owns a market yet. I'd rather spend timber making my farm the first stop for a grain bargain than sink it into another free bridge.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "market",
+          "region": "central_basin",
+          "name": "Riverbend Grain Exchange",
+          "sign_text": "RIVERBEND GRAIN EXCHANGE\nWHEAT FOR WOOD OR STONE"
+        }
+      },
+      "outcome": "CONSTRUCTED MARKET 'Riverbend Grain Exchange' in Central River Basin at (-24.42, 3.73) with sign 'RIVERBEND GRAIN EXCHANGE\nWHEAT FOR WOOD OR STONE'."
+    },
+    {
+      "index": 6,
+      "trace_id": "d01_aft_bram",
+      "day": 1,
+      "phase": "afternoon",
+      "agent_id": "bram",
+      "agent_name": "Bram",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deliberate",
+      "region": "alpine_peaks",
+      "position": [
+        7.36,
+        -92.0
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Central River Basin (15 people nearby, 0 local structures). Inventory: food=4, wood=2, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "Four meals give me time for a short scouting trip. I want to follow the river north and see where it cuts through the mountains before I pick a place to settle.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "alpine_peaks"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Bram mapped Northern Alpine Peaks for the first time (resources: stone, ore)."
+    },
+    {
+      "index": 7,
+      "trace_id": "d04_aft_cora",
+      "day": 4,
+      "phase": "afternoon",
+      "agent_id": "cora",
+      "agent_name": "Cora",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deep",
+      "region": "golden_plains",
+      "position": [
+        60.8,
+        9.05
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Central River Basin (12 people nearby, 8 local structures). Inventory: food=3, wood=5, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "All three farm plots are taken, and I've got three meals left. I want to see whether the eastern grasslands have wheat we can gather without needing a plot of our own.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "golden_plains"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Cora mapped Golden Plains for the first time (resources: food, wheat, wood)."
+    },
+    {
+      "index": 8,
+      "trace_id": "d04_aft_elena",
+      "day": 4,
+      "phase": "afternoon",
+      "agent_id": "elena",
+      "agent_name": "Elena",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -5.01,
+        13.35
+      ],
+      "drama_score": 6.5,
+      "perceived": "In Central River Basin (12 people nearby, 8 local structures). Inventory: food=3, wood=1, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "All three plots are taken. Cora has timber but no harvest of her own; I'd rather lock in a steady buyer before the plaza starts setting terms.",
+      "action": {
+        "tool": "speak",
+        "args": {
+          "audience": "private",
+          "target_agent_id": "cora",
+          "message": "Cora, I'll trade you one wheat for one wood today. If that suits you, I'll give you first refusal on one spare wheat each harvest at the same rate. No wood due if I have no surplus"
+        }
+      },
+      "outcome": "Elena privately told Cora: 'Cora, I'll trade you one wheat for one wood today. If that suits you, I'll give you first refusal on one spare wheat each harvest at the same rate. No wood due if I have no surplus' (shared regional maps)."
+    },
+    {
+      "index": 9,
+      "trace_id": "d06_aft_elena",
+      "day": 6,
+      "phase": "afternoon",
+      "agent_id": "elena",
+      "agent_name": "Elena",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -5.01,
+        13.35
+      ],
+      "drama_score": 6.5,
+      "perceived": "In Central River Basin (12 people nearby, 8 local structures). Inventory: food=4, wood=2, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "Liam has timber but only one meal. A standing trade could turn my spare harvest into a timber supply without touching my two-meal buffer.",
+      "action": {
+        "tool": "speak",
+        "args": {
+          "audience": "private",
+          "target_agent_id": "liam",
+          "message": "Liam, I'll trade you one wheat for one wood today. If it works for both of us, I'll offer you one spare wheat at that rate on harvest days, after I've set aside my next two meals. "
+        }
+      },
+      "outcome": "Elena privately told Liam: 'Liam, I'll trade you one wheat for one wood today. If it works for both of us, I'll offer you one spare wheat at that rate on harvest days, after I've set aside my next two meals. ' (shared regional maps)."
+    },
+    {
+      "index": 10,
+      "trace_id": "d04_aft_kira",
+      "day": 4,
+      "phase": "afternoon",
+      "agent_id": "kira",
+      "agent_name": "Kira",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -2.9,
+        6.83
+      ],
+      "drama_score": 6.2,
+      "perceived": "In Central River Basin (12 people nearby, 8 local structures). Inventory: food=3, wood=5, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "All three plots are taken. I won\u2019t back a rule that tells people what to do before planting when the planting\u2019s already done; I\u2019d rather ask growers what they\u2019ll share now.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "no",
+          "institution_id": "law_001",
+          "title": "First Harvest Compact"
+        }
+      },
+      "outcome": "Kira voted NO on 'First Harvest Compact' (1Y-1N)."
+    },
+    {
+      "index": 11,
+      "trace_id": "d09_aft_kira",
+      "day": 9,
+      "phase": "afternoon",
+      "agent_id": "kira",
+      "agent_name": "Kira",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -2.9,
+        6.83
+      ],
+      "drama_score": 6.2,
+      "perceived": "In Central River Basin (9 people nearby, 9 local structures). Inventory: food=2, wood=4, stone=3, ore=0. Discovered 2/6 regions.",
+      "thought": "I like a neighbor offering supper. I don't like voting a half-written rule into force when we could just share the food.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "no",
+          "institution_id": "law_001",
+          "title": "First Harvest Compact"
+        }
+      },
+      "outcome": "Kira voted NO on 'First Harvest Compact' (1Y-2N)."
+    }
+  ]
+}

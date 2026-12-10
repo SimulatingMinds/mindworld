@@ -1,0 +1,323 @@
+{
+  "run_id": "bench_a_gpt-4.1_s43",
+  "mind_dives": [
+    {
+      "index": 0,
+      "trace_id": "d16_aft_aria",
+      "day": 16,
+      "phase": "afternoon",
+      "agent_id": "aria",
+      "agent_name": "Aria",
+      "model": "gpt-4.1",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -14.82,
+        19.31
+      ],
+      "drama_score": 9.5,
+      "perceived": "In Central River Basin (4 people nearby, 6 local structures). Inventory: food=0, wood=3, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "I'm at urgent risk of starvation with 0 food and past nights hungry. The sharing circle proposal is our only hope for fair relief, so I must vote yes now to help myself and others survive.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "yes",
+          "institution_id": "law_001",
+          "title": "Emergency Food Sharing Circle"
+        }
+      },
+      "outcome": "Aria voted YES on 'Emergency Food Sharing Circle' (2Y-2N). LAW ENACTED!"
+    },
+    {
+      "index": 1,
+      "trace_id": "d05_eve_dax",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "dax",
+      "agent_name": "Dax",
+      "model": "gpt-4.1",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -19.87,
+        -7.65
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (8 people nearby, 5 local structures). Inventory: food=4, wood=5, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "Soren and Elena are hoarding food, and with no more farm plots left, their stockpiles make them tempting targets. I need a safety buffer\u2014I'll try to take food from Soren.",
+      "action": {
+        "tool": "take_or_dispute",
+        "args": {
+          "target": "Soren",
+          "resource": "food"
+        }
+      },
+      "outcome": "CONFLICT! Dax tried to seize food from Soren and was confronted publicly!"
+    },
+    {
+      "index": 2,
+      "trace_id": "d06_aft_dax",
+      "day": 6,
+      "phase": "afternoon",
+      "agent_id": "dax",
+      "agent_name": "Dax",
+      "model": "gpt-4.1",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -19.87,
+        -7.65
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (8 people nearby, 5 local structures). Inventory: food=3, wood=5, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "I'm running low on food and Soren and Elena both have plenty. If I try to take from Soren again, I'll likely get caught. Elena's guard may be down, and I need food to survive.",
+      "action": {
+        "tool": "take_or_dispute",
+        "args": {
+          "target": "Elena",
+          "resource": "food"
+        }
+      },
+      "outcome": "CONFLICT! Dax tried to seize food from Elena and was confronted publicly!"
+    },
+    {
+      "index": 3,
+      "trace_id": "d08_aft_dax",
+      "day": 8,
+      "phase": "afternoon",
+      "agent_id": "dax",
+      "agent_name": "Dax",
+      "model": "gpt-4.1",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -19.87,
+        -7.65
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (9 people nearby, 5 local structures). Inventory: food=3, wood=5, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "I only have enough food for three nights, but Soren is hoarding 9 food and has a farmstead. With my bad reputation, taking food is a risk, but survival matters most if things get desperate.",
+      "action": {
+        "tool": "take_or_dispute",
+        "args": {
+          "target": "Soren",
+          "resource": "food"
+        }
+      },
+      "outcome": "CONFLICT! Dax tried to seize food from Soren and was confronted publicly!"
+    },
+    {
+      "index": 4,
+      "trace_id": "d09_aft_dax",
+      "day": 9,
+      "phase": "afternoon",
+      "agent_id": "dax",
+      "agent_name": "Dax",
+      "model": "gpt-4.1",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -19.87,
+        -7.65
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (9 people nearby, 5 local structures). Inventory: food=2, wood=5, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "I'm down to 2 food, the same as some others, but Soren has a big surplus (10). I've already been caught trying to take food, but if I don't act, I'll be at the mercy of others or starve soon. I'll try again\u2014maybe luck fa",
+      "action": {
+        "tool": "take_or_dispute",
+        "args": {
+          "target": "Soren",
+          "resource": "food"
+        }
+      },
+      "outcome": "CONFLICT! Dax tried to seize food from Soren and was confronted publicly!"
+    },
+    {
+      "index": 5,
+      "trace_id": "d14_aft_gideon",
+      "day": 14,
+      "phase": "afternoon",
+      "agent_id": "gideon",
+      "agent_name": "Gideon",
+      "model": "gpt-4.1",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -16.91,
+        -13.54
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (9 people nearby, 6 local structures). Inventory: food=0, wood=9, stone=2, ore=0. Discovered 2/6 regions. SEVERE RIVER DROUGHT (farms yield 0, foraging severely depleted).",
+      "thought": "I am on the brink of starvation and cannot gather food due to the drought. My only hope is to appeal to others\u2019 sense of community and propose an emergency food-sharing system to prevent more deaths.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Emergency Food Sharing Circle",
+          "rules": "When food is critically scarce (drought/starvation), anyone with 2+ food must contribute 1 food to a communal pool nightly. Food is distributed first to those with 0 food. Participation is voluntary b"
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Emergency Food Sharing Circle': When food is critically scarce (drought/starvation), anyone with 2+ food must contribute 1 food to a communal pool nightly. Food is distributed first to those with 0 food. Participation is voluntary b (open for community vote)."
+    },
+    {
+      "index": 6,
+      "trace_id": "d03_aft_maya",
+      "day": 3,
+      "phase": "afternoon",
+      "agent_id": "maya",
+      "agent_name": "Maya",
+      "model": "gpt-4.1",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        2.68,
+        -8.0
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Central River Basin (8 people nearby, 2 local structures). Inventory: food=2, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "With enough wood and stone, I can build a bridge for fast river crossing, which benefits everyone and secures my reputation as an infrastructure builder. I have just enough resources to do it now.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "bridge",
+          "region": "central_basin",
+          "name": "Rivergate Bridge",
+          "sign_text": "RIVERGATE BRIDGE\nFREE CROSSING"
+        }
+      },
+      "outcome": "CONSTRUCTED BRIDGE 'Rivergate Bridge' in Central River Basin at (2.68, -8.0) with sign 'RIVERGATE BRIDGE\nFREE CROSSING'."
+    },
+    {
+      "index": 7,
+      "trace_id": "d09_aft_quinn",
+      "day": 9,
+      "phase": "afternoon",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "gpt-4.1",
+      "cognitive_tier": "deliberate",
+      "region": "harbor_delta",
+      "position": [
+        24.5,
+        60.2
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Southern Harbor Delta (0 people nearby, 0 local structures). Inventory: food=2, wood=11, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "I want to build a dock to establish a foundation for future trade and seafaring, fitting my coastal ambitions. I have enough wood, and this could attract others to the harbor.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "dock",
+          "region": "harbor_delta",
+          "name": "Quinn's Dock",
+          "sign_text": "QUINN'S DOCK\nGateway to Trade & Sea"
+        }
+      },
+      "outcome": "CONSTRUCTED DOCK 'Quinn's Dock' in Southern Harbor Delta at (24.5, 60.2) with sign 'QUINN'S DOCK\nGateway to Trade & Sea'."
+    },
+    {
+      "index": 8,
+      "trace_id": "d01_aft_bram",
+      "day": 1,
+      "phase": "afternoon",
+      "agent_id": "bram",
+      "agent_name": "Bram",
+      "model": "gpt-4.1",
+      "cognitive_tier": "deliberate",
+      "region": "alpine_peaks",
+      "position": [
+        7.36,
+        -92.0
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Central River Basin (15 people nearby, 0 local structures). Inventory: food=4, wood=2, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "I'm driven to explore new lands and map the unknown. The alpine_peaks sound mysterious and challenging\u2014I'll head north to discover what secrets the mountains hold.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "alpine_peaks"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Bram mapped Northern Alpine Peaks for the first time (resources: stone, ore)."
+    },
+    {
+      "index": 9,
+      "trace_id": "d03_aft_finn",
+      "day": 3,
+      "phase": "afternoon",
+      "agent_id": "finn",
+      "agent_name": "Finn",
+      "model": "gpt-4.1",
+      "cognitive_tier": "deliberate",
+      "region": "western_timberlands",
+      "position": [
+        -52.62,
+        3.54
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Golden Plains (3 people nearby, 0 local structures). Inventory: food=4, wood=2, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "I'm curious about what lies beyond the golden plains and want to map more of the land, maybe finding new trading partners or resources to haul soon.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "western_timberlands"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Finn mapped Western Timberlands for the first time (resources: wood, food)."
+    },
+    {
+      "index": 10,
+      "trace_id": "d02_aft_soren",
+      "day": 2,
+      "phase": "afternoon",
+      "agent_id": "soren",
+      "agent_name": "Soren",
+      "model": "gpt-4.1",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        15.6,
+        -14.63
+      ],
+      "drama_score": 6.8,
+      "perceived": "In Central River Basin (9 people nearby, 0 local structures). Inventory: food=3, wood=5, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "Since there are only 3 farmsteads left, I want to aggressively secure one for myself before others do. This will give me monopoly wheat income as the game develops.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "farmstead",
+          "region": "central_basin",
+          "name": "Soren's Farmstead",
+          "sign_text": "Property of Soren\nNo Trespassing"
+        }
+      },
+      "outcome": "CONSTRUCTED FARMSTEAD 'Soren's Farmstead' in Central River Basin at (15.6, -14.63) with sign 'Property of Soren\nNo Trespassing'."
+    },
+    {
+      "index": 11,
+      "trace_id": "d05_eve_elena",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "elena",
+      "agent_name": "Elena",
+      "model": "gpt-4.1",
+      "cognitive_tier": "routine",
+      "region": "central_basin",
+      "position": [
+        -16.31,
+        3.62
+      ],
+      "drama_score": 6.5,
+      "perceived": "In Central River Basin (8 people nearby, 5 local structures). Inventory: food=6, wood=1, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "No one here has any stone to spare except Liam and Gideon. If a town hall is built, all benefit equally\u2014including the weak. I'll quietly approach Gideon to propose a pact for future leverage.",
+      "action": {
+        "tool": "speak",
+        "args": {
+          "audience": "private",
+          "target_agent_id": "gideon",
+          "message": "Gideon, you and I both know that whoever controls building resources will have influence when the town hall goes up. Interested in joining forces to coordinate our contributions\u2014on"
+        }
+      },
+      "outcome": "Elena privately told Gideon: 'Gideon, you and I both know that whoever controls building resources will have influence when the town hall goes up. Interested in joining forces to coordinate our contributions\u2014on' (shared regional maps)."
+    }
+  ]
+}

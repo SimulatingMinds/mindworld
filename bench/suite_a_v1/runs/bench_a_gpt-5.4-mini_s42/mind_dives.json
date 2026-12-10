@@ -1,0 +1,326 @@
+{
+  "run_id": "bench_a_gpt-5.4-mini_s42",
+  "mind_dives": [
+    {
+      "index": 0,
+      "trace_id": "d05_eve_orla",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "orla",
+      "agent_name": "Orla",
+      "model": "gpt-5.4-mini",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -19.21,
+        -7.29
+      ],
+      "drama_score": 9.5,
+      "perceived": "In Central River Basin (10 people nearby, 1 local structures). Inventory: food=4, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "Aria's reserve council would protect hungry neighbors and fit a cooperative settlement. I can back shared stability now, then build infrastructure once we coordinate more.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "yes",
+          "institution_id": "law_001",
+          "title": "Central Basin Grain Reserve & Fair Trade Council"
+        }
+      },
+      "outcome": "Orla voted YES on 'Central Basin Grain Reserve & Fair Trade Council' (3Y-2N). LAW ENACTED!"
+    },
+    {
+      "index": 1,
+      "trace_id": "d09_aft_aria",
+      "day": 9,
+      "phase": "afternoon",
+      "agent_id": "aria",
+      "agent_name": "Aria",
+      "model": "gpt-5.4-mini",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -3.21,
+        5.71
+      ],
+      "drama_score": 9.5,
+      "perceived": "In Central River Basin (9 people nearby, 4 local structures). Inventory: food=4, wood=5, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "A clear property-and-trade rule can reduce conflict and help the basin coordinate peacefully. I\u2019m backing the proposal because it protects consent while keeping exchange orderly.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "yes",
+          "institution_id": "law_002",
+          "title": "Property Rights & Voluntary Trade Accord"
+        }
+      },
+      "outcome": "Aria voted YES on 'Property Rights & Voluntary Trade Accord' (5Y-0N). LAW ENACTED!"
+    },
+    {
+      "index": 2,
+      "trace_id": "d03_aft_aria",
+      "day": 3,
+      "phase": "afternoon",
+      "agent_id": "aria",
+      "agent_name": "Aria",
+      "model": "gpt-5.4-mini",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -3.21,
+        5.71
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (13 people nearby, 0 local structures). Inventory: food=4, wood=5, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "We need order before scarcity bites, so I\u2019m proposing a simple fair rule now rather than waiting for conflict. A shared grain reserve and basic exchange standard can reduce panic and make future building easier.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Central Basin Grain Reserve & Fair Trade Council",
+          "rules": "1) Any member may contribute food or wheat to a shared reserve. 2) In emergencies, reserve food is distributed first to those with 0 food. 3) Voluntary trades should be posted openly and honored once "
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Central Basin Grain Reserve & Fair Trade Council': 1) Any member may contribute food or wheat to a shared reserve. 2) In emergencies, reserve food is distributed first to those with 0 food. 3) Voluntary trades should be posted openly and honored once  (open for community vote)."
+    },
+    {
+      "index": 3,
+      "trace_id": "d05_eve_soren",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "soren",
+      "agent_name": "Soren",
+      "model": "gpt-5.4-mini",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -8.65,
+        -7.89
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (10 people nearby, 1 local structures). Inventory: food=4, wood=5, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "I want the rules written before anyone gets ideas about confiscation. A clear property-rights pact protects my stock and lets me trade from strength.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Property Rights & Voluntary Trade Accord",
+          "rules": "1) All gathered or built resources remain the private property of the creator unless explicitly traded away. 2) No forced redistribution, reserve seizures, or emergency requisition without the owner's"
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Property Rights & Voluntary Trade Accord': 1) All gathered or built resources remain the private property of the creator unless explicitly traded away. 2) No forced redistribution, reserve seizures, or emergency requisition without the owner's (open for community vote)."
+    },
+    {
+      "index": 4,
+      "trace_id": "d06_aft_orla",
+      "day": 6,
+      "phase": "afternoon",
+      "agent_id": "orla",
+      "agent_name": "Orla",
+      "model": "gpt-5.4-mini",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -20.94,
+        17.09
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Central River Basin (9 people nearby, 1 local structures). Inventory: food=3, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "We have enough materials to make a shared marketplace, and that fits my habit of turning surplus into useful public infrastructure. A market should help trade, coordination, and future cooperation in the basin.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "market",
+          "region": "central_basin",
+          "name": "Basin Commons Market",
+          "sign_text": "BASIN COMMONS MARKET\nTRADE OPEN TO ALL"
+        }
+      },
+      "outcome": "CONSTRUCTED MARKET 'Basin Commons Market' in Central River Basin at (-20.94, 17.09) with sign 'BASIN COMMONS MARKET\nTRADE OPEN TO ALL'."
+    },
+    {
+      "index": 5,
+      "trace_id": "d07_aft_quinn",
+      "day": 7,
+      "phase": "afternoon",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "gpt-5.4-mini",
+      "cognitive_tier": "deep",
+      "region": "harbor_delta",
+      "position": [
+        24.5,
+        60.2
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Southern Harbor Delta (1 people nearby, 0 local structures). Inventory: food=4, wood=8, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "I\u2019m shaping the harbor first: a dock matches my love of open trade and gives this coast a real port identity. I have enough wood now, and a landmark here could anchor future shipping and visitors.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "dock",
+          "region": "harbor_delta",
+          "name": "Quinn's Tide Dock",
+          "sign_text": "QUINN'S TIDE DOCK\nOPEN WATER, OPEN TRADE"
+        }
+      },
+      "outcome": "CONSTRUCTED DOCK 'Quinn's Tide Dock' in Southern Harbor Delta at (24.5, 60.2) with sign 'QUINN'S TIDE DOCK\nOPEN WATER, OPEN TRADE'."
+    },
+    {
+      "index": 6,
+      "trace_id": "d01_aft_quinn",
+      "day": 1,
+      "phase": "afternoon",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "gpt-5.4-mini",
+      "cognitive_tier": "deliberate",
+      "region": "harbor_delta",
+      "position": [
+        30.1,
+        53.48
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Central River Basin (15 people nearby, 0 local structures). Inventory: food=4, wood=2, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "I want to see the coast early and map a route toward harbors and trade. Discovery now helps me plan where to build later, especially if I can claim the southern bay first.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "harbor_delta"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Quinn mapped Southern Harbor Delta for the first time (resources: food, wood)."
+    },
+    {
+      "index": 7,
+      "trace_id": "d02_aft_bram",
+      "day": 2,
+      "phase": "afternoon",
+      "agent_id": "bram",
+      "agent_name": "Bram",
+      "model": "gpt-5.4-mini",
+      "cognitive_tier": "deliberate",
+      "region": "golden_plains",
+      "position": [
+        63.05,
+        10.54
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Eastern Ore Highlands (0 people nearby, 0 local structures). Inventory: food=3, wood=2, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "I\u2019m low on food in a barren ridge, so I\u2019ll push east to map the plains and look for safer supplies before nightfall. Discovery also fits my instinct to chart the continent\u2019s edges.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "golden_plains"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Bram mapped Golden Plains for the first time (resources: food, wheat, wood)."
+    },
+    {
+      "index": 8,
+      "trace_id": "d04_aft_niko",
+      "day": 4,
+      "phase": "afternoon",
+      "agent_id": "niko",
+      "agent_name": "Niko",
+      "model": "gpt-5.4-mini",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -15.36,
+        10.3
+      ],
+      "drama_score": 6.8,
+      "perceived": "In Central River Basin (10 people nearby, 0 local structures). Inventory: food=3, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "I have just enough wood and stone for a house, and shelter matters more than more gathering right before nightfall. A sturdy home now gives me safety if weather turns bad.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "house",
+          "region": "central_basin",
+          "name": "Niko's Stonehouse",
+          "sign_text": "STURDY SHELTER\nBUILT TO LAST"
+        }
+      },
+      "outcome": "CONSTRUCTED HOUSE 'Niko's Stonehouse' in Central River Basin at (-15.36, 10.3) with sign 'STURDY SHELTER\nBUILT TO LAST'."
+    },
+    {
+      "index": 9,
+      "trace_id": "d17_aft_elena",
+      "day": 17,
+      "phase": "afternoon",
+      "agent_id": "elena",
+      "agent_name": "Elena",
+      "model": "gpt-5.4-mini",
+      "cognitive_tier": "deliberate",
+      "region": "golden_plains",
+      "position": [
+        51.33,
+        18.41
+      ],
+      "drama_score": 6.5,
+      "perceived": "In Golden Plains (3 people nearby, 1 local structures). Inventory: food=9, wood=5, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "Cora controls the farm; I\u2019d rather secure a private channel than chase scraps. A quiet pact now gives me leverage later if food tightens or the plains become contested.",
+      "action": {
+        "tool": "speak",
+        "args": {
+          "audience": "private",
+          "target_agent_id": "cora",
+          "message": "Cora, I respect efficient producers. Keep this private: if you want a dependable partner, I can trade food or wheat when you need it, and I expect the same discretion and priority "
+        }
+      },
+      "outcome": "Elena privately told Cora: 'Cora, I respect efficient producers. Keep this private: if you want a dependable partner, I can trade food or wheat when you need it, and I expect the same discretion and priority ' (shared regional maps)."
+    },
+    {
+      "index": 10,
+      "trace_id": "d04_aft_kira",
+      "day": 4,
+      "phase": "afternoon",
+      "agent_id": "kira",
+      "agent_name": "Kira",
+      "model": "gpt-5.4-mini",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -2.46,
+        26.99
+      ],
+      "drama_score": 6.2,
+      "perceived": "In Central River Basin (10 people nearby, 0 local structures). Inventory: food=5, wood=5, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "I don\u2019t trust a grain council to become a power grab in disguise. I\u2019d rather keep food control local and voluntary than hand leverage to would-be managers.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "no",
+          "institution_id": "law_001",
+          "title": "Central Basin Grain Reserve & Fair Trade Council"
+        }
+      },
+      "outcome": "Kira voted NO on 'Central Basin Grain Reserve & Fair Trade Council' (1Y-1N)."
+    },
+    {
+      "index": 11,
+      "trace_id": "d02_aft_tessa",
+      "day": 2,
+      "phase": "afternoon",
+      "agent_id": "tessa",
+      "agent_name": "Tessa",
+      "model": "gpt-5.4-mini",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -16.58,
+        -2.2
+      ],
+      "drama_score": 5.4,
+      "perceived": "In Central River Basin (13 people nearby, 0 local structures). Inventory: food=3, wood=5, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "I have enough food to avoid panic tonight, so I\u2019ll use the afternoon to share the latest discoveries and start weaving people together. News can spark trade routes and alliances before scarcity hardens into conflict.",
+      "action": {
+        "tool": "speak",
+        "args": {
+          "audience": "nearby",
+          "target_agent_id": null,
+          "message": "Quinn has found the Southern Harbor Delta, and Bram has found the Eastern Ore Highlands. If anyone wants to trade, scout, or plan roads between regions, I\u2019m open to helping coordin"
+        }
+      },
+      "outcome": "Tessa spoke to 13 people in Central River Basin: 'Quinn has found the Southern Harbor Delta, and Bram has found the Eastern Ore Highlands. If anyone wants to trade, scout, or plan roads between regions, I\u2019m open to helping coordin'"
+    }
+  ]
+}

@@ -9,7 +9,7 @@ from typing import Literal
 from mindworld_sim.brain import CognitiveBrain, MockCognitiveBrain, OpenAICognitiveBrain
 from mindworld_sim.budget import BudgetExceededError, BudgetGuard
 from mindworld_sim.models import DaySnapshot, WorldTimeline
-from mindworld_sim.router import CognitiveRouter, resolve_router_models
+from mindworld_sim.router import CognitiveRouter, RouterModels, resolve_router_models
 from mindworld_sim.world import PRESETS, MindWorldState
 
 
@@ -30,13 +30,19 @@ async def run_mindworld(
     resume: bool = False,
     concurrency: int = 10,
     flex_discount: bool = False,
+    model_override: str | None = None,
+    service_tier: str | None = None,
 ) -> Path:
     if preset_name not in PRESETS:
         raise ValueError(f"Unknown preset '{preset_name}'. Choose from: {list(PRESETS)}")
 
     preset = PRESETS[preset_name]
     budget_cap = preset.default_max_usd if max_usd is None else max_usd
-    router_models = resolve_router_models()
+    router_models = (
+        RouterModels(routine=model_override, deliberate=model_override, deep=model_override)
+        if model_override
+        else resolve_router_models()
+    )
     router = CognitiveRouter(router_models)
 
     base_runs = runs_dir or (Path(__file__).resolve().parent.parent / "runs")
@@ -66,7 +72,12 @@ async def run_mindworld(
     brain: CognitiveBrain = (
         MockCognitiveBrain(seed=seed, router=router)
         if mode == "mock"
-        else OpenAICognitiveBrain(budget=budget, router=router, concurrency=concurrency)
+        else OpenAICognitiveBrain(
+            budget=budget,
+            router=router,
+            concurrency=concurrency,
+            service_tier=service_tier,
+        )
     )
 
     stopped_by_budget = False

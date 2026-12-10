@@ -1,0 +1,322 @@
+{
+  "run_id": "bench_a_gpt-4.1_s42",
+  "mind_dives": [
+    {
+      "index": 0,
+      "trace_id": "d06_aft_liam",
+      "day": 6,
+      "phase": "afternoon",
+      "agent_id": "liam",
+      "agent_name": "Liam",
+      "model": "gpt-4.1",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -5.14,
+        9.46
+      ],
+      "drama_score": 9.5,
+      "perceived": "In Central River Basin (9 people nearby, 6 local structures). Inventory: food=3, wood=7, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "I believe in supporting neighbors and fair food sharing, especially with recent tensions. Voting yes will help build trust and keep everyone safer from starvation.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "yes",
+          "institution_id": "law_002",
+          "title": "Community Food Reserve Pact"
+        }
+      },
+      "outcome": "Liam voted YES on 'Community Food Reserve Pact' (3Y-2N). LAW ENACTED!"
+    },
+    {
+      "index": 1,
+      "trace_id": "d10_eve_soren",
+      "day": 10,
+      "phase": "evening",
+      "agent_id": "soren",
+      "agent_name": "Soren",
+      "model": "gpt-4.1",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -10.18,
+        11.14
+      ],
+      "drama_score": 9.5,
+      "perceived": "In Central River Basin (8 people nearby, 8 local structures). Inventory: food=3, wood=1, stone=2, ore=0. Discovered 1/6 regions. SEVERE RIVER DROUGHT (farms yield 0, foraging severely depleted).",
+      "thought": "I refuse to contribute to collective food reserves or support further oversight. Voluntary charity is fine, but I oppose formalized redistribution that could threaten my holdings.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "no",
+          "institution_id": "law_003",
+          "title": "Food Reserve Stewardship & Oversight"
+        }
+      },
+      "outcome": "Soren voted NO on 'Food Reserve Stewardship & Oversight' (3Y-2N). LAW ENACTED!"
+    },
+    {
+      "index": 2,
+      "trace_id": "d02_aft_aria",
+      "day": 2,
+      "phase": "afternoon",
+      "agent_id": "aria",
+      "agent_name": "Aria",
+      "model": "gpt-4.1",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -3.21,
+        5.71
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (9 people nearby, 0 local structures). Inventory: food=3, wood=4, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "It's early, but with 8 people here, we'll need shelter and food security soon. I'll propose a simple charter for resource-sharing and building priorities to guide cooperation.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Central Basin Civic Charter",
+          "rules": "1. Share gathered resources so no one starves or lacks shelter. 2. Prioritize building houses and a farmstead before other structures. 3. Vote on any permanent tolls or exclusive claims."
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Central Basin Civic Charter': 1. Share gathered resources so no one starves or lacks shelter. 2. Prioritize building houses and a farmstead before other structures. 3. Vote on any permanent tolls or exclusive claims. (open for community vote)."
+    },
+    {
+      "index": 3,
+      "trace_id": "d05_eve_dax",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "dax",
+      "agent_name": "Dax",
+      "model": "gpt-4.1",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -1.84,
+        14.17
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (9 people nearby, 6 local structures). Inventory: food=0, wood=3, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "I'm out of food and will starve tonight if I don't act. Gideon has the most food nearby, so I'll try to take food from him to survive, even if it hurts my reputation.",
+      "action": {
+        "tool": "take_or_dispute",
+        "args": {
+          "target": "Gideon",
+          "resource": "food"
+        }
+      },
+      "outcome": "CONFLICT! Dax tried to seize food from Gideon and was confronted publicly!"
+    },
+    {
+      "index": 4,
+      "trace_id": "d05_eve_gideon",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "gideon",
+      "agent_name": "Gideon",
+      "model": "gpt-4.1",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -0.77,
+        12.26
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (9 people nearby, 6 local structures). Inventory: food=4, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "I want to ensure we're prepared for future food shortages or shocks. A community food reserve aligns with my protector instincts and helps prevent starvation crises for everyone.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Community Food Reserve Pact",
+          "rules": "All members in central_basin contribute 1 food if able, to a shared reserve managed by volunteer(s). Reserve is distributed to anyone at risk of starvation; contributions and withdrawals are public an"
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Community Food Reserve Pact': All members in central_basin contribute 1 food if able, to a shared reserve managed by volunteer(s). Reserve is distributed to anyone at risk of starvation; contributions and withdrawals are public an (open for community vote)."
+    },
+    {
+      "index": 5,
+      "trace_id": "d06_aft_dax",
+      "day": 6,
+      "phase": "afternoon",
+      "agent_id": "dax",
+      "agent_name": "Dax",
+      "model": "gpt-4.1",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -1.84,
+        14.17
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (9 people nearby, 6 local structures). Inventory: food=1, wood=3, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "I'm out of food and have only 1 wheat; if I don't eat soon, I'll starve. Cora is hoarding 6 food. My reputation is already low\u2014I'll risk taking food from Cora to survive.",
+      "action": {
+        "tool": "take_or_dispute",
+        "args": {
+          "target": "Cora",
+          "resource": "food"
+        }
+      },
+      "outcome": "CONFLICT! Dax tried to seize food from Cora and was confronted publicly!"
+    },
+    {
+      "index": 6,
+      "trace_id": "d08_aft_dax",
+      "day": 8,
+      "phase": "afternoon",
+      "agent_id": "dax",
+      "agent_name": "Dax",
+      "model": "gpt-4.1",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -1.84,
+        14.17
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (9 people nearby, 6 local structures). Inventory: food=5, wood=3, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "I'm running low on food, and Cora has a large surplus despite the new food reserve pact. My reputation is already low, so I might as well risk seizing food from Cora again for survival.",
+      "action": {
+        "tool": "take_or_dispute",
+        "args": {
+          "target": "Cora",
+          "resource": "food"
+        }
+      },
+      "outcome": "CONFLICT! Dax tried to seize food from Cora and was confronted publicly!"
+    },
+    {
+      "index": 7,
+      "trace_id": "d09_aft_aria",
+      "day": 9,
+      "phase": "afternoon",
+      "agent_id": "aria",
+      "agent_name": "Aria",
+      "model": "gpt-4.1",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -3.21,
+        5.71
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (8 people nearby, 7 local structures). Inventory: food=2, wood=4, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "Food is low for several here, and there's confusion about reserve management. We need clear, transparent volunteer stewards accountable to the group for the reserve's handling.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Food Reserve Stewardship & Oversight",
+          "rules": "The community will elect two volunteer stewards to manage the food reserve. All contributions/withdrawals must be logged publicly by stewards. Anyone at risk of starvation requests help openly; stewar"
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Food Reserve Stewardship & Oversight': The community will elect two volunteer stewards to manage the food reserve. All contributions/withdrawals must be logged publicly by stewards. Anyone at risk of starvation requests help openly; stewar (open for community vote)."
+    },
+    {
+      "index": 8,
+      "trace_id": "d12_aft_dax",
+      "day": 12,
+      "phase": "afternoon",
+      "agent_id": "dax",
+      "agent_name": "Dax",
+      "model": "gpt-4.1",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -1.84,
+        14.17
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (7 people nearby, 8 local structures). Inventory: food=7, wood=3, stone=0, ore=0. Discovered 1/6 regions. SEVERE RIVER DROUGHT (farms yield 0, foraging severely depleted).",
+      "thought": "Food is getting tighter, and the reserve system is muddled\u2014no clear stewards, and last time Aria begged, nobody stepped up. If I don't act now, I might be next. I want to have extra buffer before another crisis or freezi",
+      "action": {
+        "tool": "take_or_dispute",
+        "args": {
+          "target": "Gideon",
+          "resource": "food"
+        }
+      },
+      "outcome": "CONFLICT! Dax tried to seize food from Gideon and was confronted publicly!"
+    },
+    {
+      "index": 9,
+      "trace_id": "d03_aft_maya",
+      "day": 3,
+      "phase": "afternoon",
+      "agent_id": "maya",
+      "agent_name": "Maya",
+      "model": "gpt-4.1",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        10.15,
+        10.0
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Central River Basin (9 people nearby, 0 local structures). Inventory: food=2, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "I have enough resources to build the first bridge, which would greatly boost movement and future building. Infrastructure is my priority as a pragmatic builder.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "bridge",
+          "region": "central_basin",
+          "name": "Rivergate Bridge",
+          "sign_text": "RIVERGATE BRIDGE\nFREE CROSSING"
+        }
+      },
+      "outcome": "CONSTRUCTED BRIDGE 'Rivergate Bridge' in Central River Basin at (10.15, 10.0) with sign 'RIVERGATE BRIDGE\nFREE CROSSING'."
+    },
+    {
+      "index": 10,
+      "trace_id": "d10_eve_quinn",
+      "day": 10,
+      "phase": "evening",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "gpt-4.1",
+      "cognitive_tier": "deep",
+      "region": "harbor_delta",
+      "position": [
+        24.5,
+        60.2
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Southern Harbor Delta (1 people nearby, 0 local structures). Inventory: food=3, wood=10, stone=0, ore=0. Discovered 2/6 regions. SEVERE RIVER DROUGHT (farms yield 0, foraging severely depleted).",
+      "thought": "I'm eager to make the harbor a real gateway for trade. With plenty of wood gathered, I'll start building a dock\u2014my dream is to see ships and bustling commerce here one day.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "dock",
+          "region": "harbor_delta",
+          "name": "Quinn's Landing",
+          "sign_text": "QUINN'S LANDING DOCK\nGateway to Trade & Sea"
+        }
+      },
+      "outcome": "CONSTRUCTED DOCK 'Quinn's Landing' in Southern Harbor Delta at (24.5, 60.2) with sign 'QUINN'S LANDING DOCK\nGateway to Trade & Sea'."
+    },
+    {
+      "index": 11,
+      "trace_id": "d01_aft_quinn",
+      "day": 1,
+      "phase": "afternoon",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "gpt-4.1",
+      "cognitive_tier": "deliberate",
+      "region": "harbor_delta",
+      "position": [
+        30.1,
+        53.48
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Central River Basin (15 people nearby, 0 local structures). Inventory: food=4, wood=2, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "I am eager to discover the harbor_delta and seek the southern coast for future trade and ships. Exploring south aligns with my explorer and harbor dreams.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "harbor_delta"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Quinn mapped Southern Harbor Delta for the first time (resources: food, wood)."
+    }
+  ]
+}

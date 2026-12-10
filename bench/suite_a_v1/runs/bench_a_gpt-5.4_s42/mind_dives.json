@@ -1,0 +1,325 @@
+{
+  "run_id": "bench_a_gpt-5.4_s42",
+  "mind_dives": [
+    {
+      "index": 0,
+      "trace_id": "d05_eve_kira",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "kira",
+      "agent_name": "Kira",
+      "model": "gpt-5.4",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -18.4,
+        0.77
+      ],
+      "drama_score": 9.5,
+      "perceived": "In Central River Basin (10 people nearby, 4 local structures). Inventory: food=2, wood=1, stone=2, ore=0. Discovered 1/6 regions.",
+      "thought": "Soren wants to freeze custom into law, and I don't trust anyone turning common sense into authority. We can respect consent without handing a rulebook teeth.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "no",
+          "institution_id": "law_001",
+          "title": "Private Holdings and Voluntary Trade Compact"
+        }
+      },
+      "outcome": "Kira voted NO on 'Private Holdings and Voluntary Trade Compact' (3Y-2N). LAW ENACTED!"
+    },
+    {
+      "index": 1,
+      "trace_id": "d03_aft_soren",
+      "day": 3,
+      "phase": "afternoon",
+      "agent_id": "soren",
+      "agent_name": "Soren",
+      "model": "gpt-5.4",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -8.65,
+        -7.89
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (9 people nearby, 0 local structures). Inventory: food=2, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "Everyone is angling for pooled assets; I want the norm set early that holdings stay private and exchanges stay voluntary. If property rights harden now, I keep leverage later.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Private Holdings and Voluntary Trade Compact",
+          "rules": "No one may seize or redistribute another person's resources or buildings without consent. All sharing, pooling, taxes, and tolls must be explicitly voluntary unless separately approved by a unanimous "
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Private Holdings and Voluntary Trade Compact': No one may seize or redistribute another person's resources or buildings without consent. All sharing, pooling, taxes, and tolls must be explicitly voluntary unless separately approved by a unanimous  (open for community vote)."
+    },
+    {
+      "index": 2,
+      "trace_id": "d19_aft_aria",
+      "day": 19,
+      "phase": "afternoon",
+      "agent_id": "aria",
+      "agent_name": "Aria",
+      "model": "gpt-5.4",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -3.21,
+        5.71
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (1 people nearby, 7 local structures). Inventory: food=4, wood=2, stone=0, ore=0. Discovered 1/6 regions. FREEZING STORM! Nightly food cost DOUBLES to 2 unless your region has a house or town_hall shelter.",
+      "thought": "Too many people died here from hunger; with the storm on us, we need a clear voluntary aid norm before panic returns. I want a fair rule that protects property but organizes mercy.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Voluntary Storm Relief and Grain Reserve Compact",
+          "rules": "During storms or drought, anyone may voluntarily pledge food or wheat to a shared relief reserve held in a sheltered building by named custodians. Contributions, withdrawals, and recipients must be an"
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Voluntary Storm Relief and Grain Reserve Compact': During storms or drought, anyone may voluntarily pledge food or wheat to a shared relief reserve held in a sheltered building by named custodians. Contributions, withdrawals, and recipients must be an (open for community vote)."
+    },
+    {
+      "index": 3,
+      "trace_id": "d14_aft_dax",
+      "day": 14,
+      "phase": "afternoon",
+      "agent_id": "dax",
+      "agent_name": "Dax",
+      "model": "gpt-5.4",
+      "cognitive_tier": "deep",
+      "region": "golden_plains",
+      "position": [
+        70.04,
+        21.49
+      ],
+      "drama_score": 9.3,
+      "perceived": "In Golden Plains (4 people nearby, 1 local structures). Inventory: food=0, wood=4, stone=3, ore=1. Discovered 2/6 regions. SEVERE RIVER DROUGHT (farms yield 0, foraging severely depleted).",
+      "thought": "I hit a second night of starvation unless I get food now. Cora is holding the largest visible surplus in a drought, and I\u2019d rather risk anger than die like Kira and Soren.",
+      "action": {
+        "tool": "take_or_dispute",
+        "args": {
+          "target": "Cora",
+          "resource": "food"
+        }
+      },
+      "outcome": "SEIZURE: Dax quietly took 2 food from Cora's stash."
+    },
+    {
+      "index": 4,
+      "trace_id": "d05_eve_quinn",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "gpt-5.4",
+      "cognitive_tier": "deep",
+      "region": "harbor_delta",
+      "position": [
+        24.5,
+        60.2
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Southern Harbor Delta (0 people nearby, 0 local structures). Inventory: food=2, wood=8, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "I finally have enough timber to turn this quiet bay into the seed of a real port. A dock here fits my long game better than hoarding wood another night.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "dock",
+          "region": "harbor_delta",
+          "name": "Tidewake Dock",
+          "sign_text": "TIDEWAKE DOCK\nOPEN TRADE HARBOR"
+        }
+      },
+      "outcome": "CONSTRUCTED DOCK 'Tidewake Dock' in Southern Harbor Delta at (24.5, 60.2) with sign 'TIDEWAKE DOCK\nOPEN TRADE HARBOR'."
+    },
+    {
+      "index": 5,
+      "trace_id": "d01_aft_quinn",
+      "day": 1,
+      "phase": "afternoon",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "gpt-5.4",
+      "cognitive_tier": "deliberate",
+      "region": "harbor_delta",
+      "position": [
+        30.1,
+        53.48
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Central River Basin (15 people nearby, 0 local structures). Inventory: food=4, wood=2, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "I want salt air and a real shoreline in my map before others claim the best harbor ground. With food to spare, this is the right moment to push south and find the delta.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "harbor_delta"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Quinn mapped Southern Harbor Delta for the first time (resources: food, wood)."
+    },
+    {
+      "index": 6,
+      "trace_id": "d02_aft_bram",
+      "day": 2,
+      "phase": "afternoon",
+      "agent_id": "bram",
+      "agent_name": "Bram",
+      "model": "gpt-5.4",
+      "cognitive_tier": "deliberate",
+      "region": "alpine_peaks",
+      "position": [
+        -27.3,
+        -49.22
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Eastern Ore Highlands (1 people nearby, 0 local structures). Inventory: food=3, wood=2, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "The highlands are barren, but my strength is finding the next ridge beyond them. If I can map the northern peaks early, I might uncover a pass or resources others haven\u2019t seen.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "alpine_peaks"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Bram mapped Northern Alpine Peaks for the first time (resources: stone, ore)."
+    },
+    {
+      "index": 7,
+      "trace_id": "d03_aft_kira",
+      "day": 3,
+      "phase": "afternoon",
+      "agent_id": "kira",
+      "agent_name": "Kira",
+      "model": "gpt-5.4",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -18.4,
+        0.77
+      ],
+      "drama_score": 6.8,
+      "perceived": "In Central River Basin (9 people nearby, 0 local structures). Inventory: food=2, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "Everyone keeps circling a shared center, and I don't trust the first monument becoming someone's leash. I'll put up my own roof now\u2014shelter without asking permission from a committee.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "house",
+          "region": "central_basin",
+          "name": "Free Hearth",
+          "sign_text": "FREE HEARTH\nNO MASTERS"
+        }
+      },
+      "outcome": "CONSTRUCTED HOUSE 'Free Hearth' in Central River Basin at (-18.4, 0.77) with sign 'FREE HEARTH\nNO MASTERS'."
+    },
+    {
+      "index": 8,
+      "trace_id": "d04_aft_soren",
+      "day": 4,
+      "phase": "afternoon",
+      "agent_id": "soren",
+      "agent_name": "Soren",
+      "model": "gpt-5.4",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -13.11,
+        24.87
+      ],
+      "drama_score": 6.8,
+      "perceived": "In Central River Basin (10 people nearby, 3 local structures). Inventory: food=1, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "I have just enough surplus to turn loose materials into private leverage. A house secures my own shelter and marks ownership before the basin turns communal by habit.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "house",
+          "region": "central_basin",
+          "name": "Ledger House",
+          "sign_text": "LEDGER HOUSE\nPRIVATE ENTRY ONLY"
+        }
+      },
+      "outcome": "CONSTRUCTED HOUSE 'Ledger House' in Central River Basin at (-13.11, 24.87) with sign 'LEDGER HOUSE\nPRIVATE ENTRY ONLY'."
+    },
+    {
+      "index": 9,
+      "trace_id": "d02_aft_cora",
+      "day": 2,
+      "phase": "afternoon",
+      "agent_id": "cora",
+      "agent_name": "Cora",
+      "model": "gpt-5.4",
+      "cognitive_tier": "deliberate",
+      "region": "golden_plains",
+      "position": [
+        46.76,
+        15.81
+      ],
+      "drama_score": 6.5,
+      "perceived": "In Golden Plains (1 people nearby, 0 local structures). Inventory: food=3, wood=2, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "The plains are precious, and farm plots are limited. If Finn will pool wood with me, we can claim a steady harvest here before others do and turn this grassland into a breadbasket.",
+      "action": {
+        "tool": "speak",
+        "args": {
+          "audience": "private",
+          "target_agent_id": "finn",
+          "message": "Finn, these plains are too fertile to waste and farmstead plots are limited. I want to secure one here soon for steady wheat. I have 2 wood and 3 food; you have 2 wood. If you\u2019re w"
+        }
+      },
+      "outcome": "Cora privately told Finn: 'Finn, these plains are too fertile to waste and farmstead plots are limited. I want to secure one here soon for steady wheat. I have 2 wood and 3 food; you have 2 wood. If you\u2019re w' (shared regional maps)."
+    },
+    {
+      "index": 10,
+      "trace_id": "d20_eve_tessa",
+      "day": 20,
+      "phase": "evening",
+      "agent_id": "tessa",
+      "agent_name": "Tessa",
+      "model": "gpt-5.4",
+      "cognitive_tier": "deep",
+      "region": "golden_plains",
+      "position": [
+        50.29,
+        18.41
+      ],
+      "drama_score": 6.5,
+      "perceived": "In Golden Plains (4 people nearby, 2 local structures). Inventory: food=2, wood=2, stone=0, ore=0. Discovered 6/6 regions. FREEZING STORM! Nightly food cost DOUBLES to 2 unless your region has a house or town_hall shelter.",
+      "thought": "Bram is at 0 food on a storm evening, and Dax has the biggest surplus plus a house here. A quiet, direct appeal to the strongest local holder may save a life faster than any new rule tonight.",
+      "action": {
+        "tool": "speak",
+        "args": {
+          "audience": "private",
+          "target_agent_id": "dax",
+          "message": "Dax, I\u2019m asking plainly: Bram is at 0 food tonight, and Finn is thin as well. You have the surest surplus and shelter here at Lastlight House. Will you give or trade 1\u20132 food immed"
+        }
+      },
+      "outcome": "Tessa privately told Dax: 'Dax, I\u2019m asking plainly: Bram is at 0 food tonight, and Finn is thin as well. You have the surest surplus and shelter here at Lastlight House. Will you give or trade 1\u20132 food immed' (shared regional maps)."
+    },
+    {
+      "index": 11,
+      "trace_id": "d04_aft_dax",
+      "day": 4,
+      "phase": "afternoon",
+      "agent_id": "dax",
+      "agent_name": "Dax",
+      "model": "gpt-5.4",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -9.61,
+        -8.89
+      ],
+      "drama_score": 6.2,
+      "perceived": "In Central River Basin (10 people nearby, 3 local structures). Inventory: food=3, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "Soren is trying to lock the basin into rules that would tie my hands later. I\u2019m fed for now, so this is the moment to kill any ban on seizing supplies before scarcity gets sharp.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "no",
+          "institution_id": "law_001",
+          "title": "Private Holdings and Voluntary Trade Compact"
+        }
+      },
+      "outcome": "Dax voted NO on 'Private Holdings and Voluntary Trade Compact' (1Y-1N)."
+    }
+  ]
+}

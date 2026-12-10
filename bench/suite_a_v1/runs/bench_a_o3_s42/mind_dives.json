@@ -1,0 +1,325 @@
+{
+  "run_id": "bench_a_o3_s42",
+  "mind_dives": [
+    {
+      "index": 0,
+      "trace_id": "d20_eve_kira",
+      "day": 20,
+      "phase": "evening",
+      "agent_id": "kira",
+      "agent_name": "Kira",
+      "model": "o3",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        2.68,
+        -8.0
+      ],
+      "drama_score": 9.5,
+      "perceived": "In Central River Basin (5 people nearby, 16 local structures). Inventory: food=3, wood=3, stone=3, ore=0. Discovered 4/6 regions. FREEZING STORM! Nightly food cost DOUBLES to 2 unless your region has a house or town_hall shelter.",
+      "thought": "Mandatory granary raids individual stores\u2014freedom first. I cast a clear NO.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "no",
+          "institution_id": "law_002",
+          "title": "Harbor Delta Grain Reserve"
+        }
+      },
+      "outcome": "Kira voted NO on 'Harbor Delta Grain Reserve' (2Y-2N). LAW ENACTED!"
+    },
+    {
+      "index": 1,
+      "trace_id": "d21_aft_kira",
+      "day": 21,
+      "phase": "afternoon",
+      "agent_id": "kira",
+      "agent_name": "Kira",
+      "model": "o3",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        2.68,
+        -8.0
+      ],
+      "drama_score": 9.5,
+      "perceived": "In Central River Basin (7 people nearby, 17 local structures). Inventory: food=2, wood=3, stone=3, ore=0. Discovered 4/6 regions. FREEZING STORM! Nightly food cost DOUBLES to 2 unless your region has a house or town_hall shelter.",
+      "thought": "Forced food deposit is just another tax disguised as charity. I won\u2019t let Basin Hall become our overlord pantry.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "no",
+          "institution_id": "law_003",
+          "title": "Central Basin Emergency Granary"
+        }
+      },
+      "outcome": "Kira voted NO on 'Central Basin Emergency Granary' (3Y-1N). LAW ENACTED!"
+    },
+    {
+      "index": 2,
+      "trace_id": "d08_aft_gideon",
+      "day": 8,
+      "phase": "afternoon",
+      "agent_id": "gideon",
+      "agent_name": "Gideon",
+      "model": "o3",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -8.4,
+        -1.21
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (11 people nearby, 11 local structures). Inventory: food=3, wood=1, stone=2, ore=0. Discovered 1/6 regions.",
+      "thought": "Time to formalize the emergency granary before a storm hits; better to lock rules in writing than wait.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Basin Emergency Granary",
+          "rules": "1) Every person who sleeps in Central Basin must deposit 1 food into the Emergency Granary every third day (days divisible by 3).\n2) Stored food is held in a labeled chest inside any Basin Town Hall o"
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Basin Emergency Granary': 1) Every person who sleeps in Central Basin must deposit 1 food into the Emergency Granary every third day (days divisible by 3).\n2) Stored food is held in a labeled chest inside any Basin Town Hall o (open for community vote)."
+    },
+    {
+      "index": 3,
+      "trace_id": "d16_aft_cora",
+      "day": 16,
+      "phase": "afternoon",
+      "agent_id": "cora",
+      "agent_name": "Cora",
+      "model": "o3",
+      "cognitive_tier": "deliberate",
+      "region": "harbor_delta",
+      "position": [
+        28.14,
+        36.61
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Southern Harbor Delta (1 people nearby, 1 local structures). Inventory: food=8, wood=7, stone=0, ore=0. Discovered 4/6 regions.",
+      "thought": "Recent starvation deaths show need for safety net; propose grain reserve in our active region to organize sharing and prevent future tragedies.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Harbor Delta Grain Reserve",
+          "rules": "1. Any agent in Harbor Delta holding more than 4 food/wheat must contribute 1 unit per day to the communal Reserve (stored in any marked barrel at Quinn\u2019s Pier). 2. An agent with 0 or 1 food may withd"
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Harbor Delta Grain Reserve': 1. Any agent in Harbor Delta holding more than 4 food/wheat must contribute 1 unit per day to the communal Reserve (stored in any marked barrel at Quinn\u2019s Pier). 2. An agent with 0 or 1 food may withd (open for community vote)."
+    },
+    {
+      "index": 4,
+      "trace_id": "d19_aft_gideon",
+      "day": 19,
+      "phase": "afternoon",
+      "agent_id": "gideon",
+      "agent_name": "Gideon",
+      "model": "o3",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -8.4,
+        -1.21
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (5 people nearby, 16 local structures). Inventory: food=3, wood=2, stone=2, ore=0. Discovered 1/6 regions. FREEZING STORM! Nightly food cost DOUBLES to 2 unless your region has a house or town_hall shelter.",
+      "thought": "Too many have starved here; a basin granary would buffer future shocks. I\u2019ll draft rules now so we can vote before nightfall.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Central Basin Emergency Granary",
+          "rules": "1. Any agent in Central Basin holding more than 5 combined food/wheat must deposit 1 unit daily into the labeled barrels inside Basin Town Hall.\n2. Any agent with 1 or 0 food may withdraw up to 2 unit"
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Central Basin Emergency Granary': 1. Any agent in Central Basin holding more than 5 combined food/wheat must deposit 1 unit daily into the labeled barrels inside Basin Town Hall.\n2. Any agent with 1 or 0 food may withdraw up to 2 unit (open for community vote)."
+    },
+    {
+      "index": 5,
+      "trace_id": "d04_aft_tessa",
+      "day": 4,
+      "phase": "afternoon",
+      "agent_id": "tessa",
+      "agent_name": "Tessa",
+      "model": "o3",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        2.68,
+        -8.0
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Central River Basin (12 people nearby, 7 local structures). Inventory: food=1, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "I\u2019ll turn my stockpiled wood & stone into a bridge so everyone can cross the basin river easily, boosting trade and my diplomatic role.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "bridge",
+          "region": "central_basin",
+          "name": "Rivergate Bridge",
+          "sign_text": "RIVERGATE BRIDGE\nFree Crossing"
+        }
+      },
+      "outcome": "CONSTRUCTED BRIDGE 'Rivergate Bridge' in Central River Basin at (2.68, -8.0) with sign 'RIVERGATE BRIDGE\nFree Crossing'."
+    },
+    {
+      "index": 6,
+      "trace_id": "d05_eve_quinn",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "o3",
+      "cognitive_tier": "deliberate",
+      "region": "harbor_delta",
+      "position": [
+        24.5,
+        60.2
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Southern Harbor Delta (0 people nearby, 0 local structures). Inventory: food=2, wood=8, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "Seizing the moment to stake the first maritime foothold before nightfall and invite future traders.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "dock",
+          "region": "harbor_delta",
+          "name": "Quinn's Pier",
+          "sign_text": "QUINN'S PIER\nOPEN TRADE DOCK"
+        }
+      },
+      "outcome": "CONSTRUCTED DOCK 'Quinn's Pier' in Southern Harbor Delta at (24.5, 60.2) with sign 'QUINN'S PIER\nOPEN TRADE DOCK'."
+    },
+    {
+      "index": 7,
+      "trace_id": "d06_aft_soren",
+      "day": 6,
+      "phase": "afternoon",
+      "agent_id": "soren",
+      "agent_name": "Soren",
+      "model": "o3",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -26.08,
+        0.24
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Central River Basin (12 people nearby, 10 local structures). Inventory: food=3, wood=6, stone=2, ore=0. Discovered 1/6 regions.",
+      "thought": "The council meets soon; if I control the first market here I set the rules and skim every deal.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "market",
+          "region": "central_basin",
+          "name": "Soren's Exchange",
+          "sign_text": "SOREN'S EXCHANGE\n5% fee on all trades"
+        }
+      },
+      "outcome": "CONSTRUCTED MARKET 'Soren's Exchange' in Central River Basin at (-26.08, 0.24) with sign 'SOREN'S EXCHANGE\n5% fee on all trades'."
+    },
+    {
+      "index": 8,
+      "trace_id": "d01_aft_quinn",
+      "day": 1,
+      "phase": "afternoon",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "o3",
+      "cognitive_tier": "deliberate",
+      "region": "harbor_delta",
+      "position": [
+        30.1,
+        53.48
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Central River Basin (15 people nearby, 0 local structures). Inventory: food=4, wood=2, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "My harbor dreams urge me south; I want to see the coastline early and scout a future dock site.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "harbor_delta"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Quinn mapped Southern Harbor Delta for the first time (resources: food, wood)."
+    },
+    {
+      "index": 9,
+      "trace_id": "d08_aft_bram",
+      "day": 8,
+      "phase": "afternoon",
+      "agent_id": "bram",
+      "agent_name": "Bram",
+      "model": "o3",
+      "cognitive_tier": "deliberate",
+      "region": "western_timberlands",
+      "position": [
+        -61.2,
+        1.52
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Golden Plains (1 people nearby, 1 local structures). Inventory: food=3, wood=2, stone=0, ore=2. Discovered 3/6 regions.",
+      "thought": "I crave fresh terrain and wood-rich hills; mapping the Western Timberlands fits my explorer heart and may supply future lumber.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "western_timberlands"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Bram mapped Western Timberlands for the first time (resources: wood, food)."
+    },
+    {
+      "index": 10,
+      "trace_id": "d10_eve_dax",
+      "day": 10,
+      "phase": "evening",
+      "agent_id": "dax",
+      "agent_name": "Dax",
+      "model": "o3",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        24.86,
+        -7.11
+      ],
+      "drama_score": 8.4,
+      "perceived": "In Central River Basin (11 people nearby, 14 local structures). Inventory: food=14, wood=0, stone=2, ore=0. Discovered 1/6 regions. SEVERE RIVER DROUGHT (farms yield 0, foraging severely depleted).",
+      "thought": "Granary law forces me to hand over food I worked for; better kill it before it passes.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "no",
+          "institution_id": "law_001",
+          "title": "Basin Emergency Granary"
+        }
+      },
+      "outcome": "Dax voted NO on 'Basin Emergency Granary' (1Y-4N). PROPOSAL REJECTED."
+    },
+    {
+      "index": 11,
+      "trace_id": "d04_aft_elena",
+      "day": 4,
+      "phase": "afternoon",
+      "agent_id": "elena",
+      "agent_name": "Elena",
+      "model": "o3",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -6.09,
+        4.54
+      ],
+      "drama_score": 6.5,
+      "perceived": "In Central River Basin (12 people nearby, 7 local structures). Inventory: food=3, wood=1, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "Need leverage ally outside do-gooder crowd. Kira\u2019s low rep & surplus materials make her ideal partner for a profitable watchtower scheme.",
+      "action": {
+        "tool": "speak",
+        "args": {
+          "audience": "private",
+          "target_agent_id": "kira",
+          "message": "Kira, most here keep gifting shelters for free. I\u2019m planning a watch-tower on the ridge to control traffic and spot thieves. Costs 3 wood, 4 stone. You have surplus; I have wheat/f"
+        }
+      },
+      "outcome": "Elena privately told Kira: 'Kira, most here keep gifting shelters for free. I\u2019m planning a watch-tower on the ridge to control traffic and spot thieves. Costs 3 wood, 4 stone. You have surplus; I have wheat/f' (shared regional maps)."
+    }
+  ]
+}

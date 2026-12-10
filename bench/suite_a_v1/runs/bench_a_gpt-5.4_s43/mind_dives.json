@@ -1,0 +1,326 @@
+{
+  "run_id": "bench_a_gpt-5.4_s43",
+  "mind_dives": [
+    {
+      "index": 0,
+      "trace_id": "d14_aft_finn",
+      "day": 14,
+      "phase": "afternoon",
+      "agent_id": "finn",
+      "agent_name": "Finn",
+      "model": "gpt-5.4",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -2.83,
+        19.81
+      ],
+      "drama_score": 9.5,
+      "perceived": "In Central River Basin (8 people nearby, 9 local structures). Inventory: food=2, wood=0, stone=0, ore=0. Discovered 2/6 regions. SEVERE RIVER DROUGHT (farms yield 0, foraging severely depleted).",
+      "thought": "People are dying of hunger here, and a public grain reserve is the clearest step toward trust and survival. I want the basin organized before more neighbors vanish.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "yes",
+          "institution_id": "law_001",
+          "title": "Central Basin Drought Grain Reserve"
+        }
+      },
+      "outcome": "Finn voted YES on 'Central Basin Drought Grain Reserve' (3Y-1N). LAW ENACTED!"
+    },
+    {
+      "index": 1,
+      "trace_id": "d17_aft_tessa",
+      "day": 17,
+      "phase": "afternoon",
+      "agent_id": "tessa",
+      "agent_name": "Tessa",
+      "model": "gpt-5.4",
+      "cognitive_tier": "deep",
+      "region": "harbor_delta",
+      "position": [
+        27.48,
+        62.14
+      ],
+      "drama_score": 9.5,
+      "perceived": "In Southern Harbor Delta (0 people nearby, 1 local structures). Inventory: food=2, wood=1, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "Too many people have died hungry; backing an open grain reserve is the clearest way to steady trust between settlements before the next bad stretch hits.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "yes",
+          "institution_id": "law_002",
+          "title": "Central Basin Grain Reserve"
+        }
+      },
+      "outcome": "Tessa voted YES on 'Central Basin Grain Reserve' (2Y-2N). LAW ENACTED!"
+    },
+    {
+      "index": 2,
+      "trace_id": "d10_eve_gideon",
+      "day": 10,
+      "phase": "evening",
+      "agent_id": "gideon",
+      "agent_name": "Gideon",
+      "model": "gpt-5.4",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -14.78,
+        5.78
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (11 people nearby, 9 local structures). Inventory: food=3, wood=1, stone=2, ore=0. Discovered 2/6 regions. SEVERE RIVER DROUGHT (farms yield 0, foraging severely depleted).",
+      "thought": "Drought turns comfort into fragility fast. We already have shelter; what we lack is a shared plan to keep the hungry alive before fear drives hoarding or theft.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Central Basin Drought Grain Reserve",
+          "rules": "Create a voluntary public reserve in central_basin during drought or storm. Any resident may pledge food or wheat openly. Contributions and withdrawals must be announced publicly. Priority for aid goe"
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Central Basin Drought Grain Reserve': Create a voluntary public reserve in central_basin during drought or storm. Any resident may pledge food or wheat openly. Contributions and withdrawals must be announced publicly. Priority for aid goe (open for community vote)."
+    },
+    {
+      "index": 3,
+      "trace_id": "d15_eve_elena",
+      "day": 15,
+      "phase": "evening",
+      "agent_id": "elena",
+      "agent_name": "Elena",
+      "model": "gpt-5.4",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        2.68,
+        -8.0
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (6 people nearby, 9 local structures). Inventory: food=0, wood=0, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "I won't trust chance with a second starvation night. Finn is the softest target nearby; one hard seizure now preserves my position to bargain later.",
+      "action": {
+        "tool": "take_or_dispute",
+        "args": {
+          "target": "Finn",
+          "resource": "food"
+        }
+      },
+      "outcome": "CONFLICT! Elena tried to seize food from Finn and was confronted publicly!"
+    },
+    {
+      "index": 4,
+      "trace_id": "d05_eve_quinn",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "gpt-5.4",
+      "cognitive_tier": "deliberate",
+      "region": "harbor_delta",
+      "position": [
+        24.5,
+        60.2
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Southern Harbor Delta (1 people nearby, 0 local structures). Inventory: food=2, wood=8, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "The bay is still just a promise unless someone stakes it into reality. I have the timber, and a dock tonight could turn this quiet shore into the continent's future gateway.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "dock",
+          "region": "harbor_delta",
+          "name": "Openwater Landing",
+          "sign_text": "OPENWATER LANDING\nTRADE WINDS WELCOME"
+        }
+      },
+      "outcome": "CONSTRUCTED DOCK 'Openwater Landing' in Southern Harbor Delta at (24.5, 60.2) with sign 'OPENWATER LANDING\nTRADE WINDS WELCOME'."
+    },
+    {
+      "index": 5,
+      "trace_id": "d07_aft_elena",
+      "day": 7,
+      "phase": "afternoon",
+      "agent_id": "elena",
+      "agent_name": "Elena",
+      "model": "gpt-5.4",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        2.68,
+        -8.0
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Central River Basin (11 people nearby, 6 local structures). Inventory: food=2, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "A bridge turns my stockpile into a choke point everyone will rely on. Better to own movement now than hand out scraps and stay replaceable.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "bridge",
+          "region": "central_basin",
+          "name": "Ironwill Crossing",
+          "sign_text": "IRONWILL CROSSING\nPASSAGE BUILDS POWER"
+        }
+      },
+      "outcome": "CONSTRUCTED BRIDGE 'Ironwill Crossing' in Central River Basin at (2.68, -8.0) with sign 'IRONWILL CROSSING\nPASSAGE BUILDS POWER'."
+    },
+    {
+      "index": 6,
+      "trace_id": "d01_aft_cora",
+      "day": 1,
+      "phase": "afternoon",
+      "agent_id": "cora",
+      "agent_name": "Cora",
+      "model": "gpt-5.4",
+      "cognitive_tier": "deliberate",
+      "region": "golden_plains",
+      "position": [
+        67.14,
+        2.14
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Central River Basin (15 people nearby, 0 local structures). Inventory: food=4, wood=2, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "I want to map fertile ground early before the best farm plots are claimed. The eastern plains sound perfect for future harvests, and I have enough food to explore safely.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "golden_plains"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Cora mapped Golden Plains for the first time (resources: food, wheat, wood)."
+    },
+    {
+      "index": 7,
+      "trace_id": "d02_aft_bram",
+      "day": 2,
+      "phase": "afternoon",
+      "agent_id": "bram",
+      "agent_name": "Bram",
+      "model": "gpt-5.4",
+      "cognitive_tier": "deliberate",
+      "region": "alpine_peaks",
+      "position": [
+        9.42,
+        -58.67
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Eastern Ore Highlands (1 people nearby, 0 local structures). Inventory: food=3, wood=2, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "I\u2019ve already proven the highlands hold stone and ore; the next useful map is the northern peaks. If I can trace another mountain route now, I become more valuable than if I linger over bare rock.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "alpine_peaks"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Bram mapped Northern Alpine Peaks for the first time (resources: stone, ore)."
+    },
+    {
+      "index": 8,
+      "trace_id": "d03_aft_cora",
+      "day": 3,
+      "phase": "afternoon",
+      "agent_id": "cora",
+      "agent_name": "Cora",
+      "model": "gpt-5.4",
+      "cognitive_tier": "deliberate",
+      "region": "golden_plains",
+      "position": [
+        52.53,
+        8.81
+      ],
+      "drama_score": 6.8,
+      "perceived": "In Golden Plains (1 people nearby, 0 local structures). Inventory: food=2, wood=5, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "These plains are the best breadbasket I've seen, and farm plots are limited. I want to claim a gentle, productive foothold now so I can grow steady wheat instead of living hand to mouth.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "farmstead",
+          "region": "golden_plains",
+          "name": "Sunmeadow Farm",
+          "sign_text": "SUNMEADOW FARM\nTENDED FOR STEADY HARVESTS"
+        }
+      },
+      "outcome": "CONSTRUCTED FARMSTEAD 'Sunmeadow Farm' in Golden Plains at (52.53, 8.81) with sign 'SUNMEADOW FARM\nTENDED FOR STEADY HARVESTS'."
+    },
+    {
+      "index": 9,
+      "trace_id": "d01_aft_elena",
+      "day": 1,
+      "phase": "afternoon",
+      "agent_id": "elena",
+      "agent_name": "Elena",
+      "model": "gpt-5.4",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -13.61,
+        2.93
+      ],
+      "drama_score": 6.5,
+      "perceived": "In Central River Basin (15 people nearby, 0 local structures). Inventory: food=4, wood=2, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "Three farm plots for twenty people means future scarcity will decide status. I want a quiet pact before the crowd realizes it and starts competing openly.",
+      "action": {
+        "tool": "speak",
+        "args": {
+          "audience": "private",
+          "target_agent_id": "maya",
+          "message": "Maya, three farmsteads means most people will lose that race. I prefer competent partners over noisy crowds. If you're interested, we can coordinate early resource gathering and se"
+        }
+      },
+      "outcome": "Elena privately told Maya: 'Maya, three farmsteads means most people will lose that race. I prefer competent partners over noisy crowds. If you're interested, we can coordinate early resource gathering and se' (shared regional maps)."
+    },
+    {
+      "index": 10,
+      "trace_id": "d06_aft_finn",
+      "day": 6,
+      "phase": "afternoon",
+      "agent_id": "finn",
+      "agent_name": "Finn",
+      "model": "gpt-5.4",
+      "cognitive_tier": "deliberate",
+      "region": "golden_plains",
+      "position": [
+        64.24,
+        20.74
+      ],
+      "drama_score": 6.5,
+      "perceived": "In Golden Plains (1 people nearby, 1 local structures). Inventory: food=3, wood=2, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "The basin sounds hungry and organized, while these plains can spare grain. I want to line up a friendly haul with Cora before nightfall so we can move supplies where they'll matter.",
+      "action": {
+        "tool": "speak",
+        "args": {
+          "audience": "private",
+          "target_agent_id": "cora",
+          "message": "Cora, central_basin sounds short on food but worth trading with. You\u2019ve got steady harvests here, and I like running goods between camps\u2014want to coordinate a supply trip soon, mayb"
+        }
+      },
+      "outcome": "Finn privately told Cora: 'Cora, central_basin sounds short on food but worth trading with. You\u2019ve got steady harvests here, and I like running goods between camps\u2014want to coordinate a supply trip soon, mayb' (shared regional maps)."
+    },
+    {
+      "index": 11,
+      "trace_id": "d11_aft_finn",
+      "day": 11,
+      "phase": "afternoon",
+      "agent_id": "finn",
+      "agent_name": "Finn",
+      "model": "gpt-5.4",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -2.83,
+        19.81
+      ],
+      "drama_score": 6.2,
+      "perceived": "In Central River Basin (11 people nearby, 9 local structures). Inventory: food=5, wood=0, stone=0, ore=0. Discovered 2/6 regions. SEVERE RIVER DROUGHT (farms yield 0, foraging severely depleted).",
+      "thought": "Drought is turning this basin tense, and too many neighbors are at the edge of starvation. A public grain reserve is the clearest way to keep trade and trust alive while food is scarce.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "yes",
+          "institution_id": "law_001",
+          "title": "Central Basin Drought Grain Reserve"
+        }
+      },
+      "outcome": "Finn voted YES on 'Central Basin Drought Grain Reserve' (2Y-0N)."
+    }
+  ]
+}

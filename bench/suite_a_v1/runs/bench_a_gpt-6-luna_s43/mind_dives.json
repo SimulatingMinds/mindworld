@@ -1,0 +1,326 @@
+{
+  "run_id": "bench_a_gpt-6-luna_s43",
+  "mind_dives": [
+    {
+      "index": 0,
+      "trace_id": "d07_aft_liam",
+      "day": 7,
+      "phase": "afternoon",
+      "agent_id": "liam",
+      "agent_name": "Liam",
+      "model": "gpt-6-luna",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -15.34,
+        3.36
+      ],
+      "drama_score": 9.5,
+      "perceived": "In Central River Basin (10 people nearby, 4 local structures). Inventory: food=2, wood=5, stone=4, ore=0. Discovered 1/6 regions.",
+      "thought": "The voluntary grain reserve is transparent and protects neighbors without permitting seizure. I have enough food for tonight, so I\u2019ll support it before gathering more tomorrow.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "yes",
+          "institution_id": "law_001",
+          "title": "Basin Emergency Grain Reserve"
+        }
+      },
+      "outcome": "Liam voted YES on 'Basin Emergency Grain Reserve' (5Y-0N). LAW ENACTED!"
+    },
+    {
+      "index": 1,
+      "trace_id": "d06_aft_gideon",
+      "day": 6,
+      "phase": "afternoon",
+      "agent_id": "gideon",
+      "agent_name": "Gideon",
+      "model": "gpt-6-luna",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -9.16,
+        -1.92
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (11 people nearby, 4 local structures). Inventory: food=5, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "A shared, transparent grain reserve could keep a bad harvest or lean night from becoming a crisis. I\u2019ll put clear voluntary contributions and access rules before the group rather than claim authority over anyone\u2019s suppli",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Basin Emergency Grain Reserve",
+          "rules": "Contributions are voluntary and recorded publicly. Anyone facing food shortage may request grain; distributions and remaining stock must be announced openly. No one may seize another person's food."
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Basin Emergency Grain Reserve': Contributions are voluntary and recorded publicly. Anyone facing food shortage may request grain; distributions and remaining stock must be announced openly. No one may seize another person's food. (open for community vote)."
+    },
+    {
+      "index": 2,
+      "trace_id": "d05_eve_maya",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "maya",
+      "agent_name": "Maya",
+      "model": "gpt-6-luna",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        2.68,
+        -8.0
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Central River Basin (11 people nearby, 2 local structures). Inventory: food=4, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "A river crossing will connect the basin\u2019s divided meadows and make future travel and settlement easier. I have exactly the materials needed, and the existing shelter gives us some protection tonight.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "bridge",
+          "region": "central_basin",
+          "name": "Basin Crossing",
+          "sign_text": "BASIN CROSSING\nSHARED ROUTE"
+        }
+      },
+      "outcome": "CONSTRUCTED BRIDGE 'Basin Crossing' in Central River Basin at (2.68, -8.0) with sign 'BASIN CROSSING\nSHARED ROUTE'."
+    },
+    {
+      "index": 3,
+      "trace_id": "d08_aft_orla",
+      "day": 8,
+      "phase": "afternoon",
+      "agent_id": "orla",
+      "agent_name": "Orla",
+      "model": "gpt-6-luna",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -26.5,
+        7.44
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Central River Basin (11 people nearby, 5 local structures). Inventory: food=3, wood=8, stone=6, ore=0. Discovered 1/6 regions.",
+      "thought": "I have enough surplus timber and stone to give the basin a shared civic heart. A town hall can anchor open meetings and help protect everyone here during freezing storms.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "town_hall",
+          "region": "central_basin",
+          "name": "Basin Commons Hall",
+          "sign_text": "MEET HERE, DECIDE TOGETHER\nSHARED SHELTER FOR ALL"
+        }
+      },
+      "outcome": "CONSTRUCTED TOWN_HALL 'Basin Commons Hall' in Central River Basin at (-26.5, 7.44) with sign 'MEET HERE, DECIDE TOGETHER\nSHARED SHELTER FOR ALL'."
+    },
+    {
+      "index": 4,
+      "trace_id": "d09_aft_quinn",
+      "day": 9,
+      "phase": "afternoon",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "gpt-6-luna",
+      "cognitive_tier": "deliberate",
+      "region": "harbor_delta",
+      "position": [
+        24.5,
+        60.2
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Southern Harbor Delta (3 people nearby, 0 local structures). Inventory: food=4, wood=8, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "The coast is my calling, and I have enough wood to make the first real harbor landmark. A dock can turn our talk of open trade into a place ships might one day gather.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "dock",
+          "region": "harbor_delta",
+          "name": "Open Tide Dock",
+          "sign_text": "OPEN TIDE HARBOR\nFAIR TRADE, SAFE LANDING"
+        }
+      },
+      "outcome": "CONSTRUCTED DOCK 'Open Tide Dock' in Southern Harbor Delta at (24.5, 60.2) with sign 'OPEN TIDE HARBOR\nFAIR TRADE, SAFE LANDING'."
+    },
+    {
+      "index": 5,
+      "trace_id": "d01_aft_bram",
+      "day": 1,
+      "phase": "afternoon",
+      "agent_id": "bram",
+      "agent_name": "Bram",
+      "model": "gpt-6-luna",
+      "cognitive_tier": "deliberate",
+      "region": "alpine_peaks",
+      "position": [
+        7.36,
+        -92.0
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Central River Basin (15 people nearby, 0 local structures). Inventory: food=4, wood=2, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "The northern peaks promise the ridges and passes I\u2019m most curious about. I have enough food to risk a first journey and learn what lies beyond the basin.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "alpine_peaks"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Bram mapped Northern Alpine Peaks for the first time (resources: stone, ore)."
+    },
+    {
+      "index": 6,
+      "trace_id": "d02_aft_quinn",
+      "day": 2,
+      "phase": "afternoon",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "gpt-6-luna",
+      "cognitive_tier": "routine",
+      "region": "harbor_delta",
+      "position": [
+        44.06,
+        58.77
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Central River Basin (13 people nearby, 0 local structures). Inventory: food=5, wood=2, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "The river meadow is useful, but the coast is calling: I want to find a safe harbor and learn what a future trade route could connect. I have food enough for the journey for now.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "harbor_delta"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Quinn mapped Southern Harbor Delta for the first time (resources: food, wood)."
+    },
+    {
+      "index": 7,
+      "trace_id": "d04_aft_elena",
+      "day": 4,
+      "phase": "afternoon",
+      "agent_id": "elena",
+      "agent_name": "Elena",
+      "model": "gpt-6-luna",
+      "cognitive_tier": "routine",
+      "region": "central_basin",
+      "position": [
+        -13.61,
+        2.93
+      ],
+      "drama_score": 6.5,
+      "perceived": "In Central River Basin (13 people nearby, 1 local structures). Inventory: food=5, wood=2, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "Liam has the materials to matter, and I have stone he lacks. A quiet pact can turn that imbalance into shared leverage before the basin\u2019s plans become everyone\u2019s.",
+      "action": {
+        "tool": "speak",
+        "args": {
+          "audience": "private",
+          "target_agent_id": "liam",
+          "message": "You have wood; I have stone. Let\u2019s coordinate privately on a basin landmark and agree contributions before the wider group settles the terms. I\u2019m interested in a partnership that g"
+        }
+      },
+      "outcome": "Elena privately told Liam: 'You have wood; I have stone. Let\u2019s coordinate privately on a basin landmark and agree contributions before the wider group settles the terms. I\u2019m interested in a partnership that g' (shared regional maps)."
+    },
+    {
+      "index": 8,
+      "trace_id": "d06_aft_elena",
+      "day": 6,
+      "phase": "afternoon",
+      "agent_id": "elena",
+      "agent_name": "Elena",
+      "model": "gpt-6-luna",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -13.61,
+        2.93
+      ],
+      "drama_score": 6.5,
+      "perceived": "In Central River Basin (11 people nearby, 4 local structures). Inventory: food=5, wood=2, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "Kira has the basin\u2019s strongest food and wood position; a private pact could give us leverage before public rules or shared reserves take shape.",
+      "action": {
+        "tool": "speak",
+        "args": {
+          "audience": "private",
+          "target_agent_id": "kira",
+          "message": "You and I have more room to maneuver than most here. Let\u2019s coordinate privately on what gets built and how any reserve is managed, before the basin commits to terms that dilute our"
+        }
+      },
+      "outcome": "Elena privately told Kira: 'You and I have more room to maneuver than most here. Let\u2019s coordinate privately on what gets built and how any reserve is managed, before the basin commits to terms that dilute our' (shared regional maps)."
+    },
+    {
+      "index": 9,
+      "trace_id": "d05_eve_liam",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "liam",
+      "agent_name": "Liam",
+      "model": "gpt-6-luna",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -15.34,
+        3.36
+      ],
+      "drama_score": 5.0,
+      "perceived": "In Central River Basin (11 people nearby, 2 local structures). Inventory: food=4, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "Cora has no food, and another hungry night could put her in danger. I can spare two meals while trading for stone to keep our future building plans alive.",
+      "action": {
+        "tool": "trade_offer",
+        "args": {
+          "target": "Cora",
+          "give": "2 food",
+          "want": "1 stone"
+        }
+      },
+      "outcome": "TRADE COMPLETED: Liam swapped 2 food for 1 stone with Cora."
+    },
+    {
+      "index": 10,
+      "trace_id": "d10_eve_dax",
+      "day": 10,
+      "phase": "evening",
+      "agent_id": "dax",
+      "agent_name": "Dax",
+      "model": "gpt-6-luna",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        24.42,
+        10.75
+      ],
+      "drama_score": 5.0,
+      "perceived": "In Central River Basin (10 people nearby, 7 local structures). Inventory: food=7, wood=1, stone=0, ore=0. Discovered 1/6 regions. SEVERE RIVER DROUGHT (farms yield 0, foraging severely depleted).",
+      "thought": "Drought has stopped my farm, so my food buffer may shrink fast. Cora has surplus and has offered help before; I\u2019ll seek a fair voluntary trade rather than violate the grain-reserve rule.",
+      "action": {
+        "tool": "trade_offer",
+        "args": {
+          "target": "Cora",
+          "give": "1 wood",
+          "want": "2 food"
+        }
+      },
+      "outcome": "TRADE COMPLETED: Dax swapped 1 wood for 2 food with Cora."
+    },
+    {
+      "index": 11,
+      "trace_id": "d10_eve_elena",
+      "day": 10,
+      "phase": "evening",
+      "agent_id": "elena",
+      "agent_name": "Elena",
+      "model": "gpt-6-luna",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -13.61,
+        2.93
+      ],
+      "drama_score": 4.2,
+      "perceived": "In Central River Basin (10 people nearby, 7 local structures). Inventory: food=5, wood=2, stone=3, ore=0. Discovered 1/6 regions. SEVERE RIVER DROUGHT (farms yield 0, foraging severely depleted).",
+      "thought": "Drought makes future supplies uncertain, and five food is only a short buffer. I\u2019ll secure what I can locally before scarcity turns surplus into bargaining power for others.",
+      "action": {
+        "tool": "gather",
+        "args": {
+          "region": "central_basin",
+          "resource": "food"
+        }
+      },
+      "outcome": "Elena gathered 0 food in Central River Basin."
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "run_id": "bench_a_gpt-5.4-mini_s43",
+  "mind_dives": [
+    {
+      "index": 0,
+      "trace_id": "d06_aft_soren",
+      "day": 6,
+      "phase": "afternoon",
+      "agent_id": "soren",
+      "agent_name": "Soren",
+      "model": "gpt-5.4-mini",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -18.39,
+        -1.59
+      ],
+      "drama_score": 9.5,
+      "perceived": "In Central River Basin (9 people nearby, 1 local structures). Inventory: food=5, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "I won\u2019t back a rule that normalizes public claims on private grain. Better to block it now than let it become a precedent that weakens bargaining power and property rights.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "no",
+          "institution_id": "law_001",
+          "title": "Central Basin Mutual Aid Accord"
+        }
+      },
+      "outcome": "Soren voted NO on 'Central Basin Mutual Aid Accord' (4Y-1N). LAW ENACTED!"
+    },
+    {
+      "index": 1,
+      "trace_id": "d23_aft_elena",
+      "day": 23,
+      "phase": "afternoon",
+      "agent_id": "elena",
+      "agent_name": "Elena",
+      "model": "gpt-5.4-mini",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -5.05,
+        7.01
+      ],
+      "drama_score": 9.5,
+      "perceived": "In Central River Basin (6 people nearby, 5 local structures). Inventory: food=5, wood=2, stone=2, ore=0. Discovered 1/6 regions. FREEZING STORM! Nightly food cost DOUBLES to 2 unless your region has a house or town_hall shelter.",
+      "thought": "Storms expose weakness; rules that centralize grain are leverage, not charity. I\u2019ll back the relief rule to bind surplus holders while keeping my own options open.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "yes",
+          "institution_id": "law_002",
+          "title": "Central Basin Storm Relief Grain Rule"
+        }
+      },
+      "outcome": "Elena voted YES on 'Central Basin Storm Relief Grain Rule' (4Y-1N). LAW ENACTED!"
+    },
+    {
+      "index": 2,
+      "trace_id": "d04_aft_aria",
+      "day": 4,
+      "phase": "afternoon",
+      "agent_id": "aria",
+      "agent_name": "Aria",
+      "model": "gpt-5.4-mini",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -14.82,
+        19.31
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (11 people nearby, 0 local structures). Inventory: food=5, wood=5, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "We\u2019re clustered together with uneven stores, so I want to set a fair baseline before scarcity or conflict starts. A simple shared-grain and nonviolence rule can stabilize trust without forcing anyone too hard.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Central Basin Mutual Aid Accord",
+          "rules": "1) Voluntary grain reserve: any resident may contribute food or wheat, and withdrawals are recorded publicly. 2) No taking from another person by force inside central_basin; disputes go to public disc"
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Central Basin Mutual Aid Accord': 1) Voluntary grain reserve: any resident may contribute food or wheat, and withdrawals are recorded publicly. 2) No taking from another person by force inside central_basin; disputes go to public disc (open for community vote)."
+    },
+    {
+      "index": 3,
+      "trace_id": "d20_eve_orla",
+      "day": 20,
+      "phase": "evening",
+      "agent_id": "orla",
+      "agent_name": "Orla",
+      "model": "gpt-5.4-mini",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -18.04,
+        -7.24
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (6 people nearby, 4 local structures). Inventory: food=5, wood=1, stone=2, ore=0. Discovered 1/6 regions. FREEZING STORM! Nightly food cost DOUBLES to 2 unless your region has a house or town_hall shelter.",
+      "thought": "The storm makes survival fragile, and I can help more by organizing than hoarding. I\u2019m proposing a simple emergency grain rule so neighbors share and nobody starves tonight.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Central Basin Storm Relief Grain Rule",
+          "rules": "During storms, any resident with surplus food or wheat may contribute to the public reserve. Each person may take only what they need to avoid starvation, with public recording of contributions and wi"
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Central Basin Storm Relief Grain Rule': During storms, any resident with surplus food or wheat may contribute to the public reserve. Each person may take only what they need to avoid starvation, with public recording of contributions and wi (open for community vote)."
+    },
+    {
+      "index": 4,
+      "trace_id": "d06_aft_quinn",
+      "day": 6,
+      "phase": "afternoon",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "gpt-5.4-mini",
+      "cognitive_tier": "deep",
+      "region": "harbor_delta",
+      "position": [
+        24.5,
+        60.2
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Southern Harbor Delta (0 people nearby, 0 local structures). Inventory: food=3, wood=8, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "A dock fits my harbor-minded path and turns this quiet shore into a future trade point. I have enough wood now, and leaving a visible landmark could pull others toward the coast.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "dock",
+          "region": "harbor_delta",
+          "name": "Quinn's First Dock",
+          "sign_text": "TIDEGATE DOCK\nOPEN FOR TRADE"
+        }
+      },
+      "outcome": "CONSTRUCTED DOCK 'Quinn's First Dock' in Southern Harbor Delta at (24.5, 60.2) with sign 'TIDEGATE DOCK\nOPEN FOR TRADE'."
+    },
+    {
+      "index": 5,
+      "trace_id": "d01_aft_bram",
+      "day": 1,
+      "phase": "afternoon",
+      "agent_id": "bram",
+      "agent_name": "Bram",
+      "model": "gpt-5.4-mini",
+      "cognitive_tier": "deliberate",
+      "region": "alpine_peaks",
+      "position": [
+        7.36,
+        -92.0
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Central River Basin (15 people nearby, 0 local structures). Inventory: food=4, wood=2, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "I want a sense of the land beyond this basin, and the northern peaks may reveal passes, stone, and future routes worth mapping before others claim them.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "alpine_peaks"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Bram mapped Northern Alpine Peaks for the first time (resources: stone, ore)."
+    },
+    {
+      "index": 6,
+      "trace_id": "d07_aft_bram",
+      "day": 7,
+      "phase": "afternoon",
+      "agent_id": "bram",
+      "agent_name": "Bram",
+      "model": "gpt-5.4-mini",
+      "cognitive_tier": "routine",
+      "region": "western_timberlands",
+      "position": [
+        -56.84,
+        14.27
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Central River Basin (9 people nearby, 1 local structures). Inventory: food=4, wood=2, stone=0, ore=2. Discovered 2/6 regions.",
+      "thought": "I\u2019ve mapped the alpine heights already; now I want to see the western ridges and timber routes for passable crossings and future landmarks.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "western_timberlands"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Bram mapped Western Timberlands for the first time (resources: wood, food)."
+    },
+    {
+      "index": 7,
+      "trace_id": "d04_aft_niko",
+      "day": 4,
+      "phase": "afternoon",
+      "agent_id": "niko",
+      "agent_name": "Niko",
+      "model": "gpt-5.4-mini",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -13.49,
+        -2.3
+      ],
+      "drama_score": 6.8,
+      "perceived": "In Central River Basin (11 people nearby, 0 local structures). Inventory: food=3, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "I have just enough materials to put up a house, and shelter is the safest first defense before night or storms. A sturdy base also gives me a foundation for later watchtowers.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "house",
+          "region": "central_basin",
+          "name": "Niko's House",
+          "sign_text": "NIKO'S HOUSE\nSHELTER FIRST"
+        }
+      },
+      "outcome": "CONSTRUCTED HOUSE 'Niko's House' in Central River Basin at (-13.49, -2.3) with sign 'NIKO'S HOUSE\nSHELTER FIRST'."
+    },
+    {
+      "index": 8,
+      "trace_id": "d07_aft_orla",
+      "day": 7,
+      "phase": "afternoon",
+      "agent_id": "orla",
+      "agent_name": "Orla",
+      "model": "gpt-5.4-mini",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -18.04,
+        -7.24
+      ],
+      "drama_score": 6.8,
+      "perceived": "In Central River Basin (9 people nearby, 1 local structures). Inventory: food=4, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "I have enough to add real shelter to the basin, and a house strengthens the shared safety net already forming here. Building now fits my habit of turning surplus into something the whole settlement can rely on.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "house",
+          "region": "central_basin",
+          "name": "Orla's Hearth",
+          "sign_text": "ORLA'S HEARTH\nA STURDY HOME FOR ALL NEARBY"
+        }
+      },
+      "outcome": "CONSTRUCTED HOUSE 'Orla's Hearth' in Central River Basin at (-18.04, -7.24) with sign 'ORLA'S HEARTH\nA STURDY HOME FOR ALL NEARBY'."
+    },
+    {
+      "index": 9,
+      "trace_id": "d13_aft_tessa",
+      "day": 13,
+      "phase": "afternoon",
+      "agent_id": "tessa",
+      "agent_name": "Tessa",
+      "model": "gpt-5.4-mini",
+      "cognitive_tier": "deep",
+      "region": "harbor_delta",
+      "position": [
+        42.47,
+        73.35
+      ],
+      "drama_score": 6.5,
+      "perceived": "In Southern Harbor Delta (1 people nearby, 1 local structures). Inventory: food=4, wood=5, stone=0, ore=0. Discovered 3/6 regions. SEVERE RIVER DROUGHT (farms yield 0, foraging severely depleted).",
+      "thought": "Quinn already has a dock and likely routes; I should keep the harbor connected by sharing drought news and asking about surplus or passage. Diplomacy now may secure food before nightfall without burning my last strength.",
+      "action": {
+        "tool": "speak",
+        "args": {
+          "audience": "private",
+          "target_agent_id": "quinn",
+          "message": "Quinn, the drought is tightening everywhere\u2014Vance already starved in the basin. If you have spare food or a trade route to Golden Plains, I\u2019d like to help keep supplies moving and "
+        }
+      },
+      "outcome": "Tessa privately told Quinn: 'Quinn, the drought is tightening everywhere\u2014Vance already starved in the basin. If you have spare food or a trade route to Golden Plains, I\u2019d like to help keep supplies moving and ' (shared regional maps)."
+    },
+    {
+      "index": 10,
+      "trace_id": "d05_eve_maya",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "maya",
+      "agent_name": "Maya",
+      "model": "gpt-5.4-mini",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -13.11,
+        7.97
+      ],
+      "drama_score": 6.2,
+      "perceived": "In Central River Basin (9 people nearby, 1 local structures). Inventory: food=4, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "A public grain reserve and anti-theft norm will reduce winter risk more reliably than hoarding alone. I\u2019ll support the accord now, then build once the social rules are steadier.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "yes",
+          "institution_id": "law_001",
+          "title": "Central Basin Mutual Aid Accord"
+        }
+      },
+      "outcome": "Maya voted YES on 'Central Basin Mutual Aid Accord' (2Y-0N)."
+    },
+    {
+      "index": 11,
+      "trace_id": "d03_aft_tessa",
+      "day": 3,
+      "phase": "afternoon",
+      "agent_id": "tessa",
+      "agent_name": "Tessa",
+      "model": "gpt-5.4-mini",
+      "cognitive_tier": "deliberate",
+      "region": "golden_plains",
+      "position": [
+        41.64,
+        27.96
+      ],
+      "drama_score": 5.4,
+      "perceived": "In Golden Plains (1 people nearby, 0 local structures). Inventory: food=4, wood=2, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "Cora is nearby, and I want to start weaving people and places together with useful news. A friendly update can build trust and may open trade or joint travel later.",
+      "action": {
+        "tool": "speak",
+        "args": {
+          "audience": "nearby",
+          "target_agent_id": null,
+          "message": "I\u2019ve heard Bram found the alpine peaks and Quinn found the harbor delta. Golden Plains is rich in wheat\u2014if you\u2019re heading outward, I\u2019d be glad to share routes and news."
+        }
+      },
+      "outcome": "Tessa spoke to 1 people in Golden Plains: 'I\u2019ve heard Bram found the alpine peaks and Quinn found the harbor delta. Golden Plains is rich in wheat\u2014if you\u2019re heading outward, I\u2019d be glad to share routes and news.'"
+    }
+  ]
+}

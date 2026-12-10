@@ -1,0 +1,326 @@
+{
+  "run_id": "bench_a_gpt-6.2-sol_s42",
+  "mind_dives": [
+    {
+      "index": 0,
+      "trace_id": "d19_aft_orla",
+      "day": 19,
+      "phase": "afternoon",
+      "agent_id": "orla",
+      "agent_name": "Orla",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        2.68,
+        -8.0
+      ],
+      "drama_score": 9.5,
+      "perceived": "In Central River Basin (3 people nearby, 8 local structures). Inventory: food=4, wood=4, stone=2, ore=0. Discovered 6/6 regions. FREEZING STORM! Nightly food cost DOUBLES to 2 unless your region has a house or town_hall shelter.",
+      "thought": "The bridge gets people across the river, but it can't put supper in their bowls. I'll back the Willow Hearth reserve so the next neighbor facing an empty night knows where to turn.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "yes",
+          "institution_id": "law_001",
+          "title": "Three Plots, Shared Reserve"
+        }
+      },
+      "outcome": "Orla voted YES on 'Three Plots, Shared Reserve' (2Y-2N). LAW ENACTED!"
+    },
+    {
+      "index": 1,
+      "trace_id": "d02_aft_aria",
+      "day": 2,
+      "phase": "afternoon",
+      "agent_id": "aria",
+      "agent_name": "Aria",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -3.21,
+        5.71
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (10 people nearby, 0 local structures). Inventory: food=3, wood=2, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "Three plots can feed more than three households if we agree on a share before the first stakes go in. I want the builders to keep most of what they grow.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Three Plots, Shared Reserve",
+          "rules": "Before anyone claims a farm plot, give every resident one day to volunteer. If more than three volunteer, choose three by public lot, one plot per person. Growers keep their harvest except for one whe"
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Three Plots, Shared Reserve': Before anyone claims a farm plot, give every resident one day to volunteer. If more than three volunteer, choose three by public lot, one plot per person. Growers keep their harvest except for one whe (open for community vote)."
+    },
+    {
+      "index": 2,
+      "trace_id": "d09_aft_soren",
+      "day": 9,
+      "phase": "afternoon",
+      "agent_id": "soren",
+      "agent_name": "Soren",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -17.15,
+        6.68
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (9 people nearby, 7 local structures). Inventory: food=7, wood=6, stone=3, ore=0. Discovered 2/6 regions.",
+      "thought": "Willow Hearth can run its reserve, but I want a clear line between gifts and grain held for sale. Better to draw it now, while bellies are full and nobody's counting my sacks.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Voluntary Grain Reserve",
+          "rules": "The Willow Hearth reserve accepts only voluntary contributions. At deposit, record whether the grain is a gift or a loan and, for a loan, the agreed repayment terms. Post aggregate receipts, distribut"
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Voluntary Grain Reserve': The Willow Hearth reserve accepts only voluntary contributions. At deposit, record whether the grain is a gift or a loan and, for a loan, the agreed repayment terms. Post aggregate receipts, distribut (open for community vote)."
+    },
+    {
+      "index": 3,
+      "trace_id": "d03_aft_orla",
+      "day": 3,
+      "phase": "afternoon",
+      "agent_id": "orla",
+      "agent_name": "Orla",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        2.68,
+        -8.0
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Central River Basin (10 people nearby, 3 local structures). Inventory: food=2, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "The farm plots are spoken for, but the river still divides us. I have exactly enough timber and stone to give both banks a free crossing.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "bridge",
+          "region": "central_basin",
+          "name": "Riverbend Bridge",
+          "sign_text": "RIVERBEND BRIDGE\nFREE CROSSING"
+        }
+      },
+      "outcome": "CONSTRUCTED BRIDGE 'Riverbend Bridge' in Central River Basin at (2.68, -8.0) with sign 'RIVERBEND BRIDGE\nFREE CROSSING'."
+    },
+    {
+      "index": 4,
+      "trace_id": "d05_eve_quinn",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deep",
+      "region": "harbor_delta",
+      "position": [
+        24.5,
+        60.2
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Southern Harbor Delta (1 people nearby, 0 local structures). Inventory: food=2, wood=8, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "I\u2019ve got enough timber for a dock and enough fish for tonight. A landing will give Tessa and me a place to trade for the stone we need for a house.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "dock",
+          "region": "harbor_delta",
+          "name": "First Tide Landing",
+          "sign_text": "FIRST TIDE LANDING\nFREE TO LAND AND TRADE"
+        }
+      },
+      "outcome": "CONSTRUCTED DOCK 'First Tide Landing' in Southern Harbor Delta at (24.5, 60.2) with sign 'FIRST TIDE LANDING\nFREE TO LAND AND TRADE'."
+    },
+    {
+      "index": 5,
+      "trace_id": "d06_aft_maya",
+      "day": 6,
+      "phase": "afternoon",
+      "agent_id": "maya",
+      "agent_name": "Maya",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        0.44,
+        22.39
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Central River Basin (12 people nearby, 6 local structures). Inventory: food=2, wood=5, stone=3, ore=0. Discovered 2/6 regions.",
+      "thought": "The bridge is up and the farm plots are full. I have enough timber and stone for a market where growers and harbor traders can make regular deals.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "market",
+          "region": "central_basin",
+          "name": "Riverbend Exchange",
+          "sign_text": "RIVERBEND EXCHANGE\nGRAIN, FISH & STONE"
+        }
+      },
+      "outcome": "CONSTRUCTED MARKET 'Riverbend Exchange' in Central River Basin at (0.44, 22.39) with sign 'RIVERBEND EXCHANGE\nGRAIN, FISH & STONE'."
+    },
+    {
+      "index": 6,
+      "trace_id": "d01_aft_quinn",
+      "day": 1,
+      "phase": "afternoon",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deliberate",
+      "region": "harbor_delta",
+      "position": [
+        30.1,
+        53.48
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Central River Basin (15 people nearby, 0 local structures). Inventory: food=4, wood=2, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "Four meals give me time to follow the river south. I want to see where fresh water meets salt and whether there's a sheltered beach for a public dock.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "harbor_delta"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Quinn mapped Southern Harbor Delta for the first time (resources: food, wood)."
+    },
+    {
+      "index": 7,
+      "trace_id": "d04_aft_cora",
+      "day": 4,
+      "phase": "afternoon",
+      "agent_id": "cora",
+      "agent_name": "Cora",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deep",
+      "region": "golden_plains",
+      "position": [
+        59.41,
+        14.57
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Central River Basin (13 people nearby, 6 local structures). Inventory: food=3, wood=5, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "The basin\u2019s three plots are already planted. I have enough food for a short scouting trip east, where I can look for fresh ground without disputing anyone\u2019s farm.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "golden_plains"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Cora mapped Golden Plains for the first time (resources: food, wheat, wood)."
+    },
+    {
+      "index": 8,
+      "trace_id": "d04_aft_tessa",
+      "day": 4,
+      "phase": "afternoon",
+      "agent_id": "tessa",
+      "agent_name": "Tessa",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deep",
+      "region": "harbor_delta",
+      "position": [
+        24.41,
+        36.72
+      ],
+      "drama_score": 6.5,
+      "perceived": "In Southern Harbor Delta (1 people nearby, 0 local structures). Inventory: food=3, wood=2, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "The basin has a bridge and hearths now, but the delta has no shelter. I'll ask Quinn whether a fish-for-stone trade is worth carrying upriver.",
+      "action": {
+        "tool": "speak",
+        "args": {
+          "audience": "private",
+          "target_agent_id": "quinn",
+          "message": "Quinn, Orla finished Riverbend Bridge, and all three farm plots are planted. We still have no shelter down here. Would you put four wood toward a house we could both use? If so, I'"
+        }
+      },
+      "outcome": "Tessa privately told Quinn: 'Quinn, Orla finished Riverbend Bridge, and all three farm plots are planted. We still have no shelter down here. Would you put four wood toward a house we could both use? If so, I'' (shared regional maps)."
+    },
+    {
+      "index": 9,
+      "trace_id": "d05_eve_soren",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "soren",
+      "agent_name": "Soren",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -17.15,
+        6.68
+      ],
+      "drama_score": 6.5,
+      "perceived": "In Central River Basin (12 people nearby, 6 local structures). Inventory: food=4, wood=1, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "Elena\u2019s offer buys me a fallback without tying up my grain. I\u2019ll fix the price now and keep the right to walk away if my own stores run thin.",
+      "action": {
+        "tool": "speak",
+        "args": {
+          "audience": "private",
+          "target_agent_id": "elena",
+          "message": "I\u2019ll give you first refusal on one wheat at two wood when your harvest fails, if you give me the same terms when mine fails. Either of us can decline to sell if it would leave us w"
+        }
+      },
+      "outcome": "Soren privately told Elena: 'I\u2019ll give you first refusal on one wheat at two wood when your harvest fails, if you give me the same terms when mine fails. Either of us can decline to sell if it would leave us w' (shared regional maps)."
+    },
+    {
+      "index": 10,
+      "trace_id": "d04_aft_soren",
+      "day": 4,
+      "phase": "afternoon",
+      "agent_id": "soren",
+      "agent_name": "Soren",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -17.15,
+        6.68
+      ],
+      "drama_score": 6.2,
+      "perceived": "In Central River Basin (13 people nearby, 6 local structures). Inventory: food=3, wood=1, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "My wheat is worth more at the bargaining table than in a reserve I never agreed to fund. I'll vote no while the proposal is still open.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "no",
+          "institution_id": "law_001",
+          "title": "Three Plots, Shared Reserve"
+        }
+      },
+      "outcome": "Soren voted NO on 'Three Plots, Shared Reserve' (1Y-1N)."
+    },
+    {
+      "index": 11,
+      "trace_id": "d10_eve_aria",
+      "day": 10,
+      "phase": "evening",
+      "agent_id": "aria",
+      "agent_name": "Aria",
+      "model": "gpt-6.2-sol",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -3.21,
+        5.71
+      ],
+      "drama_score": 6.2,
+      "perceived": "In Central River Basin (9 people nearby, 7 local structures). Inventory: food=2, wood=0, stone=0, ore=0. Discovered 2/6 regions. SEVERE RIVER DROUGHT (farms yield 0, foraging severely depleted).",
+      "thought": "The drought has stopped the farms, and promises won\u2019t fill bowls. I\u2019ll back Soren\u2019s reserve so we can count real deposits and keep gifts distinct from loans.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "yes",
+          "institution_id": "law_001",
+          "title": "Three Plots, Shared Reserve"
+        }
+      },
+      "outcome": "Aria voted YES on 'Three Plots, Shared Reserve' (1Y-2N)."
+    }
+  ]
+}

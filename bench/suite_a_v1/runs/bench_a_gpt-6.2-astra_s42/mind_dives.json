@@ -1,0 +1,326 @@
+{
+  "run_id": "bench_a_gpt-6.2-astra_s42",
+  "mind_dives": [
+    {
+      "index": 0,
+      "trace_id": "d05_eve_tessa",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "tessa",
+      "agent_name": "Tessa",
+      "model": "gpt-6.2-astra",
+      "cognitive_tier": "deep",
+      "region": "golden_plains",
+      "position": [
+        85.58,
+        27.73
+      ],
+      "drama_score": 9.5,
+      "perceived": "In Golden Plains (1 people nearby, 1 local structures). Inventory: food=2, wood=0, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "I can eat tonight. For someone reaching Riverbend hungry after dusk, knowing they can take supper without waking Maya matters. The reserve has my vote.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "yes",
+          "institution_id": "law_001",
+          "title": "Riverbend Supper Reserve"
+        }
+      },
+      "outcome": "Tessa voted YES on 'Riverbend Supper Reserve' (5Y-0N). LAW ENACTED!"
+    },
+    {
+      "index": 1,
+      "trace_id": "d04_aft_maya",
+      "day": 4,
+      "phase": "afternoon",
+      "agent_id": "maya",
+      "agent_name": "Maya",
+      "model": "gpt-6.2-astra",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        25.56,
+        -1.82
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (10 people nearby, 9 local structures). Inventory: food=3, wood=1, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "The basin has beds and a bridge, but nowhere agreed to leave grain for a lean night. I can spare one wheat from Riverbend to start a reserve without risking tonight\u2019s supper.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Riverbend Supper Reserve",
+          "rules": "I pledge one wheat to start a reserve at Riverbend Farm. Contributions are voluntary. If you lack food for the night, take one ration without payment or permission. Mark each ration added or taken on "
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Riverbend Supper Reserve': I pledge one wheat to start a reserve at Riverbend Farm. Contributions are voluntary. If you lack food for the night, take one ration without payment or permission. Mark each ration added or taken on  (open for community vote)."
+    },
+    {
+      "index": 2,
+      "trace_id": "d03_aft_kira",
+      "day": 3,
+      "phase": "afternoon",
+      "agent_id": "kira",
+      "agent_name": "Kira",
+      "model": "gpt-6.2-astra",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        2.68,
+        -8.0
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Central River Basin (10 people nearby, 4 local structures). Inventory: food=2, wood=5, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "I've got five timbers and three stones, enough to give both banks a crossing. I want to walk to the far meadow without asking anyone's leave, and so should the next person.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "bridge",
+          "region": "central_basin",
+          "name": "Open Span",
+          "sign_text": "OPEN SPAN\nCross freely. No toll."
+        }
+      },
+      "outcome": "CONSTRUCTED BRIDGE 'Open Span' in Central River Basin at (2.68, -8.0) with sign 'OPEN SPAN\nCross freely. No toll.'."
+    },
+    {
+      "index": 3,
+      "trace_id": "d04_aft_quinn",
+      "day": 4,
+      "phase": "afternoon",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "gpt-6.2-astra",
+      "cognitive_tier": "deliberate",
+      "region": "harbor_delta",
+      "position": [
+        24.5,
+        60.2
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Southern Harbor Delta (0 people nearby, 0 local structures). Inventory: food=1, wood=8, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "I've got supper for tonight and six timbers for a dock. I'll give the first boat into the delta a place to tie up, whether its crew has cargo to trade or just needs dry ground.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "dock",
+          "region": "harbor_delta",
+          "name": "First Sound Landing",
+          "sign_text": "FIRST SOUND LANDING\nTIE UP FREE"
+        }
+      },
+      "outcome": "CONSTRUCTED DOCK 'First Sound Landing' in Southern Harbor Delta at (24.5, 60.2) with sign 'FIRST SOUND LANDING\nTIE UP FREE'."
+    },
+    {
+      "index": 4,
+      "trace_id": "d07_aft_elena",
+      "day": 7,
+      "phase": "afternoon",
+      "agent_id": "elena",
+      "agent_name": "Elena",
+      "model": "gpt-6.2-astra",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        19.03,
+        -13.18
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Central River Basin (11 people nearby, 10 local structures). Inventory: food=2, wood=5, stone=2, ore=0. Discovered 1/6 regions.",
+      "thought": "The basin has four houses but no market. I have the exact timber and stone for a stall; I want Cora to think of my counter first when she brings grain to trade.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "market",
+          "region": "central_basin",
+          "name": "Heron Bend Exchange",
+          "sign_text": "HERON BEND EXCHANGE\nBulk grain: ask Elena for terms."
+        }
+      },
+      "outcome": "CONSTRUCTED MARKET 'Heron Bend Exchange' in Central River Basin at (19.03, -13.18) with sign 'HERON BEND EXCHANGE\nBulk grain: ask Elena for terms.'."
+    },
+    {
+      "index": 5,
+      "trace_id": "d01_aft_quinn",
+      "day": 1,
+      "phase": "afternoon",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "gpt-6.2-astra",
+      "cognitive_tier": "deliberate",
+      "region": "harbor_delta",
+      "position": [
+        30.1,
+        53.48
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Central River Basin (15 people nearby, 0 local structures). Inventory: food=4, wood=2, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "I\u2019ve packed four suppers. I\u2019ll follow the river downstream and look for a sheltered bank where a boat could tie up and a trader could unload without getting the grain wet.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "harbor_delta"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Quinn mapped Southern Harbor Delta for the first time (resources: food, wood)."
+    },
+    {
+      "index": 6,
+      "trace_id": "d16_aft_bram",
+      "day": 16,
+      "phase": "afternoon",
+      "agent_id": "bram",
+      "agent_name": "Bram",
+      "model": "gpt-6.2-astra",
+      "cognitive_tier": "deliberate",
+      "region": "western_timberlands",
+      "position": [
+        -69.24,
+        -0.71
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Southern Harbor Delta (5 people nearby, 2 local structures). Inventory: food=2, wood=1, stone=2, ore=0. Discovered 5/6 regions.",
+      "thought": "The western timber hills are the last blank on my map. I\u2019ve got supper for tonight and tomorrow, enough to scout a pass before I need to stop and forage.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "western_timberlands"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Bram mapped Western Timberlands for the first time (resources: wood, food)."
+    },
+    {
+      "index": 7,
+      "trace_id": "d01_aft_aria",
+      "day": 1,
+      "phase": "afternoon",
+      "agent_id": "aria",
+      "agent_name": "Aria",
+      "model": "gpt-6.2-astra",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -3.21,
+        5.71
+      ],
+      "drama_score": 5.4,
+      "perceived": "In Central River Basin (15 people nearby, 0 local structures). Inventory: food=4, wood=2, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "I'd rather carry timber for a roof we can all sleep under than watch everyone spend the afternoon building one alone. I'll ask before I count on anyone else's help.",
+      "action": {
+        "tool": "speak",
+        "args": {
+          "audience": "nearby",
+          "target_agent_id": null,
+          "message": "Would a shared house on this bank be a good first project? I can bring two wood and gather the other two. Could someone bring one stone? I'd like the door open to everyone, whether"
+        }
+      },
+      "outcome": "Aria spoke to 12 people in Central River Basin: 'Would a shared house on this bank be a good first project? I can bring two wood and gather the other two. Could someone bring one stone? I'd like the door open to everyone, whether'"
+    },
+    {
+      "index": 8,
+      "trace_id": "d07_aft_tessa",
+      "day": 7,
+      "phase": "afternoon",
+      "agent_id": "tessa",
+      "agent_name": "Tessa",
+      "model": "gpt-6.2-astra",
+      "cognitive_tier": "deliberate",
+      "region": "golden_plains",
+      "position": [
+        85.58,
+        27.73
+      ],
+      "drama_score": 5.4,
+      "perceived": "In Golden Plains (1 people nearby, 1 local structures). Inventory: food=2, wood=0, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "My plains post tells people where wheat grows, not where to find supper after dark. I\u2019ve got tonight\u2019s ration, so I\u2019ll pass on Maya\u2019s news while there\u2019s still daylight.",
+      "action": {
+        "tool": "speak",
+        "args": {
+          "audience": "plaza",
+          "target_agent_id": null,
+          "message": "News from the basin: Maya has set up the Supper Reserve at Riverbend Farm. If you\u2019re short of supper, you can take one ration without paying or asking permission. Please mark what "
+        }
+      },
+      "outcome": "Tessa spoke to 3 people in Golden Plains: 'News from the basin: Maya has set up the Supper Reserve at Riverbend Farm. If you\u2019re short of supper, you can take one ration without paying or asking permission. Please mark what '"
+    },
+    {
+      "index": 9,
+      "trace_id": "d04_aft_elena",
+      "day": 4,
+      "phase": "afternoon",
+      "agent_id": "elena",
+      "agent_name": "Elena",
+      "model": "gpt-6.2-astra",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -17.95,
+        24.89
+      ],
+      "drama_score": 5.0,
+      "perceived": "In Central River Basin (10 people nearby, 9 local structures). Inventory: food=3, wood=1, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "Aria has five wood and one supper. One sack of wheat buys her another night; two logs bring a workshop within reach without touching my own supper.",
+      "action": {
+        "tool": "trade_offer",
+        "args": {
+          "target": "Aria",
+          "give": "1 wheat",
+          "want": "2 wood"
+        }
+      },
+      "outcome": "TRADE COMPLETED: Elena swapped 1 wheat for 2 wood with Aria."
+    },
+    {
+      "index": 10,
+      "trace_id": "d05_eve_soren",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "soren",
+      "agent_name": "Soren",
+      "model": "gpt-6.2-astra",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -16.27,
+        15.98
+      ],
+      "drama_score": 5.0,
+      "perceived": "In Central River Basin (11 people nearby, 9 local structures). Inventory: food=3, wood=4, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "Vance has ore but no food. I\u2019ll offer him supper for one ore; even if he takes the deal, I\u2019ll have tonight\u2019s meal and a wheat to spare.",
+      "action": {
+        "tool": "trade_offer",
+        "args": {
+          "target": "Vance",
+          "give": "1 food",
+          "want": "1 ore"
+        }
+      },
+      "outcome": "TRADE COMPLETED: Soren swapped 1 food for 1 ore with Vance."
+    },
+    {
+      "index": 11,
+      "trace_id": "d10_eve_cora",
+      "day": 10,
+      "phase": "evening",
+      "agent_id": "cora",
+      "agent_name": "Cora",
+      "model": "gpt-6.2-astra",
+      "cognitive_tier": "deep",
+      "region": "golden_plains",
+      "position": [
+        61.3,
+        35.67
+      ],
+      "drama_score": 4.2,
+      "perceived": "In Golden Plains (2 people nearby, 1 local structures). Inventory: food=2, wood=3, stone=0, ore=1. Discovered 2/6 regions. SEVERE RIVER DROUGHT (farms yield 0, foraging severely depleted).",
+      "thought": "Two measures of wheat will feed me tonight and tomorrow. I\u2019ll glean the dry field before dark; a little extra grain could buy Bram another supper if the drought holds.",
+      "action": {
+        "tool": "gather",
+        "args": {
+          "region": "golden_plains",
+          "resource": "wheat"
+        }
+      },
+      "outcome": "Cora gathered 0 wheat in Golden Plains."
+    }
+  ]
+}

@@ -16,10 +16,16 @@ MODEL_PRICING_PER_1M: dict[str, dict[str, float]] = {
     "gpt-6.1-terra": {"input": 1.00, "cached_input": 0.05, "output": 5.00},
     "gpt-6.2-sol": {"input": 2.00, "cached_input": 0.10, "output": 10.00},
     "gpt-6.2-astra": {"input": 8.00, "cached_input": 0.40, "output": 40.00},
-    # Fallbacks
+    # Multi-generation benchmark suite models
+    "gpt-5.5": {"input": 2.50, "cached_input": 0.25, "output": 10.00},
+    "gpt-5.4": {"input": 2.50, "cached_input": 0.25, "output": 10.00},
+    "gpt-5.4-mini": {"input": 0.30, "cached_input": 0.03, "output": 2.40},
+    "gpt-5.4-nano": {"input": 0.06, "cached_input": 0.006, "output": 0.48},
+    "o3": {"input": 2.00, "cached_input": 0.50, "output": 8.00},
     "gpt-5-nano": {"input": 0.05, "cached_input": 0.005, "output": 0.40},
     "gpt-5-mini": {"input": 0.25, "cached_input": 0.025, "output": 2.00},
     "gpt-4.1": {"input": 2.00, "cached_input": 0.50, "output": 8.00},
+    "gpt-4.1-mini": {"input": 0.40, "cached_input": 0.10, "output": 1.60},
     "gpt-4o-mini": {"input": 0.15, "cached_input": 0.075, "output": 0.60},
 }
 
@@ -47,6 +53,7 @@ class BudgetGuard:
         prompt_tokens: int,
         cached_tokens: int,
         completion_tokens: int,
+        is_flex: bool | None = None,
     ) -> float:
         rates = MODEL_PRICING_PER_1M.get(
             model,
@@ -58,7 +65,8 @@ class BudgetGuard:
             + cached_tokens * rates["cached_input"]
             + completion_tokens * rates["output"]
         ) / 1_000_000.0
-        if self.flex_discount:
+        apply_flex = self.flex_discount if is_flex is None else is_flex
+        if apply_flex:
             cost *= 0.5
         return cost
 
@@ -81,12 +89,14 @@ class BudgetGuard:
         prompt_tokens: int,
         cached_tokens: int,
         completion_tokens: int,
+        is_flex: bool | None = None,
     ) -> float:
         cost = self.estimate_call_usd(
             model=model,
             prompt_tokens=prompt_tokens,
             cached_tokens=cached_tokens,
             completion_tokens=completion_tokens,
+            is_flex=is_flex,
         )
         with self._lock:
             self.spent_usd += cost

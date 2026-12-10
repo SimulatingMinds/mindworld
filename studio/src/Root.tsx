@@ -20,6 +20,7 @@ import {
   getEpisodeDurationFrames,
   getShortDurationFrames,
 } from "./compositions/MindWorldEpisode";
+import { StillBenchLeaderboard, StillBenchPareto } from "./compositions/BenchCharts";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -117,6 +118,18 @@ export const RemotionRoot: React.FC = () => {
       <Still
         id="StillTwilight"
         component={StillTwilight}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="StillBenchLeaderboard"
+        component={StillBenchLeaderboard}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="StillBenchPareto"
+        component={StillBenchPareto}
         width={1920}
         height={1080}
       />

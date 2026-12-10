@@ -171,6 +171,22 @@ PRESETS: dict[str, PresetSpec] = {
         starting_food=4,
         scarcity_mode=True,
     ),
+    "bench_a": PresetSpec(
+        "bench_a",
+        num_agents=16,
+        num_days=25,
+        default_max_usd=10.0,
+        drought_start=10,
+        drought_end=14,
+        storm_start=19,
+        storm_end=23,
+        max_farmsteads=3,
+        farm_yield_normal=2,
+        farm_yield_drought=0,
+        gather_food_normal=2,
+        starting_food=4,
+        scarcity_mode=True,
+    ),
 }
 
 

@@ -6,6 +6,28 @@ Built in public by **[@SimulatingMinds](https://www.youtube.com/@SimulatingMinds
 
 ---
 
+## Milestone 10 — `MindWorld-Bench v1.0`: Multi-Model Civilization Benchmark & Leaderboard
+
+Which AI model actually builds the strongest civilization when **16 autonomous agents** are left completely free under scarcity — with **zero assigned roles, zero laws, a strict 3-farm cap, a 5-day Great Drought (Days 10–14), and a 5-day Freezing Storm (Days 19–23)**?
+
+We evaluated **8 OpenAI models across multiple generations** (`gpt-6.1-terra`, `gpt-5.4-mini`, `gpt-6-luna`, `o3`, `gpt-6.2-astra`, `gpt-5.4`, `gpt-4.1`, and `gpt-6.2-sol`) **100% standalone on identical seeds** across **14 controlled runs** (`0` API errors, **$14.03 total benchmark spend**), scored deterministically on 6 axes (`Survival`, `Governance`, `Economic`, `Equity`, `Exploration`, and `Composite Civilization IQ (CIQ)`).
+
+### The Pareto Inversion (Headline Findings)
+- **Cheaper mid-tier & mini models beat every expensive frontier model:** **`gpt-6.1-terra` ($0.33/run, `86.2 CIQ`, `14.0/16` alive)**, **`gpt-5.4-mini` ($0.22/run, `84.2 CIQ`, `13.0/16` alive)**, and **`gpt-6-luna` ($0.04/run, `77.8 CIQ`, `1,556 CIQ/$`)** form the entire Pareto frontier — outperforming **`gpt-6.2-astra` ($4.42/run, `71.9 CIQ`, `8.0/16` alive)** at **13.5× lower cost**.
+- **Frontier over-building & inequality:** `gpt-6.2-astra` (18 structures) and `o3` (22 structures) built massive infrastructure early but suffered severe inequality (`EQ 16.0` on Astra, `14.3` on Sol) and famine losses during the Great Drought.
+- **The `gpt-4.1` Violence Anomaly:** Every GPT-6 and `o3` civilization had **0** violent `take_or_dispute` conflicts (`gpt-5.4` had 3), whereas 2025 non-reasoning **`gpt-4.1`** triggered **23 resource disputes** and collapsed to **5.0/16 survivors** (69% extinction).
+
+![MindWorld-Bench v1.0 Leaderboard](docs/previews/bench_leaderboard.png)
+
+![MindWorld-Bench v1.0 Cost vs. Civilization IQ Pareto Frontier](docs/previews/bench_pareto.png)
+
+**Full Benchmark Artifacts & Live Spend Audit:**
+- Ranked Leaderboard & Scoring Rubric: **[LEADERBOARD.md](LEADERBOARD.md)**
+- Machine-Readable Results & Per-Run Analytics: **[bench/suite_a_v1/results.json](bench/suite_a_v1/results.json)**
+- Complete Day-by-Day Execution & Live Spending Log (Line 1 to end, paths redacted): **[bench/suite_a_v1/benchmark_run.log](bench/suite_a_v1/benchmark_run.log)**
+
+---
+
 ## Milestone 7 — High-Stakes Scarcity Experiment (`ep01_scarcity`) & Fern/Veritasium Audio-Scored Documentary Engine
 
 To test how 20 free-will GPT-6.2 agents behave under genuine survival pressure, the **`scarcity`** preset introduces **only 4 fertile farm plots across the entire `240×240` continent**, a **6-day Great Drought** (Days 14–19, farms yield 0), and a **6-day Freezing Storm** (Days 30–35, nightly food cost doubles to 2 in unsheltered regions).
@@ -156,7 +178,8 @@ To run a rich 20-agent multi-week civilization cleanly inside a **\$35–\$50** 
 - [x] **Commit 6 — Episode 1 Live GPT-6.2 Experiment:** Hardened the live GPT-6.2 engine (strict structured output schema, reasoning token budgets, calibrated 3-tier router, case-insensitive agent resolution), ran the 20-agent × 45-day live civilization (`ep01_live`, **\$7.89 total spend**, 900 traces, 0 errors, 92 structures, 3/3 enacted laws), and published the complete raw open-source dataset under `data/ep01_live/`.
 - [x] **Commit 7 — High-Stakes Scarcity Experiment & Fern/Veritasium Audio-Scored Documentary Engine:** Added natural ecological scarcity (`scarcity` preset: 4-farm cap, Great Drought + Freezing Storm shocks, wider 3D spacing), ran `ep01_scarcity` (**\$10.55**, 737 traces, 6 deaths, 14/20 survivors, Day 44 reserve enactment), built `tools/build_episode_audio.py`, and upgraded Remotion with cold-open flash cuts, multi-biome director, crisis grading, live quote ticker, and synced subtitles.
 - [x] **Commit 8 — High-Energy Broadcast Voice Mastering & Self-Contained 3D Short Intros:** Upgraded `gpt-4o-mini-tts` to energetic `verse` voice + FFmpeg studio broadcast mastering (`-15 LUFS`, presence EQ, compression) + driving 108 BPM dark-synth score, and added a 4.5s wide 6-biome 3D Premise & Environment Cold Open (`20 FREE AI AGENTS · 6-BIOME 3D WORLD · ZERO LAWS · ONLY 4 FARMS`) to every vertical Short.
-- [x] **Commit 9 — Full-Length 5m 21s 15-Beat Deep-Dive Documentary** *(this commit)*: Expanded the main documentary to 15 chapters (`9643` frames / `5m 21s`) covering OpenAI GPT-6.2 variants (`AIArchitectureCard`), 6-biome world rules & pure observation stance (`EnvironmentRulesCard`), forensic death autopsy of all 6 fallen agents (`DeathAutopsyCard`), Tessa's Day 17 final plea Mind Dive, Elena's drought futures contract, honor-system chalk *Supper Shelves*, and the Freezing Storm shelter paradox.
+- [x] **Commit 9 — Full-Length 5m 21s 15-Beat Deep-Dive Documentary:** Expanded the main documentary to 15 chapters (`9643` frames / `5m 21s`) covering OpenAI GPT-6.2 variants (`AIArchitectureCard`), 6-biome world rules & pure observation stance (`EnvironmentRulesCard`), forensic death autopsy of all 6 fallen agents (`DeathAutopsyCard`), Tessa's Day 17 final plea Mind Dive, Elena's drought futures contract, honor-system chalk *Supper Shelves*, and the Freezing Storm shelter paradox.
+- [x] **Commit 10 — `MindWorld-Bench v1.0` Multi-Model Civilization Benchmark & Leaderboard** *(this commit)*: Built the controlled Suite A (`bench_a`) multi-model harness (`sim/mindworld_sim/bench.py`), deterministic 6-axis Civilization IQ scorer, per-model `flex` service-tier support with exact tier cost accounting, ran **14 live controlled runs across 8 OpenAI models** (**$14.03 total spend**, `0` API errors), published `LEADERBOARD.md`, `bench/suite_a_v1/results.json`, and the complete redacted day-by-day spend log (`bench/suite_a_v1/benchmark_run.log`), plus Remotion publication charts (`StillBenchLeaderboard` & `StillBenchPareto`).
 
 ---
 
@@ -178,6 +201,11 @@ uv run python -m mindworld_sim.cli probe
 # Real OpenAI dry run ($0.50 cap) -> Full 45-day run ($45 cap, resumable)
 uv run python -m mindworld_sim.cli run --mode openai --preset dry --max-usd 0.50 --run-id dry_01
 uv run python -m mindworld_sim.cli run --mode openai --preset full --max-usd 45.0 --run-id ep01_live
+
+# Reproduce MindWorld-Bench v1.0 (probe -> budget-guarded 8-model sweep -> regenerate leaderboard)
+uv run python -m mindworld_sim.cli bench probe
+uv run python -m mindworld_sim.cli bench run --max-total-usd 18.0
+uv run python -m mindworld_sim.cli bench report
 ```
 
 ### 2. Sync a Run & Render Videos (`tools/` + `studio/`, Node 20+)
@@ -198,5 +226,7 @@ npm run render:episode          # Render full 16:9 MindWorldEpisode MP4 (with Mi
 npm run render:short            # Render 9:16 MindDiveShort MP4 (--props='{"diveIndex":0}')
 npm run still:thumb             # Render 1280x720 YouTube EpisodeThumbnail PNG
 npm run still:episode-dive      # Render 16:9 Mind-Dive still PNG
-npm run still:episode-telemetry # Render 16:9 Emergent Telemetry Outro still PNG
+npm run still:episode-telemetry   # Render 16:9 Emergent Telemetry Outro still PNG
+npm run still:bench-leaderboard   # Render 16:9 MindWorld-Bench Leaderboard PNG
+npm run still:bench-pareto        # Render 16:9 Cost vs. CIQ Pareto Frontier PNG
 ```
