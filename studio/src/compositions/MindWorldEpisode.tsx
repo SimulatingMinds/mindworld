@@ -23,6 +23,9 @@ import { DocumentaryChrome } from "../episode/DocumentaryChrome";
 import { LiveCalloutItem, LiveEventTicker } from "../episode/LiveEventTicker";
 import { CaptionChunk, DocumentaryCaptions } from "../episode/DocumentaryCaptions";
 import { ColdOpenOverlay } from "../episode/ColdOpenOverlay";
+import { AIArchitectureCard } from "../episode/AIArchitectureCard";
+import { EnvironmentRulesCard } from "../episode/EnvironmentRulesCard";
+import { DeathAutopsyCard } from "../episode/DeathAutopsyCard";
 import {
   MetricsData,
   MindDiveMoment,
@@ -48,7 +51,17 @@ interface SfxCue {
 
 interface StoryboardBeat {
   id: string;
-  kind: "hook" | "timelapse" | "mind_dive" | "crisis_drought" | "crisis_storm" | "verdict";
+  kind:
+    | "hook"
+    | "ai_models"
+    | "env_setup"
+    | "observing"
+    | "timelapse"
+    | "mind_dive"
+    | "crisis_drought"
+    | "autopsy"
+    | "crisis_storm"
+    | "verdict";
   chapterLabel: string;
   headline: string;
   dayStart: number;
@@ -251,6 +264,16 @@ export const MindWorldEpisode: React.FC = () => {
     } else {
       simDayNum = 1; // Hard cut to empty Day 1 wilderness!
     }
+  } else if (activeBeat.kind === "ai_models") {
+    simDayNum = TIMELINE.days_completed;
+    dayFrac = 1;
+  } else if (activeBeat.kind === "env_setup" || activeBeat.kind === "observing") {
+    simDayNum = 1;
+    dayFrac = 1;
+  } else if (activeBeat.kind === "autopsy") {
+    simDayNum = Math.min(17, TIMELINE.days_completed);
+    dayFrac = 1;
+    shockOverride = "drought";
   } else if (activeBeat.kind === "mind_dive" && activeBeat.dive) {
     simDayNum = activeBeat.dive.day;
     dayFrac = 1;
@@ -262,10 +285,14 @@ export const MindWorldEpisode: React.FC = () => {
   }
 
   const { curr: currDay, prev: prevDay } = getDayByNumber(simDayNum);
-  const quantizedStep =
-    activeBeat.kind === "mind_dive" || activeBeat.kind === "hook"
-      ? 12
-      : Math.round(dayFrac * 12);
+  const isStaticDayBeat =
+    activeBeat.kind === "mind_dive" ||
+    activeBeat.kind === "hook" ||
+    activeBeat.kind === "ai_models" ||
+    activeBeat.kind === "env_setup" ||
+    activeBeat.kind === "observing" ||
+    activeBeat.kind === "autopsy";
+  const quantizedStep = isStaticDayBeat ? 12 : Math.round(dayFrac * 12);
 
   const town = useMemo(
     () => daySnapshotToTown(prevDay, currDay, quantizedStep / 12, true),
@@ -312,6 +339,30 @@ export const MindWorldEpisode: React.FC = () => {
       timeOfDay = "golden_hour";
       shadowSpan = 90;
     }
+  } else if (activeBeat.kind === "ai_models") {
+    const rig = safeCameraOverPoint(4, 6, 0.8 + beatProgress * 0.7, 46, 18);
+    camPos = rig.camPos;
+    camTarget = rig.targetPos;
+    timeOfDay = "twilight";
+    shadowSpan = 76;
+  } else if (activeBeat.kind === "env_setup") {
+    const rig = safeCameraOverPoint(6, 0, 0.9 + beatProgress * 1.1, 92 - beatProgress * 18, 38);
+    camPos = rig.camPos;
+    camTarget = rig.targetPos;
+    timeOfDay = "golden_hour";
+    shadowSpan = 108;
+  } else if (activeBeat.kind === "observing") {
+    const rig = safeCameraOverPoint(2, 4, 1.3 + beatProgress * 0.65, 50, 20);
+    camPos = rig.camPos;
+    camTarget = rig.targetPos;
+    timeOfDay = "golden_hour";
+    shadowSpan = 82;
+  } else if (activeBeat.kind === "autopsy") {
+    const rig = safeCameraOverPoint(0, 6, 1.1 + beatProgress * 0.6, 44, 19);
+    camPos = rig.camPos;
+    camTarget = rig.targetPos;
+    timeOfDay = "twilight";
+    shadowSpan = 74;
   } else if (activeBeat.kind === "mind_dive" && activeBeat.dive) {
     const [dx, dz] = activeBeat.dive.position;
     const sweepT = interpolate(localFrame, [0, activeBeat.durationInFrames], [0, 1], {
@@ -384,6 +435,13 @@ export const MindWorldEpisode: React.FC = () => {
 
   const regionsMapped = countDiscoveredRegions(currDay);
   const initialAgents = TIMELINE.days[0]?.agents.length || 20;
+  const isInfoOverlayBeat =
+    activeBeat.kind === "ai_models" ||
+    activeBeat.kind === "env_setup" ||
+    activeBeat.kind === "observing" ||
+    activeBeat.kind === "autopsy";
+  const showHudAndTicker =
+    activeBeat.kind !== "hook" && activeBeat.kind !== "mind_dive" && !isInfoOverlayBeat;
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#04070E" }}>
@@ -439,7 +497,7 @@ export const MindWorldEpisode: React.FC = () => {
               shadowTarget={camTarget}
               shadowSpan={shadowSpan}
               town={town}
-              currentDay={activeBeat.kind === "hook" ? undefined : currDay.day}
+              currentDay={isStaticDayBeat ? undefined : currDay.day}
               dayProgress={dayFrac}
             />
             {activeBeat.kind === "mind_dive" && activeBeat.dive && (
@@ -458,9 +516,7 @@ export const MindWorldEpisode: React.FC = () => {
             headline={activeBeat.headline}
             beatLocalFrame={localFrame}
             globalFrame={frame}
-            showChapterSting={
-              activeBeat.kind !== "hook" && activeBeat.kind !== "mind_dive"
-            }
+            showChapterSting={showHudAndTicker}
           />
 
           {activeBeat.kind === "hook" && (
@@ -471,6 +527,22 @@ export const MindWorldEpisode: React.FC = () => {
             />
           )}
 
+          {activeBeat.kind === "ai_models" && (
+            <AIArchitectureCard metrics={METRICS} localFrame={localFrame} />
+          )}
+
+          {activeBeat.kind === "env_setup" && (
+            <EnvironmentRulesCard mode="setup" localFrame={localFrame} />
+          )}
+
+          {activeBeat.kind === "observing" && (
+            <EnvironmentRulesCard mode="observing" localFrame={localFrame} />
+          )}
+
+          {activeBeat.kind === "autopsy" && (
+            <DeathAutopsyCard localFrame={localFrame} />
+          )}
+
           {activeBeat.kind === "mind_dive" && activeBeat.dive && (
             <MindDiveCard
               dive={activeBeat.dive}
@@ -479,7 +551,7 @@ export const MindWorldEpisode: React.FC = () => {
             />
           )}
 
-          {activeBeat.kind !== "hook" && activeBeat.kind !== "mind_dive" && (
+          {showHudAndTicker && (
             <>
               <EpisodeHud
                 daySnap={currDay}

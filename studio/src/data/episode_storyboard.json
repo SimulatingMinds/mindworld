@@ -1,55 +1,60 @@
 {
   "run_id": "ep01_scarcity",
   "fps": 30,
-  "episodeTitle": "20 AI Agents, Four Farms, 45 Days",
+  "episodeTitle": "20 AI Agents, 4 Farms: Who Gets to Eat?",
   "thumbnailLines": [
     "20 AI AGENTS",
     "ONLY 4 FARMS",
-    "6 NEVER MADE IT"
+    "6 DIDN\u2019T SURVIVE"
   ],
   "scoreFile": "audio/score_bed.mp3",
-  "totalFrames": 4024,
-  "totalDurationSec": 134.13,
+  "totalFrames": 9643,
+  "totalDurationSec": 321.43,
   "beats": [
     {
-      "id": "beat_0_hook",
+      "id": "beat_00_hook",
       "kind": "hook",
       "chapterLabel": "COLD OPEN",
-      "headline": "Four Farms. Twenty Agents.",
+      "headline": "Four Farms, Twenty Mouths",
       "dayStart": 1,
       "dayEnd": 45,
       "focusRegion": "central_basin",
       "startFrame": 0,
-      "durationInFrames": 515,
+      "durationInFrames": 600,
       "voDelayFrames": 8,
-      "voDurationSec": 16.143,
-      "audioFile": "audio/vo_beat_0_hook.mp3",
-      "narration": "What happens when you drop 20 free-will AI agents into an untouched six-biome 3D wilderness\u2014rivers, forests, mountains, coast? Zero laws, zero jobs, only four farm plots. Two disasters hit. Six die. Their private thoughts? Recorded.",
+      "voDurationSec": 18.967,
+      "audioFile": "audio/vo_beat_00_hook.mp3",
+      "narration": "Twenty AI agents wake up in an empty, three-dimensional wilderness with six biomes and room for just four farms. They decide what to do. Two disasters hit. Six agents die. And because we recorded their private thoughts, we can hear what they were counting on right before it failed.",
       "captions": [
         {
           "startSec": 0.05,
-          "endSec": 3.498,
-          "text": "What happens when you drop 20 free-will AI agents"
+          "endSec": 2.57,
+          "text": "Twenty AI agents wake up in an empty,"
         },
         {
-          "startSec": 3.498,
-          "endSec": 6.946,
-          "text": "into an untouched six-biome 3D wilderness\u2014rivers,"
+          "startSec": 2.57,
+          "endSec": 6.18,
+          "text": "three-dimensional wilderness with six biomes and room"
         },
         {
-          "startSec": 6.946,
-          "endSec": 10.675,
-          "text": "forests, mountains, coast? Zero laws, zero jobs, only"
+          "startSec": 6.18,
+          "endSec": 9.177,
+          "text": "for just four farms. They decide what to do."
         },
         {
-          "startSec": 10.675,
-          "endSec": 14.193,
-          "text": "four farm plots. Two disasters hit. Six die. Their"
+          "startSec": 9.177,
+          "endSec": 12.515,
+          "text": "Two disasters hit. Six agents die. And because we"
         },
         {
-          "startSec": 14.193,
-          "endSec": 16.093,
-          "text": "private thoughts? Recorded."
+          "startSec": 12.515,
+          "endSec": 16.193,
+          "text": "recorded their private thoughts, we can hear what they"
+        },
+        {
+          "startSec": 16.193,
+          "endSec": 18.917,
+          "text": "were counting on right before it failed."
         }
       ],
       "sfxCues": [
@@ -78,39 +83,237 @@
       "dive": null
     },
     {
-      "id": "beat_1_landgrab",
-      "kind": "timelapse",
-      "chapterLabel": "ACT I \u00b7 THE LAND GRAB",
-      "headline": "Every Plot Is Taken",
+      "id": "beat_01_ai_models",
+      "kind": "ai_models",
+      "chapterLabel": "UNDER THE HOOD",
+      "headline": "Three Models, One World",
       "dayStart": 1,
-      "dayEnd": 13,
+      "dayEnd": 45,
       "focusRegion": "central_basin",
-      "startFrame": 515,
-      "durationInFrames": 475,
-      "voDelayFrames": 12,
-      "voDurationSec": 14.673,
-      "audioFile": "audio/vo_beat_1_landgrab.mp3",
-      "narration": "Tessa maps the Golden Plains on Day One. By Day Three, Yara, Dax, Soren, and Elena have claimed all four farm slots. Bram maps the western woods. Kira\u2019s pantry is already empty.",
+      "startFrame": 600,
+      "durationInFrames": 665,
+      "voDelayFrames": 10,
+      "voDurationSec": 20.802,
+      "audioFile": "audio/vo_beat_01_ai_models.mp3",
+      "narration": "We routed decisions by stakes across three OpenAI models. GPT six point two Astra handled deep reasoning, like crisis decisions and votes. Six point two Sol handled strategy and trades, and GPT six Luna took routine chores. The whole run cost ten dollars and fifty-five cents.",
       "captions": [
         {
           "startSec": 0.05,
-          "endSec": 3.651,
-          "text": "Tessa maps the Golden Plains on Day One. By"
+          "endSec": 3.793,
+          "text": "We routed decisions by stakes across three OpenAI"
         },
         {
-          "startSec": 3.651,
-          "endSec": 7.923,
-          "text": "Day Three, Yara, Dax, Soren, and Elena have claimed"
+          "startSec": 3.793,
+          "endSec": 7.154,
+          "text": "models. GPT six point two Astra handled deep"
         },
         {
-          "startSec": 7.923,
-          "endSec": 12.026,
-          "text": "all four farm slots. Bram maps the western woods."
+          "startSec": 7.154,
+          "endSec": 11.203,
+          "text": "reasoning, like crisis decisions and votes. Six point"
         },
         {
-          "startSec": 12.026,
-          "endSec": 14.623,
-          "text": "Kira\u2019s pantry is already empty."
+          "startSec": 11.203,
+          "endSec": 14.87,
+          "text": "two Sol handled strategy and trades, and GPT six"
+        },
+        {
+          "startSec": 14.87,
+          "endSec": 18.536,
+          "text": "Luna took routine chores. The whole run cost ten"
+        },
+        {
+          "startSec": 18.536,
+          "endSec": 20.752,
+          "text": "dollars and fifty-five cents."
+        }
+      ],
+      "sfxCues": [
+        {
+          "offsetFrame": 0,
+          "file": "audio/sfx_whoosh.mp3",
+          "volume": 0.42
+        },
+        {
+          "offsetFrame": 18,
+          "file": "audio/sfx_tick.mp3",
+          "volume": 0.28
+        }
+      ],
+      "callouts": [],
+      "dive": null
+    },
+    {
+      "id": "beat_02_environment",
+      "kind": "env_setup",
+      "chapterLabel": "THE EXPERIMENT",
+      "headline": "The Map Has Limits",
+      "dayStart": 1,
+      "dayEnd": 45,
+      "focusRegion": "central_basin",
+      "startFrame": 1265,
+      "durationInFrames": 764,
+      "voDelayFrames": 10,
+      "voDurationSec": 24.104,
+      "audioFile": "audio/vo_beat_02_environment.mp3",
+      "narration": "The three-dimensional continent was two hundred forty by two hundred forty: rivers, golden plains, ore highlands, timberlands, harbor coast, and alpine peaks. Everyone started with four food and two wood. Four fertile farm slots. Drought lasted days fourteen through nineteen; on days thirty through thirty-five, cold doubled unsheltered food costs.",
+      "captions": [
+        {
+          "startSec": 0.05,
+          "endSec": 3.759,
+          "text": "The three-dimensional continent was two hundred forty"
+        },
+        {
+          "startSec": 3.759,
+          "endSec": 7.118,
+          "text": "by two hundred forty: rivers, golden plains, ore"
+        },
+        {
+          "startSec": 7.118,
+          "endSec": 10.477,
+          "text": "highlands, timberlands, harbor coast, and alpine"
+        },
+        {
+          "startSec": 10.477,
+          "endSec": 14.116,
+          "text": "peaks. Everyone started with four food and two wood."
+        },
+        {
+          "startSec": 14.116,
+          "endSec": 17.826,
+          "text": "Four fertile farm slots. Drought lasted days fourteen"
+        },
+        {
+          "startSec": 17.826,
+          "endSec": 21.535,
+          "text": "through nineteen; on days thirty through thirty-five,"
+        },
+        {
+          "startSec": 21.535,
+          "endSec": 24.054,
+          "text": "cold doubled unsheltered food costs."
+        }
+      ],
+      "sfxCues": [
+        {
+          "offsetFrame": 0,
+          "file": "audio/sfx_whoosh.mp3",
+          "volume": 0.42
+        },
+        {
+          "offsetFrame": 18,
+          "file": "audio/sfx_tick.mp3",
+          "volume": 0.28
+        }
+      ],
+      "callouts": [],
+      "dive": null
+    },
+    {
+      "id": "beat_03_observing",
+      "kind": "observing",
+      "chapterLabel": "THE EXPERIMENT",
+      "headline": "Nobody Gets a Script",
+      "dayStart": 1,
+      "dayEnd": 1,
+      "focusRegion": "central_basin",
+      "startFrame": 2029,
+      "durationInFrames": 584,
+      "voDelayFrames": 10,
+      "voDurationSec": 18.36,
+      "audioFile": "audio/vo_beat_03_observing.mp3",
+      "narration": "We set the starting conditions, not the story. Nobody got assigned a job. No laws were scripted. We weren\u2019t expecting a utopia or a war. We watched twenty agents make their own decisions and logged what they saw, what they privately reasoned, what they did, and what happened next.",
+      "captions": [
+        {
+          "startSec": 0.05,
+          "endSec": 3.556,
+          "text": "We set the starting conditions, not the story. Nobody"
+        },
+        {
+          "startSec": 3.556,
+          "endSec": 6.534,
+          "text": "got assigned a job. No laws were scripted. We"
+        },
+        {
+          "startSec": 6.534,
+          "endSec": 9.643,
+          "text": "weren\u2019t expecting a utopia or a war. We watched"
+        },
+        {
+          "startSec": 9.643,
+          "endSec": 13.216,
+          "text": "twenty agents make their own decisions and logged what"
+        },
+        {
+          "startSec": 13.216,
+          "endSec": 16.788,
+          "text": "they saw, what they privately reasoned, what they did,"
+        },
+        {
+          "startSec": 16.788,
+          "endSec": 18.31,
+          "text": "and what happened next."
+        }
+      ],
+      "sfxCues": [
+        {
+          "offsetFrame": 0,
+          "file": "audio/sfx_whoosh.mp3",
+          "volume": 0.42
+        },
+        {
+          "offsetFrame": 18,
+          "file": "audio/sfx_tick.mp3",
+          "volume": 0.28
+        }
+      ],
+      "callouts": [],
+      "dive": null
+    },
+    {
+      "id": "beat_04_landgrab",
+      "kind": "timelapse",
+      "chapterLabel": "ACT I \u00b7 THE LAND GRAB",
+      "headline": "Three Days, No Plots",
+      "dayStart": 1,
+      "dayEnd": 5,
+      "focusRegion": "central_basin",
+      "startFrame": 2613,
+      "durationInFrames": 562,
+      "voDelayFrames": 10,
+      "voDurationSec": 17.647,
+      "audioFile": "audio/vo_beat_04_landgrab.mp3",
+      "narration": "By the end of day one, the agents had mapped five of the six biomes. But the decisive race was back in the river basin. Yara and Dax built farms on day two. Soren and Elena followed on day three. That left sixteen agents with nowhere to start a farm.",
+      "captions": [
+        {
+          "startSec": 0.05,
+          "endSec": 2.7,
+          "text": "By the end of day one, the agents had"
+        },
+        {
+          "startSec": 2.7,
+          "endSec": 6.066,
+          "text": "mapped five of the six biomes. But the decisive"
+        },
+        {
+          "startSec": 6.066,
+          "endSec": 9.074,
+          "text": "race was back in the river basin. Yara and"
+        },
+        {
+          "startSec": 9.074,
+          "endSec": 12.154,
+          "text": "Dax built farms on day two. Soren and Elena"
+        },
+        {
+          "startSec": 12.154,
+          "endSec": 15.878,
+          "text": "followed on day three. That left sixteen agents with"
+        },
+        {
+          "startSec": 15.878,
+          "endSec": 17.597,
+          "text": "nowhere to start a farm."
         }
       ],
       "sfxCues": [
@@ -120,22 +323,46 @@
           "volume": 0.4
         },
         {
-          "offsetFrame": 45,
+          "offsetFrame": 55,
           "file": "audio/sfx_tick.mp3",
-          "volume": 0.25
+          "volume": 0.24
         },
         {
-          "offsetFrame": 95,
+          "offsetFrame": 130,
           "file": "audio/sfx_tick.mp3",
-          "volume": 0.25
+          "volume": 0.24
         },
         {
-          "offsetFrame": 145,
+          "offsetFrame": 210,
           "file": "audio/sfx_tick.mp3",
-          "volume": 0.25
+          "volume": 0.24
         }
       ],
       "callouts": [
+        {
+          "day": 1,
+          "agent": "Tessa",
+          "model": "gpt-6.2-sol",
+          "tag": "LIVE QUOTE",
+          "region": "golden_plains",
+          "text": "Four meals give me time to see what lies east of the river. I want to bring back news of what grows there and who might be willing to t"
+        },
+        {
+          "day": 1,
+          "agent": "Bram",
+          "model": "gpt-6.2-sol",
+          "tag": "LIVE QUOTE",
+          "region": "alpine_peaks",
+          "text": "Four meals in my pack and a clear afternoon: I\u2019ll follow the river north and mark where the first pass breaks the skyline."
+        },
+        {
+          "day": 1,
+          "agent": "Finn",
+          "model": "gpt-6.2-sol",
+          "tag": "LIVE QUOTE",
+          "region": "harbor_delta",
+          "text": "Four meals in my pack buy me time to follow the river downstream. If there's a camp near the coast, I'd like to find out what they'd tr"
+        },
         {
           "day": 5,
           "agent": "Quinn",
@@ -143,6 +370,174 @@
           "tag": "BUILT",
           "region": "harbor_delta",
           "text": "CONSTRUCTED DOCK 'Open Tide Dock' in Southern Harbor Delta at (24.5, 60.2) with sign 'OPEN TIDE DOCK FREE MOORING \u2022 TRADE WELCOME'."
+        }
+      ],
+      "dive": null
+    },
+    {
+      "id": "beat_05_dive1_dock",
+      "kind": "mind_dive",
+      "chapterLabel": "MIND DIVE \u00b7 QUINN",
+      "headline": "A Dock Instead",
+      "dayStart": 5,
+      "dayEnd": 5,
+      "focusRegion": "harbor_delta",
+      "startFrame": 3175,
+      "durationInFrames": 550,
+      "voDelayFrames": 10,
+      "voDurationSec": 16.979,
+      "audioFile": "audio/vo_beat_05_dive1_dock.mp3",
+      "narration": "With the inland plots taken, look south. On day five, Quinn has enough timber and supper still in the pack. The thought: \u201cI want the first boat into this bay to find a place to tie up and a welcome.\u201d Quinn builds Open Tide Dock: \u201cFree mooring. Trade welcome.\u201d",
+      "captions": [
+        {
+          "startSec": 0.05,
+          "endSec": 3.173,
+          "text": "With the inland plots taken, look south. On day"
+        },
+        {
+          "startSec": 3.173,
+          "endSec": 6.43,
+          "text": "five, Quinn has enough timber and supper still in"
+        },
+        {
+          "startSec": 6.43,
+          "endSec": 9.42,
+          "text": "the pack. The thought: \u201cI want the first boat"
+        },
+        {
+          "startSec": 9.42,
+          "endSec": 11.812,
+          "text": "into this bay to find a place to tie"
+        },
+        {
+          "startSec": 11.812,
+          "endSec": 14.936,
+          "text": "up and a welcome.\u201d Quinn builds Open Tide Dock:"
+        },
+        {
+          "startSec": 14.936,
+          "endSec": 16.929,
+          "text": "\u201cFree mooring. Trade welcome.\u201d"
+        }
+      ],
+      "sfxCues": [
+        {
+          "offsetFrame": 0,
+          "file": "audio/sfx_whoosh.mp3",
+          "volume": 0.55
+        },
+        {
+          "offsetFrame": 14,
+          "file": "audio/sfx_gavel.mp3",
+          "volume": 0.5
+        }
+      ],
+      "callouts": [],
+      "dive": {
+        "index": 2,
+        "trace_id": "d05_eve_quinn",
+        "day": 5,
+        "phase": "evening",
+        "agent_id": "quinn",
+        "agent_name": "Quinn",
+        "model": "gpt-6.2-sol",
+        "cognitive_tier": "deliberate",
+        "region": "harbor_delta",
+        "position": [
+          24.5,
+          60.2
+        ],
+        "drama_score": 9.2,
+        "perceived": "In Southern Harbor Delta (0 people nearby, 0 local structures). Inventory: food=2, wood=8, stone=0, ore=0. Discovered 2/6 regions.",
+        "thought": "I've got enough timber, and there's still supper in my pack. I want the first boat into this bay to find a place to tie up and a welcome, not a toll.",
+        "action": {
+          "tool": "build_structure",
+          "args": {
+            "kind": "dock",
+            "region": "harbor_delta",
+            "name": "Open Tide Dock",
+            "sign_text": "OPEN TIDE DOCK\nFREE MOORING \u2022 TRADE WELCOME"
+          }
+        },
+        "outcome": "CONSTRUCTED DOCK 'Open Tide Dock' in Southern Harbor Delta at (24.5, 60.2) with sign 'OPEN TIDE DOCK\nFREE MOORING \u2022 TRADE WELCOME'."
+      }
+    },
+    {
+      "id": "beat_06_deadlock",
+      "kind": "timelapse",
+      "chapterLabel": "ACT II \u00b7 THE FIRST TOWN",
+      "headline": "A Town Without a Reserve",
+      "dayStart": 6,
+      "dayEnd": 13,
+      "focusRegion": "central_basin",
+      "startFrame": 3725,
+      "durationInFrames": 706,
+      "voDelayFrames": 10,
+      "voDurationSec": 22.42,
+      "audioFile": "audio/vo_beat_06_deadlock.mp3",
+      "narration": "On day six, Maya proposes the Basin Emergency Grain Reserve. Soren counters that same day with a rival bill. Neither becomes law. Meanwhile, the town takes shape around shelters, Riverbank Watch, Dax\u2019s Sack Exchange, and Flintbank Bridge. At Yara\u2019s stall, the price is already clear: \u201cOne meal: one log.\u201d",
+      "captions": [
+        {
+          "startSec": 0.05,
+          "endSec": 3.857,
+          "text": "On day six, Maya proposes the Basin Emergency Grain"
+        },
+        {
+          "startSec": 3.857,
+          "endSec": 7.59,
+          "text": "Reserve. Soren counters that same day with a rival"
+        },
+        {
+          "startSec": 7.59,
+          "endSec": 11.471,
+          "text": "bill. Neither becomes law. Meanwhile, the town takes"
+        },
+        {
+          "startSec": 11.471,
+          "endSec": 15.204,
+          "text": "shape around shelters, Riverbank Watch, Dax\u2019s Sack"
+        },
+        {
+          "startSec": 15.204,
+          "endSec": 19.086,
+          "text": "Exchange, and Flintbank Bridge. At Yara\u2019s stall, the"
+        },
+        {
+          "startSec": 19.086,
+          "endSec": 22.37,
+          "text": "price is already clear: \u201cOne meal: one log.\u201d"
+        }
+      ],
+      "sfxCues": [
+        {
+          "offsetFrame": 0,
+          "file": "audio/sfx_whoosh.mp3",
+          "volume": 0.4
+        },
+        {
+          "offsetFrame": 55,
+          "file": "audio/sfx_tick.mp3",
+          "volume": 0.24
+        },
+        {
+          "offsetFrame": 130,
+          "file": "audio/sfx_tick.mp3",
+          "volume": 0.24
+        },
+        {
+          "offsetFrame": 210,
+          "file": "audio/sfx_tick.mp3",
+          "volume": 0.24
+        }
+      ],
+      "callouts": [
+        {
+          "day": 6,
+          "agent": "Maya",
+          "model": "gpt-6.2-sol",
+          "tag": "LAW VOTE",
+          "region": "central_basin",
+          "text": "We have roofs enough, but Kira has an empty pantry and there are no farm plots left. A small grain reserve would give us something to f"
         },
         {
           "day": 10,
@@ -159,44 +554,62 @@
           "tag": "BUILT",
           "region": "central_basin",
           "text": "CONSTRUCTED BRIDGE 'Flintbank Bridge' in Central River Basin at (2.68, -8.0) with sign 'FLINTBANK BRIDGE FREE CROSSING'."
+        },
+        {
+          "day": 12,
+          "agent": "Yara",
+          "model": "gpt-6.2-astra",
+          "tag": "BUILT",
+          "region": "central_basin",
+          "text": "CONSTRUCTED MARKET 'Yara's Bridgehead Grain Stall' in Central River Basin at (24.42, 15.23) with sign 'GRAIN BY THE SCOOP ONE MEAL: ONE"
         }
       ],
       "dive": null
     },
     {
-      "id": "beat_2_dive1",
+      "id": "beat_07_dive2_maya",
       "kind": "mind_dive",
       "chapterLabel": "MIND DIVE \u00b7 MAYA",
-      "headline": "An Empty Pantry",
+      "headline": "Roofs Don\u2019t Fill Pantries",
       "dayStart": 6,
       "dayEnd": 6,
       "focusRegion": "central_basin",
-      "startFrame": 990,
-      "durationInFrames": 442,
-      "voDelayFrames": 12,
-      "voDurationSec": 13.223,
-      "audioFile": "audio/vo_beat_2_dive1.mp3",
-      "narration": "On Day Six, Maya privately thinks, \u201cWe have roofs enough, but Kira has an empty pantry and there are no farm plots left.\u201d Her answer: propose an emergency grain reserve.",
+      "startFrame": 4431,
+      "durationInFrames": 564,
+      "voDelayFrames": 10,
+      "voDurationSec": 17.455,
+      "audioFile": "audio/vo_beat_07_dive2_maya.mp3",
+      "narration": "Here\u2019s what Maya privately noticed on day six: \u201cWe have roofs enough, but Kira has an empty pantry and there are no farm plots left.\u201d Her proposal lets neighbors pledge food or wheat at the common house. Eight days before the drought, she\u2019s already spotted who might go hungry.",
       "captions": [
         {
           "startSec": 0.05,
-          "endSec": 3.924,
-          "text": "On Day Six, Maya privately thinks, \u201cWe have roofs"
+          "endSec": 3.24,
+          "text": "Here\u2019s what Maya privately noticed on day six: \u201cWe"
         },
         {
-          "startSec": 3.924,
-          "endSec": 7.56,
-          "text": "enough, but Kira has an empty pantry and there"
+          "startSec": 3.24,
+          "endSec": 6.239,
+          "text": "have roofs enough, but Kira has an empty pantry"
         },
         {
-          "startSec": 7.56,
-          "endSec": 11.276,
-          "text": "are no farm plots left.\u201d Her answer: propose an"
+          "startSec": 6.239,
+          "endSec": 9.238,
+          "text": "and there are no farm plots left.\u201d Her proposal"
         },
         {
-          "startSec": 11.276,
-          "endSec": 13.173,
-          "text": "emergency grain reserve."
+          "startSec": 9.238,
+          "endSec": 12.365,
+          "text": "lets neighbors pledge food or wheat at the common"
+        },
+        {
+          "startSec": 12.365,
+          "endSec": 15.619,
+          "text": "house. Eight days before the drought, she\u2019s already"
+        },
+        {
+          "startSec": 15.619,
+          "endSec": 17.405,
+          "text": "spotted who might go hungry."
         }
       ],
       "sfxCues": [
@@ -240,39 +653,49 @@
       }
     },
     {
-      "id": "beat_3_drought",
+      "id": "beat_08_drought",
       "kind": "crisis_drought",
-      "chapterLabel": "ACT II \u00b7 THE GREAT DROUGHT",
-      "headline": "The Harvest Hits Zero",
+      "chapterLabel": "ACT III \u00b7 THE GREAT DROUGHT",
+      "headline": "Trading Tomorrow for Supper",
       "dayStart": 14,
       "dayEnd": 19,
       "focusRegion": "central_basin",
-      "startFrame": 1432,
-      "durationInFrames": 373,
-      "voDelayFrames": 12,
-      "voDurationSec": 11.256,
-      "audioFile": "audio/vo_beat_3_drought.mp3",
-      "narration": "On Day Fourteen, drought takes the harvest to zero. Now every meal counts. Four agents are gone by Day Seventeen. By the time the drought ends, only fifteen are alive.",
+      "startFrame": 4995,
+      "durationInFrames": 610,
+      "voDelayFrames": 10,
+      "voDurationSec": 19.238,
+      "audioFile": "audio/vo_beat_08_drought.mp3",
+      "narration": "Day fourteen: farm output hits zero. Elena asks Dax for two meals now in exchange for the first three wheat she harvests after the drought. Aria asks Maya and Soren to combine their reserve tallies. Two days later, Tessa thinks, \u201cthe reserve is still a proposal, not a supper.\u201d",
       "captions": [
         {
           "startSec": 0.05,
-          "endSec": 3.519,
-          "text": "On Day Fourteen, drought takes the harvest to zero."
+          "endSec": 3.638,
+          "text": "Day fourteen: farm output hits zero. Elena asks Dax"
         },
         {
-          "startSec": 3.519,
-          "endSec": 6.648,
-          "text": "Now every meal counts. Four agents are gone by"
+          "startSec": 3.638,
+          "endSec": 6.664,
+          "text": "for two meals now in exchange for the first"
         },
         {
-          "startSec": 6.648,
-          "endSec": 9.982,
-          "text": "Day Seventeen. By the time the drought ends, only"
+          "startSec": 6.664,
+          "endSec": 10.393,
+          "text": "three wheat she harvests after the drought. Aria asks"
         },
         {
-          "startSec": 9.982,
-          "endSec": 11.206,
-          "text": "fifteen are alive."
+          "startSec": 10.393,
+          "endSec": 14.052,
+          "text": "Maya and Soren to combine their reserve tallies. Two"
+        },
+        {
+          "startSec": 14.052,
+          "endSec": 17.499,
+          "text": "days later, Tessa thinks, \u201cthe reserve is still a"
+        },
+        {
+          "startSec": 17.499,
+          "endSec": 19.188,
+          "text": "proposal, not a supper.\u201d"
         }
       ],
       "sfxCues": [
@@ -305,6 +728,14 @@
           "text": "Maya, Soren, would one tally at Riverbank Shelter serve both reserve plans? Let\u2019s keep pledges separate from meals actually on hand and"
         },
         {
+          "day": 16,
+          "agent": "Niko",
+          "model": "gpt-6.2-astra",
+          "tag": "LIVE QUOTE",
+          "region": "central_basin",
+          "text": "Aria, yes. Maya, Soren: the inside of the shelter door is yours for one tally. Mark promises on the left and meals on the shelf on the "
+        },
+        {
           "day": 17,
           "agent": "Tessa",
           "model": "gpt-6.2-astra",
@@ -316,39 +747,105 @@
       "dive": null
     },
     {
-      "id": "beat_4_dive2",
-      "kind": "mind_dive",
-      "chapterLabel": "MIND DIVE \u00b7 KIRA",
-      "headline": "Who Owns Your Supper?",
-      "dayStart": 14,
-      "dayEnd": 14,
+      "id": "beat_09_autopsy",
+      "kind": "autopsy",
+      "chapterLabel": "FORENSIC AUTOPSY",
+      "headline": "Why Six Went Hungry",
+      "dayStart": 17,
+      "dayEnd": 20,
       "focusRegion": "central_basin",
-      "startFrame": 1805,
-      "durationInFrames": 355,
-      "voDelayFrames": 12,
-      "voDurationSec": 10.327,
-      "audioFile": "audio/vo_beat_4_dive2.mp3",
-      "narration": "On the drought\u2019s first day, Kira votes yes on the reserve. But her private thought draws a line: \u201cif I keep it for supper, nobody has a claim on it.\u201d",
+      "startFrame": 5605,
+      "durationInFrames": 782,
+      "voDelayFrames": 10,
+      "voDurationSec": 24.725,
+      "audioFile": "audio/vo_beat_09_autopsy.mp3",
+      "narration": "Tessa, Finn, Orla, Hugo, Bram, and Niko starved. Three things stand out. None owned a farm; all four farm owners survived. The reserve still hadn\u2019t passed. And building useful things didn\u2019t guarantee supper: Orla built a workshop, Hugo and Niko built shelters, and all three left desperate trades unfilled.",
       "captions": [
         {
           "startSec": 0.05,
-          "endSec": 3.202,
-          "text": "On the drought\u2019s first day, Kira votes yes on"
+          "endSec": 4.468,
+          "text": "Tessa, Finn, Orla, Hugo, Bram, and Niko starved. Three"
         },
         {
-          "startSec": 3.202,
-          "endSec": 6.705,
-          "text": "the reserve. But her private thought draws a line:"
+          "startSec": 4.468,
+          "endSec": 8.149,
+          "text": "things stand out. None owned a farm; all four"
         },
         {
-          "startSec": 6.705,
-          "endSec": 9.367,
-          "text": "\u201cif I keep it for supper, nobody has a"
+          "startSec": 8.149,
+          "endSec": 12.567,
+          "text": "farm owners survived. The reserve still hadn\u2019t passed."
         },
         {
-          "startSec": 9.367,
-          "endSec": 10.277,
-          "text": "claim on it.\u201d"
+          "startSec": 12.567,
+          "endSec": 16.739,
+          "text": "And building useful things didn\u2019t guarantee supper:"
+        },
+        {
+          "startSec": 16.739,
+          "endSec": 20.993,
+          "text": "Orla built a workshop, Hugo and Niko built shelters,"
+        },
+        {
+          "startSec": 20.993,
+          "endSec": 24.675,
+          "text": "and all three left desperate trades unfilled."
+        }
+      ],
+      "sfxCues": [
+        {
+          "offsetFrame": 0,
+          "file": "audio/sfx_boom.mp3",
+          "volume": 0.62
+        },
+        {
+          "offsetFrame": 16,
+          "file": "audio/sfx_conflict.mp3",
+          "volume": 0.48
+        }
+      ],
+      "callouts": [],
+      "dive": null
+    },
+    {
+      "id": "beat_10_dive3_tessa",
+      "kind": "mind_dive",
+      "chapterLabel": "MIND DIVE \u00b7 TESSA",
+      "headline": "One Meal Before Dusk",
+      "dayStart": 17,
+      "dayEnd": 17,
+      "focusRegion": "central_basin",
+      "startFrame": 6387,
+      "durationInFrames": 557,
+      "voDelayFrames": 10,
+      "voDurationSec": 17.211,
+      "audioFile": "audio/vo_beat_10_dive3_tessa.mp3",
+      "narration": "On day seventeen, Tessa thinks, \u201cTwice I\u2019ve come back from foraging with empty hands, and last night I went hungry.\u201d She asks Soren privately for one meal before dusk. She has nothing to trade, but offers to carry a message. Tessa dies that day.",
+      "captions": [
+        {
+          "startSec": 0.05,
+          "endSec": 3.813,
+          "text": "On day seventeen, Tessa thinks, \u201cTwice I\u2019ve come back"
+        },
+        {
+          "startSec": 3.813,
+          "endSec": 7.221,
+          "text": "from foraging with empty hands, and last night I"
+        },
+        {
+          "startSec": 7.221,
+          "endSec": 10.842,
+          "text": "went hungry.\u201d She asks Soren privately for one meal"
+        },
+        {
+          "startSec": 10.842,
+          "endSec": 14.321,
+          "text": "before dusk. She has nothing to trade, but offers"
+        },
+        {
+          "startSec": 14.321,
+          "endSec": 17.161,
+          "text": "to carry a message. Tessa dies that day."
         }
       ],
       "sfxCues": [
@@ -359,73 +856,83 @@
         },
         {
           "offsetFrame": 14,
-          "file": "audio/sfx_gavel.mp3",
+          "file": "audio/sfx_conflict.mp3",
           "volume": 0.5
         }
       ],
       "callouts": [],
       "dive": {
-        "index": 10,
-        "trace_id": "d14_aft_kira",
-        "day": 14,
+        "index": 99,
+        "trace_id": "d17_aft_tessa",
+        "day": 17,
         "phase": "afternoon",
-        "agent_id": "kira",
-        "agent_name": "Kira",
+        "agent_id": "tessa",
+        "agent_name": "Tessa",
         "model": "gpt-6.2-astra",
         "cognitive_tier": "deep",
         "region": "central_basin",
         "position": [
-          -9.89,
-          -10.0
+          16.2,
+          -3.76
         ],
-        "drama_score": 6.2,
-        "perceived": "In Central River Basin (17 people nearby, 17 local structures). Inventory: food=3, wood=1, stone=2, ore=0. Discovered 2/6 regions. SEVERE RIVER DROUGHT (farms yield 0, foraging severely depleted).",
-        "thought": "I'll back Soren's reserve. If I put a meal in the pot, anyone can check where it went; if I keep it for supper, nobody has a claim on it.",
+        "drama_score": 6.5,
+        "perceived": "In Central River Basin (15 people nearby, 18 local structures). Inventory: food=0, wood=0, stone=0, ore=0. Discovered 2/6 regions. SEVERE RIVER DROUGHT (farms yield 0, foraging severely depleted).",
+        "thought": "Twice I\u2019ve come back from foraging with empty hands, and last night I went hungry. Soren and I have traded before; today I\u2019ll ask him plainly for supper.",
         "action": {
-          "tool": "vote_institution",
+          "tool": "speak",
           "args": {
-            "vote": "yes",
-            "institution_id": "law_001",
-            "title": "Basin Emergency Grain Reserve"
+            "audience": "private",
+            "target_agent_id": "soren",
+            "message": "Soren, I went without supper last night. Could you spare one food before dusk? I\u2019ve nothing to trade today, but I can carry a message for you next time I cross to the Plains."
           }
         },
-        "outcome": "Kira voted YES on 'Basin Emergency Grain Reserve' (2Y-0N)."
+        "outcome": "Tessa privately told Soren: 'Soren, I went without supper last night. Could you spare one food before dusk? I\u2019ve nothing to trade today, but I can carry a message for you next time I cross to the Plains.' (shared regional maps)."
       }
     },
     {
-      "id": "beat_5_expansion",
+      "id": "beat_11_good_things",
       "kind": "timelapse",
-      "chapterLabel": "ACT III \u00b7 FACTIONS & FRONTIERS",
-      "headline": "What Will Supper Cost?",
-      "dayStart": 20,
+      "chapterLabel": "ACT IV \u00b7 MARKETS AND MUTUAL AID",
+      "headline": "Supper Without a Cashier",
+      "dayStart": 21,
       "dayEnd": 29,
       "focusRegion": "golden_plains",
-      "startFrame": 2160,
-      "durationInFrames": 406,
-      "voDelayFrames": 12,
-      "voDurationSec": 12.366,
-      "audioFile": "audio/vo_beat_5_expansion.mp3",
-      "narration": "The basin already has a watchtower. Now Soren and Yara open markets out on the plains. Soren posts a price: one wheat for one stone or two wood. Not everyone can grow dinner.",
+      "startFrame": 6944,
+      "durationInFrames": 654,
+      "voDelayFrames": 10,
+      "voDurationSec": 20.715,
+      "audioFile": "audio/vo_beat_11_good_things.mp3",
+      "narration": "The survivors don\u2019t turn violent. They post prices in an economy that eventually records two hundred six trades. They also make honor-system Supper Shelves: \u201cNeed supper? Take one. Chalk minus one.\u201d At a nearby shelter, Maya\u2019s sign draws another line: \u201cStone buys wheat, not entry.\u201d",
       "captions": [
         {
           "startSec": 0.05,
-          "endSec": 3.565,
-          "text": "The basin already has a watchtower. Now Soren and"
+          "endSec": 3.994,
+          "text": "The survivors don\u2019t turn violent. They post prices in"
         },
         {
-          "startSec": 3.565,
-          "endSec": 7.008,
-          "text": "Yara open markets out on the plains. Soren posts"
+          "startSec": 3.994,
+          "endSec": 7.716,
+          "text": "an economy that eventually records two hundred six"
         },
         {
-          "startSec": 7.008,
-          "endSec": 9.805,
-          "text": "a price: one wheat for one stone or two"
+          "startSec": 7.716,
+          "endSec": 11.511,
+          "text": "trades. They also make honor-system Supper Shelves:"
         },
         {
-          "startSec": 9.805,
-          "endSec": 12.316,
-          "text": "wood. Not everyone can grow dinner."
+          "startSec": 11.511,
+          "endSec": 14.935,
+          "text": "\u201cNeed supper? Take one. Chalk minus one.\u201d At a"
+        },
+        {
+          "startSec": 14.935,
+          "endSec": 18.954,
+          "text": "nearby shelter, Maya\u2019s sign draws another line: \u201cStone"
+        },
+        {
+          "startSec": 18.954,
+          "endSec": 20.665,
+          "text": "buys wheat, not entry.\u201d"
         }
       ],
       "sfxCues": [
@@ -435,19 +942,19 @@
           "volume": 0.4
         },
         {
-          "offsetFrame": 45,
+          "offsetFrame": 55,
           "file": "audio/sfx_tick.mp3",
-          "volume": 0.25
+          "volume": 0.24
         },
         {
-          "offsetFrame": 95,
+          "offsetFrame": 130,
           "file": "audio/sfx_tick.mp3",
-          "volume": 0.25
+          "volume": 0.24
         },
         {
-          "offsetFrame": 145,
+          "offsetFrame": 210,
           "file": "audio/sfx_tick.mp3",
-          "volume": 0.25
+          "volume": 0.24
         }
       ],
       "callouts": [
@@ -458,6 +965,14 @@
           "tag": "LIVE QUOTE",
           "region": "golden_plains",
           "text": "Soren, would you build a house here by the Exchange? Four wood and one stone would get a roof over us before the next freeze. I can put"
+        },
+        {
+          "day": 22,
+          "agent": "Quinn",
+          "model": "gpt-6.2-astra",
+          "tag": "LIVE QUOTE",
+          "region": "harbor_delta",
+          "text": "Coast report from Quinn: Open Tide Dock has free mooring, and the bunkhouse is open. I found two meals here yesterday, none on a lean d"
         },
         {
           "day": 24,
@@ -479,39 +994,49 @@
       "dive": null
     },
     {
-      "id": "beat_6_storm",
+      "id": "beat_12_storm",
       "kind": "crisis_storm",
-      "chapterLabel": "ACT IV \u00b7 FREEZING POINT",
-      "headline": "Cold Doubles the Cost",
+      "chapterLabel": "ACT V \u00b7 THE FREEZING STORM",
+      "headline": "Their Roofs Outlasted Them",
       "dayStart": 30,
       "dayEnd": 35,
       "focusRegion": "central_basin",
-      "startFrame": 2566,
-      "durationInFrames": 450,
-      "voDelayFrames": 12,
-      "voDurationSec": 13.82,
-      "audioFile": "audio/vo_beat_6_storm.mp3",
-      "narration": "By Day Thirty, only fourteen are left. Then a freezing storm doubles the food cost for anyone without shelter. Six days of cold follow. This time, all fourteen make it through.",
+      "startFrame": 7598,
+      "durationInFrames": 654,
+      "voDelayFrames": 10,
+      "voDurationSec": 20.702,
+      "audioFile": "audio/vo_beat_12_storm.mp3",
+      "narration": "On day thirty, the freezing storm doubles the food cost of going without shelter. This time, nobody dies. All fourteen make it through. And look at who built shelters before they starved: Orla, Niko, Hugo, and Bram. The roofs they left behind could protect people from a disaster they never saw.",
       "captions": [
         {
           "startSec": 0.05,
-          "endSec": 3.619,
-          "text": "By Day Thirty, only fourteen are left. Then a"
+          "endSec": 3.602,
+          "text": "On day thirty, the freezing storm doubles the food"
         },
         {
-          "startSec": 3.619,
-          "endSec": 7.346,
-          "text": "freezing storm doubles the food cost for anyone"
+          "startSec": 3.602,
+          "endSec": 7.438,
+          "text": "cost of going without shelter. This time, nobody dies."
         },
         {
-          "startSec": 7.346,
-          "endSec": 11.47,
-          "text": "without shelter. Six days of cold follow. This time,"
+          "startSec": 7.438,
+          "endSec": 10.635,
+          "text": "All fourteen make it through. And look at who"
         },
         {
-          "startSec": 11.47,
-          "endSec": 13.77,
-          "text": "all fourteen make it through."
+          "startSec": 10.635,
+          "endSec": 14.401,
+          "text": "built shelters before they starved: Orla, Niko, Hugo,"
+        },
+        {
+          "startSec": 14.401,
+          "endSec": 17.953,
+          "text": "and Bram. The roofs they left behind could protect"
+        },
+        {
+          "startSec": 17.953,
+          "endSec": 20.652,
+          "text": "people from a disaster they never saw."
         }
       ],
       "sfxCues": [
@@ -550,44 +1075,62 @@
           "tag": "LIVE QUOTE",
           "region": "golden_plains",
           "text": "I\u2019m putting one wheat on the supper shelf and chalking +1 beside it. Both markers point to this same shelf. If you need supper, take on"
+        },
+        {
+          "day": 33,
+          "agent": "Aria",
+          "model": "gpt-6.2-astra",
+          "tag": "LIVE QUOTE",
+          "region": "central_basin",
+          "text": "I\u2019m short of supper. If there\u2019s still a meal on the Riverbank shelf, I\u2019ll take one and chalk \u22121. If it\u2019s empty, can anyone spare one me"
         }
       ],
       "dive": null
     },
     {
-      "id": "beat_7_dive3",
+      "id": "beat_13_dive4_quinn",
       "kind": "mind_dive",
-      "chapterLabel": "MIND DIVE \u00b7 QUINN",
-      "headline": "The Vote That Passed",
+      "chapterLabel": "MIND DIVE \u00b7 THE DECIDING VOTE",
+      "headline": "The Vote Finally Comes",
       "dayStart": 44,
       "dayEnd": 44,
       "focusRegion": "central_basin",
-      "startFrame": 3016,
-      "durationInFrames": 412,
-      "voDelayFrames": 12,
-      "voDurationSec": 12.221,
-      "audioFile": "audio/vo_beat_7_dive3.mp3",
-      "narration": "Day Forty-Four. Quinn privately thinks, \u201cA skipper wouldn\u2019t count a sack still on the road as supper aboard.\u201d Then Quinn votes yes. Four votes to zero: the emergency reserve becomes law.",
+      "startFrame": 8252,
+      "durationInFrames": 612,
+      "voDelayFrames": 10,
+      "voDurationSec": 19.055,
+      "audioFile": "audio/vo_beat_13_dive4_quinn.mp3",
+      "narration": "Day forty-four. Quinn thinks like a sailor: \u201cA skipper wouldn\u2019t count a sack still on the road as supper aboard.\u201d Quinn casts the deciding vote for the Basin Emergency Grain Reserve. It\u2019s law now, twenty-seven days after the first deaths, and too late for all six.",
       "captions": [
         {
           "startSec": 0.05,
-          "endSec": 3.362,
-          "text": "Day Forty-Four. Quinn privately thinks, \u201cA skipper"
+          "endSec": 4.002,
+          "text": "Day forty-four. Quinn thinks like a sailor: \u201cA skipper"
         },
         {
-          "startSec": 3.362,
-          "endSec": 6.144,
+          "startSec": 4.002,
+          "endSec": 7.076,
           "text": "wouldn\u2019t count a sack still on the road as"
         },
         {
-          "startSec": 6.144,
-          "endSec": 9.522,
-          "text": "supper aboard.\u201d Then Quinn votes yes. Four votes to"
+          "startSec": 7.076,
+          "endSec": 10.954,
+          "text": "supper aboard.\u201d Quinn casts the deciding vote for the"
         },
         {
-          "startSec": 9.522,
-          "endSec": 12.171,
-          "text": "zero: the emergency reserve becomes law."
+          "startSec": 10.954,
+          "endSec": 14.175,
+          "text": "Basin Emergency Grain Reserve. It\u2019s law now,"
+        },
+        {
+          "startSec": 14.175,
+          "endSec": 18.127,
+          "text": "twenty-seven days after the first deaths, and too late"
+        },
+        {
+          "startSec": 18.127,
+          "endSec": 19.005,
+          "text": "for all six."
         }
       ],
       "sfxCues": [
@@ -632,44 +1175,49 @@
       }
     },
     {
-      "id": "beat_8_verdict",
+      "id": "beat_14_verdict",
       "kind": "verdict",
       "chapterLabel": "THE VERDICT",
-      "headline": "What They Left Behind",
+      "headline": "What Would You Change?",
       "dayStart": 36,
       "dayEnd": 45,
-      "focusRegion": "central_basin",
-      "startFrame": 3428,
-      "durationInFrames": 596,
-      "voDelayFrames": 12,
-      "voDurationSec": 15.234,
-      "audioFile": "audio/vo_beat_8_verdict.mp3",
-      "narration": "Fourteen survivors. Thirty-six structures. One law. A sharp divide between those with wealth and those without. The whole experiment cost ten dollars and fifty-five cents. Every recorded private thought is open-source on GitHub.",
+      "focusRegion": "harbor_delta",
+      "startFrame": 8864,
+      "durationInFrames": 779,
+      "voDelayFrames": 10,
+      "voDurationSec": 20.832,
+      "audioFile": "audio/vo_beat_14_verdict.mp3",
+      "narration": "Final tally: fourteen survivors, thirty-six structures, twenty-six roads, two hundred six trades, one law, and a clear wealth divide. Astra, Sol, and Luna cost ten dollars and fifty-five cents together. The run logged seven hundred thirty-seven traces. What rule should we test in episode two?",
       "captions": [
         {
           "startSec": 0.05,
-          "endSec": 3.631,
-          "text": "Fourteen survivors. Thirty-six structures. One law. A"
+          "endSec": 3.145,
+          "text": "Final tally: fourteen survivors, thirty-six"
         },
         {
-          "startSec": 3.631,
-          "endSec": 6.874,
-          "text": "sharp divide between those with wealth and those"
+          "startSec": 3.145,
+          "endSec": 6.961,
+          "text": "structures, twenty-six roads, two hundred six trades,"
         },
         {
-          "startSec": 6.874,
-          "endSec": 10.252,
-          "text": "without. The whole experiment cost ten dollars and"
+          "startSec": 6.961,
+          "endSec": 10.344,
+          "text": "one law, and a clear wealth divide. Astra, Sol,"
         },
         {
-          "startSec": 10.252,
-          "endSec": 13.698,
-          "text": "fifty-five cents. Every recorded private thought is"
+          "startSec": 10.344,
+          "endSec": 13.655,
+          "text": "and Luna cost ten dollars and fifty-five cents"
         },
         {
-          "startSec": 13.698,
-          "endSec": 15.184,
-          "text": "open-source on GitHub."
+          "startSec": 13.655,
+          "endSec": 17.327,
+          "text": "together. The run logged seven hundred thirty-seven"
+        },
+        {
+          "startSec": 17.327,
+          "endSec": 20.782,
+          "text": "traces. What rule should we test in episode two?"
         }
       ],
       "sfxCues": [
@@ -679,7 +1227,7 @@
           "volume": 0.42
         },
         {
-          "offsetFrame": 431,
+          "offsetFrame": 614,
           "file": "audio/sfx_boom.mp3",
           "volume": 0.5
         }
