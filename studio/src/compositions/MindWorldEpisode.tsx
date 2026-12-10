@@ -69,6 +69,8 @@ interface StoryboardBeat {
 interface ShortStoryboard {
   diveIndex: number;
   hookTitle: string;
+  setupFrames?: number;
+  envBadges?: string[];
   audioFile: string;
   voDurationSec: number;
   durationInFrames: number;
@@ -511,8 +513,9 @@ export interface MindDiveShortProps {
 }
 
 /**
- * 9:16 Vertical YouTube Short (1080x1920, 30fps) with synced GPT-4o-mini-tts narrator,
- * dark-synth score, bass drop + whoosh SFX, 3D Mind Dive beacon, and vertical captions.
+ * 9:16 Vertical YouTube Short (1080x1920, 30fps):
+ * Phase 1 (0..setupFrames = 4.5s): Wide 6-biome 3D aerial establishing the exact environment & stakes.
+ * Phase 2 (setupFrames..end): Whip-zoom into the focused agent with glowing Mind Dive beacon + causal trace.
  */
 export const MindDiveShort: React.FC<MindDiveShortProps> = ({ diveIndex = 0 }) => {
   const frame = useCurrentFrame();
@@ -524,6 +527,10 @@ export const MindDiveShort: React.FC<MindDiveShortProps> = ({ diveIndex = 0 }) =
 
   const shortMeta =
     STORYBOARD.shorts?.find((s) => s.diveIndex === safeIdx) || STORYBOARD.shorts?.[0];
+
+  const setupFrames = shortMeta?.setupFrames ?? 135;
+  const isSetupPhase = frame < setupFrames;
+  const diveLocalFrame = Math.max(0, frame - setupFrames);
 
   const dayIdx = Math.max(
     0,
@@ -537,51 +544,259 @@ export const MindDiveShort: React.FC<MindDiveShortProps> = ({ diveIndex = 0 }) =
     [prevDay, currDay]
   );
 
-  const sweepT = frame / Math.max(1, durationInFrames - 1);
-  const angle = interpolate(sweepT, [0, 1], [0.55, 2.05]);
-  const radius = interpolate(sweepT, [0, 0.14, 1], [28, 14.5, 16.5]);
   const [dx, dz] = dive.position;
-  const rig = safeCameraOverPoint(dx, dz, angle, radius, 7.0);
-  const adjustedTarget: [number, number, number] = [
-    rig.targetPos[0],
-    rig.targetPos[1] - 1.1,
-    rig.targetPos[2],
-  ];
+  let camPos: [number, number, number];
+  let camTarget: [number, number, number];
+  let fov = 50;
+  let shadowSpan = 48;
+
+  if (isSetupPhase) {
+    // Wide sweeping aerial establishing the 6-biome 3D continent & settlement!
+    const t = frame / Math.max(1, setupFrames - 1);
+    const rig = safeCameraOverPoint(10, 8, 0.7 + t * 0.55, 78 - t * 18, 34 - t * 8);
+    camPos = rig.camPos;
+    camTarget = rig.targetPos;
+    fov = 52;
+    shadowSpan = 96;
+  } else {
+    const diveSpan = Math.max(1, durationInFrames - setupFrames - 1);
+    const sweepT = diveLocalFrame / diveSpan;
+    const angle = interpolate(sweepT, [0, 1], [0.55, 2.05]);
+    const radius = interpolate(sweepT, [0, 0.14, 1], [36, 14.5, 16.5]);
+    const rig = safeCameraOverPoint(dx, dz, angle, radius, 7.0);
+    camPos = rig.camPos;
+    camTarget = [rig.targetPos[0], rig.targetPos[1] - 1.1, rig.targetPos[2]];
+    fov = 50;
+    shadowSpan = 46;
+  }
 
   const timeOfDay: TimeOfDayPreset =
-    dive.phase === "evening" ? "twilight" : "golden_hour";
+    isSetupPhase ? "golden_hour" : dive.phase === "evening" ? "twilight" : "golden_hour";
 
   const voDelayFrames = 8;
   const voElapsedSec = (frame - voDelayFrames) / fps;
 
+  // Fade out Premise overlay cleanly right before the whip-zoom cut
+  const setupFadeOut = interpolate(
+    frame,
+    [setupFrames - 12, setupFrames],
+    [1, 0],
+    { extrapolateLeft: "clamp", extrapolateRight: "clamp" }
+  );
+  const setupFadeIn = interpolate(frame, [0, 10], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+  const cutFlash = interpolate(Math.abs(frame - setupFrames), [0, 5], [0.5, 0], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+
+  const envBadges = shortMeta?.envBadges || [
+    "20 FREE AI AGENTS",
+    "6-BIOME 3D WORLD",
+    "ZERO LAWS · ZERO JOBS",
+    "ONLY 4 FARMS ALLOWED",
+  ];
+
   return (
     <AbsoluteFill style={{ backgroundColor: "#04070E" }}>
-      <Audio src={staticFile(STORYBOARD.scoreFile)} loop volume={0.18} />
+      <Audio src={staticFile(STORYBOARD.scoreFile)} loop volume={0.2} />
       <Sequence from={0}>
-        <Audio src={staticFile("audio/sfx_boom.mp3")} volume={0.6} />
+        <Audio src={staticFile("audio/sfx_boom.mp3")} volume={0.62} />
       </Sequence>
-      <Sequence from={20}>
-        <Audio src={staticFile("audio/sfx_whoosh.mp3")} volume={0.45} />
+      <Sequence from={Math.max(0, setupFrames - 8)}>
+        <Audio src={staticFile("audio/sfx_whoosh.mp3")} volume={0.62} />
+      </Sequence>
+      <Sequence from={setupFrames}>
+        <Audio src={staticFile("audio/sfx_gavel.mp3")} volume={0.48} />
       </Sequence>
       {shortMeta && (
         <Sequence from={voDelayFrames}>
-          <Audio src={staticFile(shortMeta.audioFile)} volume={0.98} />
+          <Audio src={staticFile(shortMeta.audioFile)} volume={1.0} />
         </Sequence>
       )}
 
       <ThreeCanvas width={width} height={height} shadows="soft" gl={GL_CONFIG}>
-        <CameraRig position={rig.camPos} target={adjustedTarget} fov={50} />
+        <CameraRig position={camPos} target={camTarget} fov={fov} />
         <GenesisValley3D
           frame={Math.floor(frame * 0.45)}
           timeOfDay={timeOfDay}
-          shadowTarget={rig.targetPos}
-          shadowSpan={46}
+          shadowTarget={camTarget}
+          shadowSpan={shadowSpan}
           town={town}
         />
-        <MindDiveBeacon3D x={dx} z={dz} localFrame={frame} />
+        {!isSetupPhase && (
+          <MindDiveBeacon3D x={dx} z={dz} localFrame={diveLocalFrame} />
+        )}
       </ThreeCanvas>
 
-      <MindDiveCard dive={dive} localFrame={frame} layout="vertical" />
+      {/* Phase 1: Self-Contained 4.5s Premise & Environment Cold Open */}
+      {isSetupPhase && (
+        <div
+          style={{
+            position: "absolute",
+            inset: 0,
+            pointerEvents: "none",
+            opacity: setupFadeIn * setupFadeOut,
+            fontFamily:
+              '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif',
+            color: "#F8FAFC",
+            background:
+              "radial-gradient(ellipse at center, rgba(6,10,20,0.48) 0%, rgba(6,10,20,0.22) 48%, rgba(6,10,20,0.72) 100%)",
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+            justifyContent: "space-between",
+            padding: "120px 56px 260px 56px",
+          }}
+        >
+          {/* Top Experiment Tag */}
+          <div
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              gap: 12,
+              background: "rgba(244, 63, 94, 0.24)",
+              border: "2px solid rgba(251, 113, 133, 0.85)",
+              borderRadius: 999,
+              padding: "12px 30px",
+              fontSize: 26,
+              fontWeight: 900,
+              letterSpacing: "0.16em",
+              color: "#FDA4AF",
+              boxShadow: "0 0 28px rgba(244, 63, 94, 0.35)",
+            }}
+          >
+            <span
+              style={{
+                width: 12,
+                height: 12,
+                borderRadius: 999,
+                background: "#FB7185",
+                boxShadow: "0 0 12px #FB7185",
+              }}
+            />
+            FREE-WILL AI EXPERIMENT
+          </div>
+
+          {/* Center Premise Headline */}
+          <div style={{ textAlign: "center", display: "flex", flexDirection: "column", gap: 14 }}>
+            <div
+              style={{
+                fontSize: 36,
+                fontWeight: 800,
+                letterSpacing: "0.06em",
+                color: "#CBD5E1",
+                textShadow: "0 6px 22px rgba(0,0,0,0.92)",
+              }}
+            >
+              WHAT HAPPENS WHEN YOU LEAVE
+            </div>
+            <div
+              style={{
+                fontSize: 82,
+                fontWeight: 900,
+                lineHeight: 0.98,
+                color: "#FFFFFF",
+                textShadow: "0 10px 34px rgba(0,0,0,0.95)",
+              }}
+            >
+              20 AI AGENTS
+            </div>
+            <div
+              style={{
+                fontSize: 56,
+                fontWeight: 900,
+                lineHeight: 1.04,
+                color: "#38BDF8",
+                textShadow: "0 8px 28px rgba(0,0,0,0.95)",
+              }}
+            >
+              IN AN EMPTY 3D WORLD?
+            </div>
+          </div>
+
+          {/* 2x2 Crisp Environment Spec Badges */}
+          <div
+            style={{
+              width: "100%",
+              display: "flex",
+              flexDirection: "column",
+              gap: 16,
+              alignItems: "center",
+            }}
+          >
+            <div
+              style={{
+                width: "100%",
+                display: "grid",
+                gridTemplateColumns: "1fr 1fr",
+                gap: 14,
+              }}
+            >
+              {envBadges.slice(0, 4).map((badge, bi) => {
+                const colors = ["#38BDF8", "#34D399", "#FBBF24", "#FB7185"];
+                const col = colors[bi % colors.length];
+                return (
+                  <div
+                    key={badge}
+                    style={{
+                      background: "rgba(9, 13, 24, 0.88)",
+                      border: `2px solid ${col}88`,
+                      borderRadius: 16,
+                      padding: "16px 18px",
+                      fontSize: 22,
+                      fontWeight: 900,
+                      letterSpacing: "0.06em",
+                      color: col,
+                      textAlign: "center",
+                      boxShadow: "0 8px 24px rgba(0,0,0,0.6)",
+                    }}
+                  >
+                    {badge}
+                  </div>
+                );
+              })}
+            </div>
+
+            {shortMeta?.hookTitle && (
+              <div
+                style={{
+                  background: "rgba(15, 23, 42, 0.92)",
+                  border: "1px solid rgba(167, 139, 250, 0.55)",
+                  borderRadius: 999,
+                  padding: "10px 28px",
+                  fontSize: 24,
+                  fontWeight: 800,
+                  letterSpacing: "0.08em",
+                  color: "#E2E8F0",
+                }}
+              >
+                STORY: {shortMeta.hookTitle.toUpperCase()}
+              </div>
+            )}
+          </div>
+        </div>
+      )}
+
+      {/* Phase 2: Mind Dive Zoom & Causal Reveal */}
+      {!isSetupPhase && (
+        <MindDiveCard dive={dive} localFrame={diveLocalFrame} layout="vertical" />
+      )}
+
+      {/* Crisp Cyan Whip-Zoom Flash */}
+      {cutFlash > 0.01 && (
+        <div
+          style={{
+            position: "absolute",
+            inset: 0,
+            background: "#E0F2FE",
+            opacity: cutFlash,
+            pointerEvents: "none",
+          }}
+        />
+      )}
 
       {shortMeta && (
         <DocumentaryCaptions

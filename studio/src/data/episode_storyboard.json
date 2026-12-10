@@ -1,50 +1,55 @@
 {
   "run_id": "ep01_scarcity",
   "fps": 30,
-  "episodeTitle": "20 AI Agents, Four Farms, One Law",
+  "episodeTitle": "20 AI Agents, Four Farms, 45 Days",
   "thumbnailLines": [
     "20 AI AGENTS",
     "ONLY 4 FARMS",
-    "THE LAW CAME LAST"
+    "6 NEVER MADE IT"
   ],
   "scoreFile": "audio/score_bed.mp3",
-  "totalFrames": 3989,
-  "totalDurationSec": 132.97,
+  "totalFrames": 4024,
+  "totalDurationSec": 134.13,
   "beats": [
     {
       "id": "beat_0_hook",
       "kind": "hook",
-      "chapterLabel": "COLD OPEN \u00b7 FOUR FARMS",
-      "headline": "Four Farms, Twenty Mouths",
+      "chapterLabel": "COLD OPEN",
+      "headline": "Four Farms. Twenty Agents.",
       "dayStart": 1,
       "dayEnd": 45,
       "focusRegion": "central_basin",
       "startFrame": 0,
-      "durationInFrames": 417,
+      "durationInFrames": 515,
       "voDelayFrames": 8,
-      "voDurationSec": 12.864,
+      "voDurationSec": 16.143,
       "audioFile": "audio/vo_beat_0_hook.mp3",
-      "narration": "Twenty AI agents. Zero laws. Room for only four farms. Six died, and two shocks tested the survivors. Their first law? A grain reserve, passed after both shocks.",
+      "narration": "What happens when you drop 20 free-will AI agents into an untouched six-biome 3D wilderness\u2014rivers, forests, mountains, coast? Zero laws, zero jobs, only four farm plots. Two disasters hit. Six die. Their private thoughts? Recorded.",
       "captions": [
         {
           "startSec": 0.05,
-          "endSec": 3.847,
-          "text": "Twenty AI agents. Zero laws. Room for only four"
+          "endSec": 3.498,
+          "text": "What happens when you drop 20 free-will AI agents"
         },
         {
-          "startSec": 3.847,
-          "endSec": 8.128,
-          "text": "farms. Six died, and two shocks tested the survivors."
+          "startSec": 3.498,
+          "endSec": 6.946,
+          "text": "into an untouched six-biome 3D wilderness\u2014rivers,"
         },
         {
-          "startSec": 8.128,
-          "endSec": 12.249,
-          "text": "Their first law? A grain reserve, passed after both"
+          "startSec": 6.946,
+          "endSec": 10.675,
+          "text": "forests, mountains, coast? Zero laws, zero jobs, only"
         },
         {
-          "startSec": 12.249,
-          "endSec": 12.814,
-          "text": "shocks."
+          "startSec": 10.675,
+          "endSec": 14.193,
+          "text": "four farm plots. Two disasters hit. Six die. Their"
+        },
+        {
+          "startSec": 14.193,
+          "endSec": 16.093,
+          "text": "private thoughts? Recorded."
         }
       ],
       "sfxCues": [
@@ -76,36 +81,36 @@
       "id": "beat_1_landgrab",
       "kind": "timelapse",
       "chapterLabel": "ACT I \u00b7 THE LAND GRAB",
-      "headline": "Every Farm Plot Goes",
+      "headline": "Every Plot Is Taken",
       "dayStart": 1,
       "dayEnd": 13,
       "focusRegion": "central_basin",
-      "startFrame": 417,
-      "durationInFrames": 363,
+      "startFrame": 515,
+      "durationInFrames": 475,
       "voDelayFrames": 12,
-      "voDurationSec": 10.92,
+      "voDurationSec": 14.673,
       "audioFile": "audio/vo_beat_1_landgrab.mp3",
-      "narration": "On day one, Tessa mapped the Golden Plains. By day three, Yara, Dax, Soren, and Elena had built all four farms. By day six, Kira's pantry was empty.",
+      "narration": "Tessa maps the Golden Plains on Day One. By Day Three, Yara, Dax, Soren, and Elena have claimed all four farm slots. Bram maps the western woods. Kira\u2019s pantry is already empty.",
       "captions": [
         {
           "startSec": 0.05,
-          "endSec": 3.483,
-          "text": "On day one, Tessa mapped the Golden Plains. By"
+          "endSec": 3.651,
+          "text": "Tessa maps the Golden Plains on Day One. By"
         },
         {
-          "startSec": 3.483,
-          "endSec": 7.064,
-          "text": "day three, Yara, Dax, Soren, and Elena had built"
+          "startSec": 3.651,
+          "endSec": 7.923,
+          "text": "Day Three, Yara, Dax, Soren, and Elena have claimed"
         },
         {
-          "startSec": 7.064,
-          "endSec": 10.422,
-          "text": "all four farms. By day six, Kira's pantry was"
+          "startSec": 7.923,
+          "endSec": 12.026,
+          "text": "all four farm slots. Bram maps the western woods."
         },
         {
-          "startSec": 10.422,
-          "endSec": 10.87,
-          "text": "empty."
+          "startSec": 12.026,
+          "endSec": 14.623,
+          "text": "Kira\u2019s pantry is already empty."
         }
       ],
       "sfxCues": [
@@ -162,36 +167,36 @@
       "id": "beat_2_dive1",
       "kind": "mind_dive",
       "chapterLabel": "MIND DIVE \u00b7 MAYA",
-      "headline": "Roofs Won't Fill Pantries",
+      "headline": "An Empty Pantry",
       "dayStart": 6,
       "dayEnd": 6,
       "focusRegion": "central_basin",
-      "startFrame": 780,
-      "durationInFrames": 386,
+      "startFrame": 990,
+      "durationInFrames": 442,
       "voDelayFrames": 12,
-      "voDurationSec": 11.352,
+      "voDurationSec": 13.223,
       "audioFile": "audio/vo_beat_2_dive1.mp3",
-      "narration": "Maya's private reasoning was blunt: enough roofs, no spare farm plots, and nothing in Kira's pantry. She proposed a grain reserve neighbors could fill voluntarily.",
+      "narration": "On Day Six, Maya privately thinks, \u201cWe have roofs enough, but Kira has an empty pantry and there are no farm plots left.\u201d Her answer: propose an emergency grain reserve.",
       "captions": [
         {
           "startSec": 0.05,
-          "endSec": 3.707,
-          "text": "Maya's private reasoning was blunt: enough roofs, no"
+          "endSec": 3.924,
+          "text": "On Day Six, Maya privately thinks, \u201cWe have roofs"
         },
         {
-          "startSec": 3.707,
-          "endSec": 7.293,
-          "text": "spare farm plots, and nothing in Kira's pantry. She"
+          "startSec": 3.924,
+          "endSec": 7.56,
+          "text": "enough, but Kira has an empty pantry and there"
         },
         {
-          "startSec": 7.293,
-          "endSec": 10.458,
-          "text": "proposed a grain reserve neighbors could fill"
+          "startSec": 7.56,
+          "endSec": 11.276,
+          "text": "are no farm plots left.\u201d Her answer: propose an"
         },
         {
-          "startSec": 10.458,
-          "endSec": 11.302,
-          "text": "voluntarily."
+          "startSec": 11.276,
+          "endSec": 13.173,
+          "text": "emergency grain reserve."
         }
       ],
       "sfxCues": [
@@ -242,32 +247,32 @@
       "dayStart": 14,
       "dayEnd": 19,
       "focusRegion": "central_basin",
-      "startFrame": 1166,
-      "durationInFrames": 436,
+      "startFrame": 1432,
+      "durationInFrames": 373,
       "voDelayFrames": 12,
-      "voDurationSec": 13.368,
+      "voDurationSec": 11.256,
       "audioFile": "audio/vo_beat_3_drought.mp3",
-      "narration": "On day fourteen, the drought began. The four farms yielded nothing. All twenty agents were still alive on day sixteen. The next day, only sixteen were. By day nineteen, fifteen.",
+      "narration": "On Day Fourteen, drought takes the harvest to zero. Now every meal counts. Four agents are gone by Day Seventeen. By the time the drought ends, only fifteen are alive.",
       "captions": [
         {
           "startSec": 0.05,
-          "endSec": 3.863,
-          "text": "On day fourteen, the drought began. The four farms"
+          "endSec": 3.519,
+          "text": "On Day Fourteen, drought takes the harvest to zero."
         },
         {
-          "startSec": 3.863,
-          "endSec": 7.98,
-          "text": "yielded nothing. All twenty agents were still alive on"
+          "startSec": 3.519,
+          "endSec": 6.648,
+          "text": "Now every meal counts. Four agents are gone by"
         },
         {
-          "startSec": 7.98,
-          "endSec": 11.64,
-          "text": "day sixteen. The next day, only sixteen were. By"
+          "startSec": 6.648,
+          "endSec": 9.982,
+          "text": "Day Seventeen. By the time the drought ends, only"
         },
         {
-          "startSec": 11.64,
-          "endSec": 13.318,
-          "text": "day nineteen, fifteen."
+          "startSec": 9.982,
+          "endSec": 11.206,
+          "text": "fifteen are alive."
         }
       ],
       "sfxCues": [
@@ -318,32 +323,32 @@
       "dayStart": 14,
       "dayEnd": 14,
       "focusRegion": "central_basin",
-      "startFrame": 1602,
-      "durationInFrames": 422,
+      "startFrame": 1805,
+      "durationInFrames": 355,
       "voDelayFrames": 12,
-      "voDurationSec": 12.552,
+      "voDurationSec": 10.327,
       "audioFile": "audio/vo_beat_4_dive2.mp3",
-      "narration": "On the drought's first day, Kira voted yes. Her private test was simple: anyone could check where a donated meal went, but nobody could claim the meal she kept.",
+      "narration": "On the drought\u2019s first day, Kira votes yes on the reserve. But her private thought draws a line: \u201cif I keep it for supper, nobody has a claim on it.\u201d",
       "captions": [
         {
           "startSec": 0.05,
-          "endSec": 3.778,
-          "text": "On the drought's first day, Kira voted yes. Her"
+          "endSec": 3.202,
+          "text": "On the drought\u2019s first day, Kira votes yes on"
         },
         {
-          "startSec": 3.778,
-          "endSec": 7.823,
-          "text": "private test was simple: anyone could check where a"
+          "startSec": 3.202,
+          "endSec": 6.705,
+          "text": "the reserve. But her private thought draws a line:"
         },
         {
-          "startSec": 7.823,
-          "endSec": 11.788,
-          "text": "donated meal went, but nobody could claim the meal"
+          "startSec": 6.705,
+          "endSec": 9.367,
+          "text": "\u201cif I keep it for supper, nobody has a"
         },
         {
-          "startSec": 11.788,
-          "endSec": 12.502,
-          "text": "she kept."
+          "startSec": 9.367,
+          "endSec": 10.277,
+          "text": "claim on it.\u201d"
         }
       ],
       "sfxCues": [
@@ -391,36 +396,36 @@
       "id": "beat_5_expansion",
       "kind": "timelapse",
       "chapterLabel": "ACT III \u00b7 FACTIONS & FRONTIERS",
-      "headline": "Wheat Has a Price",
+      "headline": "What Will Supper Cost?",
       "dayStart": 20,
       "dayEnd": 29,
       "focusRegion": "golden_plains",
-      "startFrame": 2024,
-      "durationInFrames": 395,
+      "startFrame": 2160,
+      "durationInFrames": 406,
       "voDelayFrames": 12,
-      "voDurationSec": 12.0,
+      "voDurationSec": 12.366,
       "audioFile": "audio/vo_beat_5_expansion.mp3",
-      "narration": "The basin already had a watchtower. Now Soren and Yara opened markets in the Golden Plains. Soren priced wheat in stone or wood. Kira wanted shared meals without a keeper.",
+      "narration": "The basin already has a watchtower. Now Soren and Yara open markets out on the plains. Soren posts a price: one wheat for one stone or two wood. Not everyone can grow dinner.",
       "captions": [
         {
           "startSec": 0.05,
-          "endSec": 3.521,
-          "text": "The basin already had a watchtower. Now Soren and"
+          "endSec": 3.565,
+          "text": "The basin already has a watchtower. Now Soren and"
         },
         {
-          "startSec": 3.521,
-          "endSec": 7.346,
-          "text": "Yara opened markets in the Golden Plains. Soren priced"
+          "startSec": 3.565,
+          "endSec": 7.008,
+          "text": "Yara open markets out on the plains. Soren posts"
         },
         {
-          "startSec": 7.346,
-          "endSec": 10.746,
-          "text": "wheat in stone or wood. Kira wanted shared meals"
+          "startSec": 7.008,
+          "endSec": 9.805,
+          "text": "a price: one wheat for one stone or two"
         },
         {
-          "startSec": 10.746,
-          "endSec": 11.95,
-          "text": "without a keeper."
+          "startSec": 9.805,
+          "endSec": 12.316,
+          "text": "wood. Not everyone can grow dinner."
         }
       ],
       "sfxCues": [
@@ -481,32 +486,32 @@
       "dayStart": 30,
       "dayEnd": 35,
       "focusRegion": "central_basin",
-      "startFrame": 2419,
-      "durationInFrames": 467,
+      "startFrame": 2566,
+      "durationInFrames": 450,
       "voDelayFrames": 12,
-      "voDurationSec": 14.4,
+      "voDurationSec": 13.82,
       "audioFile": "audio/vo_beat_6_storm.mp3",
-      "narration": "On day thirty, a freezing storm doubled the food cost for anyone without shelter. Fourteen agents were alive that day. Six days into the storm, all fourteen were still alive.",
+      "narration": "By Day Thirty, only fourteen are left. Then a freezing storm doubles the food cost for anyone without shelter. Six days of cold follow. This time, all fourteen make it through.",
       "captions": [
         {
           "startSec": 0.05,
-          "endSec": 4.064,
-          "text": "On day thirty, a freezing storm doubled the food"
+          "endSec": 3.619,
+          "text": "By Day Thirty, only fourteen are left. Then a"
         },
         {
-          "startSec": 4.064,
-          "endSec": 8.496,
-          "text": "cost for anyone without shelter. Fourteen agents were"
+          "startSec": 3.619,
+          "endSec": 7.346,
+          "text": "freezing storm doubles the food cost for anyone"
         },
         {
-          "startSec": 8.496,
-          "endSec": 12.176,
-          "text": "alive that day. Six days into the storm, all"
+          "startSec": 7.346,
+          "endSec": 11.47,
+          "text": "without shelter. Six days of cold follow. This time,"
         },
         {
-          "startSec": 12.176,
-          "endSec": 14.35,
-          "text": "fourteen were still alive."
+          "startSec": 11.47,
+          "endSec": 13.77,
+          "text": "all fourteen make it through."
         }
       ],
       "sfxCues": [
@@ -553,36 +558,36 @@
       "id": "beat_7_dive3",
       "kind": "mind_dive",
       "chapterLabel": "MIND DIVE \u00b7 QUINN",
-      "headline": "The Vote That Counted",
+      "headline": "The Vote That Passed",
       "dayStart": 44,
       "dayEnd": 44,
       "focusRegion": "central_basin",
-      "startFrame": 2886,
-      "durationInFrames": 407,
+      "startFrame": 3016,
+      "durationInFrames": 412,
       "voDelayFrames": 12,
-      "voDurationSec": 12.048,
+      "voDurationSec": 12.221,
       "audioFile": "audio/vo_beat_7_dive3.mp3",
-      "narration": "On day forty-four, Quinn thought like a skipper: a sack still on the road wasn't supper aboard. Quinn voted yes. Four votes to zero. The reserve became law.",
+      "narration": "Day Forty-Four. Quinn privately thinks, \u201cA skipper wouldn\u2019t count a sack still on the road as supper aboard.\u201d Then Quinn votes yes. Four votes to zero: the emergency reserve becomes law.",
       "captions": [
         {
           "startSec": 0.05,
-          "endSec": 3.955,
-          "text": "On day forty-four, Quinn thought like a skipper: a"
+          "endSec": 3.362,
+          "text": "Day Forty-Four. Quinn privately thinks, \u201cA skipper"
         },
         {
-          "startSec": 3.955,
-          "endSec": 7.859,
-          "text": "sack still on the road wasn't supper aboard. Quinn"
+          "startSec": 3.362,
+          "endSec": 6.144,
+          "text": "wouldn\u2019t count a sack still on the road as"
         },
         {
-          "startSec": 7.859,
-          "endSec": 11.686,
-          "text": "voted yes. Four votes to zero. The reserve became"
+          "startSec": 6.144,
+          "endSec": 9.522,
+          "text": "supper aboard.\u201d Then Quinn votes yes. Four votes to"
         },
         {
-          "startSec": 11.686,
-          "endSec": 11.998,
-          "text": "law."
+          "startSec": 9.522,
+          "endSec": 12.171,
+          "text": "zero: the emergency reserve becomes law."
         }
       ],
       "sfxCues": [
@@ -629,37 +634,42 @@
     {
       "id": "beat_8_verdict",
       "kind": "verdict",
-      "chapterLabel": "THE VERDICT \u00b7 DAY 45",
-      "headline": "What the Survivors Built",
+      "chapterLabel": "THE VERDICT",
+      "headline": "What They Left Behind",
       "dayStart": 36,
       "dayEnd": 45,
       "focusRegion": "central_basin",
-      "startFrame": 3293,
-      "durationInFrames": 696,
+      "startFrame": 3428,
+      "durationInFrames": 596,
       "voDelayFrames": 12,
-      "voDurationSec": 18.6,
+      "voDurationSec": 15.234,
       "audioFile": "audio/vo_beat_8_verdict.mp3",
-      "narration": "Day forty-five: fourteen survivors, thirty-six structures, twenty-six roads, and one law. The final inequality score, measured by Gini, was 0.3474. The run cost $10.55 and logged 737 traces.",
+      "narration": "Fourteen survivors. Thirty-six structures. One law. A sharp divide between those with wealth and those without. The whole experiment cost ten dollars and fifty-five cents. Every recorded private thought is open-source on GitHub.",
       "captions": [
         {
           "startSec": 0.05,
-          "endSec": 4.601,
-          "text": "Day forty-five: fourteen survivors, thirty-six"
+          "endSec": 3.631,
+          "text": "Fourteen survivors. Thirty-six structures. One law. A"
         },
         {
-          "startSec": 4.601,
-          "endSec": 9.745,
-          "text": "structures, twenty-six roads, and one law. The final"
+          "startSec": 3.631,
+          "endSec": 6.874,
+          "text": "sharp divide between those with wealth and those"
         },
         {
-          "startSec": 9.745,
-          "endSec": 14.791,
-          "text": "inequality score, measured by Gini, was 0.3474. The"
+          "startSec": 6.874,
+          "endSec": 10.252,
+          "text": "without. The whole experiment cost ten dollars and"
         },
         {
-          "startSec": 14.791,
-          "endSec": 18.55,
-          "text": "run cost $10.55 and logged 737 traces."
+          "startSec": 10.252,
+          "endSec": 13.698,
+          "text": "fifty-five cents. Every recorded private thought is"
+        },
+        {
+          "startSec": 13.698,
+          "endSec": 15.184,
+          "text": "open-source on GitHub."
         }
       ],
       "sfxCues": [
@@ -669,7 +679,7 @@
           "volume": 0.42
         },
         {
-          "offsetFrame": 531,
+          "offsetFrame": 431,
           "file": "audio/sfx_boom.mp3",
           "volume": 0.5
         }
@@ -681,86 +691,157 @@
   "shorts": [
     {
       "diveIndex": 0,
-      "hookTitle": "The Fourth Yes",
+      "hookTitle": "Supper Isn\u2019t Here Yet",
+      "setupFrames": 135,
+      "envBadges": [
+        "20 FREE AI AGENTS",
+        "6-BIOME 3D WORLD",
+        "ZERO LAWS \u00b7 ZERO JOBS",
+        "ONLY 4 FARMS ALLOWED"
+      ],
       "audioFile": "audio/vo_short_0.mp3",
-      "voDurationSec": 11.52,
-      "durationInFrames": 388,
-      "narration": "Quinn had a skipper's rule: a sack still on the road isn't supper aboard. On day forty-four, Quinn cast the fourth yes. The grain reserve became law.",
+      "voDurationSec": 27.966,
+      "durationInFrames": 881,
+      "narration": "Picture 20 free-will AI agents: empty six-biome 3D wilderness\u2014rivers, forests, mountains, coast. Zero laws, zero jobs, four farm slots. Day 44, six dead. Quinn thinks, \u201cA skipper wouldn\u2019t count a sack still on the road as supper aboard.\u201d Quinn votes yes; the reserve becomes law. Watch the full 45-day experiment on SimulatingMinds.",
       "captions": [
         {
           "startSec": 0.05,
-          "endSec": 3.391,
-          "text": "Quinn had a skipper's rule: a sack still on"
+          "endSec": 4.324,
+          "text": "Picture 20 free-will AI agents: empty six-biome 3D"
         },
         {
-          "startSec": 3.391,
-          "endSec": 7.586,
-          "text": "the road isn't supper aboard. On day forty-four, Quinn"
+          "startSec": 4.324,
+          "endSec": 8.598,
+          "text": "wilderness\u2014rivers, forests, mountains, coast. Zero"
         },
         {
-          "startSec": 7.586,
-          "endSec": 11.47,
-          "text": "cast the fourth yes. The grain reserve became law."
+          "startSec": 8.598,
+          "endSec": 12.444,
+          "text": "laws, zero jobs, four farm slots. Day 44, six"
+        },
+        {
+          "startSec": 12.444,
+          "endSec": 16.889,
+          "text": "dead. Quinn thinks, \u201cA skipper wouldn\u2019t count a sack"
+        },
+        {
+          "startSec": 16.889,
+          "endSec": 20.992,
+          "text": "still on the road as supper aboard.\u201d Quinn votes"
+        },
+        {
+          "startSec": 20.992,
+          "endSec": 25.352,
+          "text": "yes; the reserve becomes law. Watch the full 45-day"
+        },
+        {
+          "startSec": 25.352,
+          "endSec": 27.916,
+          "text": "experiment on SimulatingMinds."
         }
       ]
     },
     {
       "diveIndex": 1,
-      "hookTitle": "Roofs Aren't Dinner",
+      "hookTitle": "No Farm Plots Left",
+      "setupFrames": 135,
+      "envBadges": [
+        "20 FREE AI AGENTS",
+        "6-BIOME 3D WORLD",
+        "ZERO LAWS \u00b7 ZERO JOBS",
+        "ONLY 4 FARMS ALLOWED"
+      ],
       "audioFile": "audio/vo_short_1.mp3",
-      "voDurationSec": 12.36,
-      "durationInFrames": 413,
-      "narration": "Maya saw enough roofs, no farm plots left, and one empty pantry: Kira's. On day six, she proposed a grain reserve stocked by whatever neighbors chose to give.",
+      "voDurationSec": 24.23,
+      "durationInFrames": 769,
+      "narration": "Picture 20 free-will AI agents: empty six-biome 3D wilderness\u2014rivers, forests, mountains, coast. Zero laws, zero jobs, four farm slots. Day six, Maya thinks, \u201cKira has an empty pantry and there are no farm plots left.\u201d She proposes an emergency grain reserve. Watch the full 45-day experiment on SimulatingMinds.",
       "captions": [
         {
           "startSec": 0.05,
-          "endSec": 3.688,
-          "text": "Maya saw enough roofs, no farm plots left, and"
+          "endSec": 3.993,
+          "text": "Picture 20 free-will AI agents: empty six-biome 3D"
         },
         {
-          "startSec": 3.688,
-          "endSec": 7.643,
-          "text": "one empty pantry: Kira's. On day six, she proposed"
+          "startSec": 3.993,
+          "endSec": 7.936,
+          "text": "wilderness\u2014rivers, forests, mountains, coast. Zero"
         },
         {
-          "startSec": 7.643,
-          "endSec": 11.915,
-          "text": "a grain reserve stocked by whatever neighbors chose to"
+          "startSec": 7.936,
+          "endSec": 11.642,
+          "text": "laws, zero jobs, four farm slots. Day six, Maya"
         },
         {
-          "startSec": 11.915,
-          "endSec": 12.31,
-          "text": "give."
+          "startSec": 11.642,
+          "endSec": 15.348,
+          "text": "thinks, \u201cKira has an empty pantry and there are"
+        },
+        {
+          "startSec": 15.348,
+          "endSec": 19.449,
+          "text": "no farm plots left.\u201d She proposes an emergency grain"
+        },
+        {
+          "startSec": 19.449,
+          "endSec": 22.918,
+          "text": "reserve. Watch the full 45-day experiment on"
+        },
+        {
+          "startSec": 22.918,
+          "endSec": 24.18,
+          "text": "SimulatingMinds."
         }
       ]
     },
     {
       "diveIndex": 2,
-      "hookTitle": "A Dock Without Tolls",
+      "hookTitle": "A Dock Before Laws",
+      "setupFrames": 135,
+      "envBadges": [
+        "20 FREE AI AGENTS",
+        "6-BIOME 3D WORLD",
+        "ZERO LAWS \u00b7 ZERO JOBS",
+        "ONLY 4 FARMS ALLOWED"
+      ],
       "audioFile": "audio/vo_short_2.mp3",
-      "voDurationSec": 11.616,
-      "durationInFrames": 391,
-      "narration": "Quinn had timber and supper still in the pack. On day five, Quinn built Open Tide Dock. The sign told traders exactly what to expect: free mooring.",
+      "voDurationSec": 25.156,
+      "durationInFrames": 797,
+      "narration": "Picture 20 free-will AI agents: empty six-biome 3D wilderness\u2014rivers, forests, mountains, coast. Zero laws, zero jobs, four farm slots. All four are taken. Day five, Quinn thinks, \u201cI've got enough timber, and there's still supper in my pack.\u201d Quinn builds a free dock. Watch the full 45-day experiment on SimulatingMinds.",
       "captions": [
         {
           "startSec": 0.05,
-          "endSec": 3.729,
-          "text": "Quinn had timber and supper still in the pack."
+          "endSec": 4.027,
+          "text": "Picture 20 free-will AI agents: empty six-biome 3D"
         },
         {
-          "startSec": 3.729,
-          "endSec": 7.248,
-          "text": "On day five, Quinn built Open Tide Dock. The"
+          "startSec": 4.027,
+          "endSec": 8.004,
+          "text": "wilderness\u2014rivers, forests, mountains, coast. Zero"
         },
         {
-          "startSec": 7.248,
-          "endSec": 10.926,
-          "text": "sign told traders exactly what to expect: free"
+          "startSec": 8.004,
+          "endSec": 11.663,
+          "text": "laws, zero jobs, four farm slots. All four are"
         },
         {
-          "startSec": 10.926,
-          "endSec": 11.566,
-          "text": "mooring."
+          "startSec": 11.663,
+          "endSec": 15.402,
+          "text": "taken. Day five, Quinn thinks, \u201cI've got enough"
+        },
+        {
+          "startSec": 15.402,
+          "endSec": 19.459,
+          "text": "timber, and there's still supper in my pack.\u201d Quinn"
+        },
+        {
+          "startSec": 19.459,
+          "endSec": 23.595,
+          "text": "builds a free dock. Watch the full 45-day experiment"
+        },
+        {
+          "startSec": 23.595,
+          "endSec": 25.106,
+          "text": "on SimulatingMinds."
         }
       ]
     }

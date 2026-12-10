@@ -18,9 +18,15 @@ To test how 20 free-will GPT-6.2 agents behave under genuine survival pressure, 
 - **Total Live GPT-6.2 Cost:** **\$10.55** across **737 auditable traces** (`0` API errors; final Gini **0.347**).
 
 ### Fern / Veritasium Audio-Scored Documentary Pipeline (`tools/build_episode_audio.py`)
-- **Automated Script & Expressive Voiceover:** `gpt-6.2-sol` authors a factual 9-beat documentary script + 3 vertical Short scripts directly from `traces.jsonl`; OpenAI `gpt-4o-mini-tts` synthesizes frame-timed narration MP3s with synced captions.
-- **100% Copyright-Free Procedural Sound Design:** Synthesizes a seamless D-minor dark-synth tension score (`score_bed.mp3`) + sub-bass boom drops, air-sweep whooshes, drought/storm sonar alerts, gavel hits, and UI telemetry ticks layered via `@remotion/media` `<Audio>`.
-- **Multi-Angle 3D Director:** Cold-open flash montage, 2.8s multi-biome camera cuts, building construction pop-in springs, live bottom-left agent quote ticker, drought/storm atmospheric grading, and glowing Mind-Dive causal trace cards.
+- **High-Energy Broadcast Voiceover:** `gpt-6.2-sol` authors a factual 9-beat documentary script + 3 self-contained vertical Short scripts directly from `traces.jsonl`; OpenAI `gpt-4o-mini-tts` (`verse` voice) synthesizes energetic narration mastered via FFmpeg (`atempo=1.06`, 3.6 kHz presence EQ, compression, `-15 LUFS`) with synced captions.
+- **100% Copyright-Free Procedural Sound Design:** Synthesizes a driving 108 BPM D-minor dark-synth tension score (`score_bed.mp3`) + sub-bass boom drops, air-sweep whooshes, drought/storm sonar alerts, gavel hits, and UI telemetry ticks layered via `@remotion/media` `<Audio>`.
+- **Multi-Angle 3D Director & Self-Contained Shorts:** Cold-open flash montage, ~2.8s multi-biome camera cuts, building construction pop-in springs, live bottom-left agent quote ticker, drought/storm atmospheric grading, glowing Mind-Dive causal trace cards, and 4.5s wide 6-biome premise intros on every YouTube Short.
+
+### Self-Contained 9:16 YouTube Short Premise Hook (`MindDiveShort`, 25–29s)
+<p align="center">
+  <img src="docs/previews/short_hook.png" alt="Short 6-Biome Premise Hook" width="340" />
+  <img src="docs/previews/short_mind_dive.png" alt="Short Mind Dive Reveal" width="340" />
+</p>
 
 ### Cold-Open Hook (`MindWorldEpisode`, 2m 13s Scored Documentary)
 ![Documentary Cold Open Hook](docs/previews/episode_hook.png)
@@ -142,7 +148,8 @@ To run a rich 20-agent multi-week civilization cleanly inside a **\$35–\$50** 
 - [x] **Commit 4 — Free-Will Cognitive Engine & Causal Trace Logger:** Zero-forced-role Python simulation (`sim/mindworld_sim/`), fog-of-war region discovery, open-ended building/speech/trade/institution-voting tools, `traces.jsonl` causal logger, 3-tier GPT-6.2 Cognitive Router, `BudgetGuard` (`--max-usd` + `--resume`), and emergent analytics (`metrics.json` + `mind_dives.json`).
 - [x] **Commit 5 — Cinematic "Mind Dive" Video Renderer:** Wired real `world_timeline.json`, `metrics.json`, and `mind_dives.json` straight into Remotion (`MindWorldEpisode`, `MindDiveShort`, `EpisodeThumbnail`), added 3D Mind-Dive beacon camera swoops, glassmorphic `PERCEIVED -> THOUGHT -> ACTION -> OUTCOME` causal trace cards, `@remotion/paths` animated Gini telemetry outro, `tools/sync_run.py`, and `tools/clean_voiceover.sh`.
 - [x] **Commit 6 — Episode 1 Live GPT-6.2 Experiment:** Hardened the live GPT-6.2 engine (strict structured output schema, reasoning token budgets, calibrated 3-tier router, case-insensitive agent resolution), ran the 20-agent × 45-day live civilization (`ep01_live`, **\$7.89 total spend**, 900 traces, 0 errors, 92 structures, 3/3 enacted laws), and published the complete raw open-source dataset under `data/ep01_live/`.
-- [x] **Commit 7 — High-Stakes Scarcity Experiment & Fern/Veritasium Audio-Scored Documentary Engine** *(this commit)*: Added natural ecological scarcity (`scarcity` preset: 4-farm cap, Great Drought + Freezing Storm shocks, wider 3D spacing), ran `ep01_scarcity` (**\$10.55**, 737 traces, 6 deaths, 14/20 survivors, Day 44 reserve enactment), built `tools/build_episode_audio.py` (`gpt-4o-mini-tts` narration + procedural dark-synth score & SFX), and upgraded Remotion with cold-open flash cuts, multi-biome director, crisis grading, live quote ticker, and synced subtitles.
+- [x] **Commit 7 — High-Stakes Scarcity Experiment & Fern/Veritasium Audio-Scored Documentary Engine:** Added natural ecological scarcity (`scarcity` preset: 4-farm cap, Great Drought + Freezing Storm shocks, wider 3D spacing), ran `ep01_scarcity` (**\$10.55**, 737 traces, 6 deaths, 14/20 survivors, Day 44 reserve enactment), built `tools/build_episode_audio.py`, and upgraded Remotion with cold-open flash cuts, multi-biome director, crisis grading, live quote ticker, and synced subtitles.
+- [x] **Commit 8 — High-Energy Broadcast Voice Mastering & Self-Contained 3D Short Intros** *(this commit)*: Upgraded `gpt-4o-mini-tts` to energetic `verse` voice + FFmpeg studio broadcast mastering (`-15 LUFS`, presence EQ, compression) + driving 108 BPM dark-synth score, and added a 4.5s wide 6-biome 3D Premise & Environment Cold Open (`20 FREE AI AGENTS · 6-BIOME 3D WORLD · ZERO LAWS · ONLY 4 FARMS`) to every vertical Short.
 
 ---
 

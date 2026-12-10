@@ -58,7 +58,13 @@ class BeatDraft(BaseModel):
 class ShortDraft(BaseModel):
     dive_index: int
     hook_title: str = Field(description="Punchy 3-5 word Short hook title")
-    narration: str = Field(description="Punchy 24-34 word vertical Short voiceover narration")
+    narration: str = Field(
+        description=(
+            "Self-contained 45-60 word vertical Short voiceover: (1) 15-20 word premise explaining what happens when you leave "
+            "20 free-will AI agents in an empty 6-biome 3D wilderness with zero laws, zero jobs, and only 4 farms, "
+            "(2) the dramatic twist & real agent private thought, (3) crisp CTA to @SimulatingMinds."
+        )
+    )
 
 
 class DocumentaryScript(BaseModel):
@@ -147,49 +153,51 @@ def synthesize_procedural_sound_pack(audio_dir: Path) -> None:
     audio_dir.mkdir(parents=True, exist_ok=True)
     rng = random.Random(42)
 
-    # 1. score_bed.mp3 — 160s seamless dark-ambient D-minor sci-fi tension pulse (96 BPM)
+    # 1. score_bed.mp3 — 160s seamless driving 108 BPM dark-synth tension pulse
     dur_s = 160.0
     n_score = int(dur_s * SAMPLE_RATE)
     left = [0.0] * n_score
     right = [0.0] * n_score
     # D-minor atmospheric arpeggio frequencies (D2, A2, F3, A3, E3, D3, C3, A2)
     arp = [73.42, 110.0, 174.61, 220.0, 164.81, 146.83, 130.81, 110.0]
-    beat_sec = 60.0 / 96.0  # 0.625s per quarter, 0.3125s per eighth
+    beat_sec = 60.0 / 108.0  # crisp driving 108 BPM
     step_sec = beat_sec / 2.0
 
     for i in range(n_score):
         t = i / SAMPLE_RATE
         # Seamless fade at very ends
         fade = 1.0
-        if t < 1.2:
-            fade = t / 1.2
+        if t < 1.0:
+            fade = t / 1.0
         elif t > dur_s - 2.0:
             fade = max(0.0, (dur_s - t) / 2.0)
 
-        # Warm sub-bass D1/D2 drone with slow breathing LFO
-        lfo = 0.65 + 0.35 * math.sin(2.0 * math.pi * 0.08 * t)
+        # Tight sub-bass D1/D2 drone + muted rhythmic kick thump on quarter beats
+        beat_t = t % beat_sec
+        kick = 0.28 * math.sin(2.0 * math.pi * (95.0 * math.exp(-beat_t * 20.0) + 42.0) * beat_t) * math.exp(-beat_t * 14.0)
+        lfo = 0.65 + 0.35 * math.sin(2.0 * math.pi * 0.12 * t)
         drone = (
-            0.38 * math.sin(2.0 * math.pi * 36.71 * t)
-            + 0.24 * math.sin(2.0 * math.pi * 73.42 * t + 0.2 * math.sin(0.5 * t))
+            0.34 * math.sin(2.0 * math.pi * 36.71 * t)
+            + 0.22 * math.sin(2.0 * math.pi * 73.42 * t + 0.2 * math.sin(0.7 * t))
             + 0.12 * math.sin(2.0 * math.pi * 110.0 * t)
         ) * lfo
 
-        # Subtle muted pulsing analog bass/arp heartbeat
+        # Punchier pulsing analog bass/arp heartbeat
         step_idx = int(t / step_sec)
         step_t = t - step_idx * step_sec
-        env = math.exp(-step_t * 11.0) * (1.0 - math.exp(-step_t * 120.0))
+        env = math.exp(-step_t * 13.0) * (1.0 - math.exp(-step_t * 160.0))
         note_f = arp[step_idx % len(arp)]
-        pulse_l = 0.22 * env * (
-            0.7 * math.sin(2.0 * math.pi * note_f * t)
-            + 0.3 * math.sin(2.0 * math.pi * note_f * 2.0 * t)
+        pulse_l = 0.28 * env * (
+            0.65 * math.sin(2.0 * math.pi * note_f * t)
+            + 0.35 * math.sin(2.0 * math.pi * note_f * 2.0 * t)
         )
-        pulse_r = 0.22 * env * (
-            0.7 * math.sin(2.0 * math.pi * note_f * t + 0.35)
-            + 0.3 * math.sin(2.0 * math.pi * note_f * 2.0 * t + 0.7)
+        pulse_r = 0.28 * env * (
+            0.65 * math.sin(2.0 * math.pi * note_f * t + 0.35)
+            + 0.35 * math.sin(2.0 * math.pi * note_f * 2.0 * t + 0.7)
         )
 
         # Airy sci-fi shimmer pad (D4 + F4 + A4 soft detuned)
-        pad_swell = 0.5 + 0.5 * math.sin(2.0 * math.pi * 0.0625 * t - 1.1)
+        pad_swell = 0.5 + 0.5 * math.sin(2.0 * math.pi * 0.08 * t - 1.1)
         pad_l = 0.08 * pad_swell * (
             math.sin(2.0 * math.pi * 293.66 * t)
             + 0.7 * math.sin(2.0 * math.pi * 349.23 * t)
@@ -201,8 +209,8 @@ def synthesize_procedural_sound_pack(audio_dir: Path) -> None:
             + 0.5 * math.sin(2.0 * math.pi * 441.1 * t)
         )
 
-        left[i] = (drone + pulse_l + pad_l) * fade
-        right[i] = (drone + pulse_r + pad_r) * fade
+        left[i] = (drone + kick + pulse_l + pad_l) * fade
+        right[i] = (drone + kick + pulse_r + pad_r) * fade
 
     score_wav = audio_dir / "_tmp_score.wav"
     _write_stereo_wav(score_wav, left, right)
@@ -387,25 +395,57 @@ def _pick_live_callouts(traces: list[dict], day_start: int, day_end: int, limit:
     return sorted(picked, key=lambda c: c["day"])
 
 
+def _master_vo_mp3(raw_path: Path, out_path: Path) -> None:
+    """Apply crisp YouTube broadcast vocal chain: slight tempo lift, presence EQ, compression, -15 LUFS."""
+    af = (
+        "atempo=1.06,"
+        "highpass=f=85,"
+        "equalizer=f=3600:width_type=q:width=1.4:g=3.0,"
+        "acompressor=threshold=-18dB:ratio=3:attack=5:release=60,"
+        "loudnorm=I=-15:TP=-1.5:LRA=8"
+    )
+    subprocess.run(
+        [
+            "ffmpeg",
+            "-y",
+            "-loglevel",
+            "error",
+            "-i",
+            str(raw_path),
+            "-af",
+            af,
+            "-codec:a",
+            "libmp3lame",
+            "-b:a",
+            "160k",
+            str(out_path),
+        ],
+        check=True,
+    )
+    raw_path.unlink(missing_ok=True)
+
+
 def _synthesize_tts(client: OpenAI, text: str, out_path: Path, instructions: str) -> None:
+    raw_path = out_path.with_name(f"_raw_{out_path.name}")
     try:
         with client.audio.speech.with_streaming_response.create(
             model="gpt-4o-mini-tts",
-            voice="onyx",
+            voice="verse",
             input=text,
             instructions=instructions,
             response_format="mp3",
         ) as resp:
-            resp.stream_to_file(out_path)
+            resp.stream_to_file(raw_path)
     except Exception as exc:
         print(f"[tts] gpt-4o-mini-tts fallback to tts-1-hd ({type(exc).__name__}: {str(exc)[:100]})")
         with client.audio.speech.with_streaming_response.create(
             model="tts-1-hd",
-            voice="onyx",
+            voice="echo",
             input=text,
             response_format="mp3",
         ) as resp:
-            resp.stream_to_file(out_path)
+            resp.stream_to_file(raw_path)
+    _master_vo_mp3(raw_path, out_path)
 
 
 def build_episode_audio(run_id: str) -> None:
@@ -508,21 +548,29 @@ def build_episode_audio(run_id: str) -> None:
             {
                 "role": "system",
                 "content": (
-                    "You are the lead writer for @SimulatingMinds, crafting suspenseful sci-fi AI documentaries "
-                    "in the exact style of Fern and Veritasium. Write crisp, gripping, 100% factual narration "
+                    "You are the lead writer for @SimulatingMinds, crafting gripping, high-energy sci-fi AI documentaries "
+                    "in the style of Veritasium, Cleo Abram, and Fern. Write punchy, vivid, 100% factual spoken narration "
                     "grounded ONLY in the provided simulation chronicle JSON. Never invent events that did not happen.\n\n"
                     "Produce EXACTLY 9 beats in chronological order:\n"
-                    "1. id='beat_0_hook', kind='hook', day_start=1, day_end=45 (Cold-open hook: 20 AI agents, zero laws, only 4 farms can exist, two deadly shocks, tease the wildest real twist in 25-32 words)\n"
-                    "2. id='beat_1_landgrab', kind='timelapse', day_start=1, day_end=13 (Act I: The Land Grab — who grabbed the 4 farms, first discoveries, early tension)\n"
+                    "1. id='beat_0_hook', kind='hook', day_start=1, day_end=45 (High-energy cold open, 30-38 words: explicitly state the environment — "
+                    "'What happens when you drop 20 free-will AI agents into an untouched six-biome 3D wilderness—rivers, forests, mountains, and coast—with zero laws, zero jobs, and room for only four farms?' "
+                    "plus tease the 6 deaths, 2 deadly disasters, and recorded private thoughts!)\n"
+                    "2. id='beat_1_landgrab', kind='timelapse', day_start=1, day_end=13 (Act I: The Land Grab — who grabbed all 4 farms by Day 3, first discoveries, early tension)\n"
                     "3. id='beat_2_dive1', kind='mind_dive' (Pick a real trace_id from mind_dives around Days 1-13! Introduce the agent's secret thought)\n"
-                    "4. id='beat_3_drought', kind='crisis_drought', day_start=14, day_end=19 (Act II: The Great Drought — farms yield zero, hunger & tension)\n"
-                    "5. id='beat_4_dive2', kind='mind_dive' (Pick a dramatic real trace_id from mind_dives around Days 14-29, prioritizing conflict/theft/law vote!)\n"
+                    "4. id='beat_3_drought', kind='crisis_drought', day_start=14, day_end=19 (Act II: The Great Drought — farms yield zero, hunger & deaths)\n"
+                    "5. id='beat_4_dive2', kind='mind_dive' (Pick a dramatic real trace_id from mind_dives around Days 14-29!)\n"
                     "6. id='beat_5_expansion', kind='timelapse', day_start=20, day_end=29 (Act III: Factions & Frontiers — outer regions, markets, watchtowers, inequality)\n"
                     "7. id='beat_6_storm', kind='crisis_storm', day_start=30, day_end=35 (Act IV: Freezing Point — freezing storm doubles food cost without shelter)\n"
                     "8. id='beat_7_dive3', kind='mind_dive' (Pick a climactic real trace_id from mind_dives around Days 30-45!)\n"
-                    "9. id='beat_8_verdict', kind='verdict', day_start=36, day_end=45 (The Verdict — final survivors, structures, laws, Gini, total USD spend, open-source traces)\n\n"
-                    "Also write 3 punchy vertical Short scripts (dive_index 0, 1, 2) matching mind_dives[0..2].\n"
-                    "Keep every beat narration tight (20-34 words) so the whole documentary moves fast and hits hard (~110-140s)."
+                    "9. id='beat_8_verdict', kind='verdict', day_start=36, day_end=45 (The Verdict — dramatic human storytelling: final survivors, structures, laws, "
+                    "a sharp wealth divide [DO NOT read 4-decimal Gini numbers aloud!], total cost of just ten dollars and fifty-five cents, and every private thought open-source on GitHub!)\n\n"
+                    "CRITICAL FOR THE 3 VERTICAL SHORTS (dive_index 0, 1, 2 matching mind_dives[0..2]):\n"
+                    "Every Short will be seen by a COLD viewer who knows NOTHING about this project!\n"
+                    "Write 48-60 punchy spoken words per Short following this EXACT 3-part structure:\n"
+                    "  Part A (Premise & Environment Hook, ~16-20 words): Explicitly say what happens when you leave 20 free-will AI agents inside an empty 6-biome 3D wilderness (rivers, forests, mountains, coast) with zero laws, zero jobs, and room for only 4 farms!\n"
+                    "  Part B (The Twist & Mind Dive, ~24-30 words): Name the agent, day, real stakes (e.g., 4 monopolists took every farm / 6 agents starved in the drought), and quote their real private thought & decision!\n"
+                    "  Part C (Punchy Closer, ~8-12 words): Crisp closer inviting viewers to watch the full 45-day experiment on SimulatingMinds.\n"
+                    "Keep every main beat tight (22-36 words) with natural dramatic punch — zero dry spreadsheet phrasing."
                 ),
             },
             {
@@ -543,9 +591,9 @@ def build_episode_audio(run_id: str) -> None:
     synthesize_procedural_sound_pack(audio_dir)
 
     tts_instructions = (
-        "Speak like a suspenseful, analytical sci-fi documentary narrator in the style of Fern or Veritasium. "
-        "Deep calm authority, crisp articulation, brief dramatic pauses before twists, quiet intensity during crises, "
-        "never cheesy or overly hyped."
+        "Speak with lively, gripping YouTube documentary energy in the style of Veritasium and Cleo Abram at peak suspense. "
+        "Bright vocal dynamics, crisp enthusiastic pacing, sharp vocal punch on numbers and plot twists, "
+        "real curiosity and rising urgency during crises — never flat, monotone, or sleepy."
     )
 
     dive_by_id = {d["trace_id"]: d for d in mind_dives}
@@ -686,11 +734,18 @@ def build_episode_audio(run_id: str) -> None:
         print(f"[tts] Synthesizing {short_mp3}...")
         _synthesize_tts(client, narration, audio_dir / short_mp3, tts_instructions)
         s_dur = _ffprobe_duration(audio_dir / short_mp3)
-        s_frames = max(360, int(math.ceil((s_dur + 1.4) * FPS)))
+        s_frames = max(480, int(math.ceil((s_dur + 1.4) * FPS)))
         shorts_meta.append(
             {
                 "diveIndex": idx,
                 "hookTitle": hook_title,
+                "setupFrames": 135,
+                "envBadges": [
+                    "20 FREE AI AGENTS",
+                    "6-BIOME 3D WORLD",
+                    "ZERO LAWS · ZERO JOBS",
+                    "ONLY 4 FARMS ALLOWED",
+                ],
                 "audioFile": f"audio/{short_mp3}",
                 "voDurationSec": round(s_dur, 3),
                 "durationInFrames": s_frames,
