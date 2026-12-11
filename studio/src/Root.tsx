@@ -21,10 +21,39 @@ import {
   getShortDurationFrames,
 } from "./compositions/MindWorldEpisode";
 import { StillBenchLeaderboard, StillBenchPareto } from "./compositions/BenchCharts";
+import { BenchEpisode, getBenchEpisodeDurationFrames } from "./compositions/BenchEpisode";
+import { BenchShort, getBenchShortDurationFrames } from "./compositions/BenchShort";
+import { BenchThumbnail } from "./compositions/BenchThumbnail";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="BenchEpisode"
+        component={BenchEpisode}
+        durationInFrames={getBenchEpisodeDurationFrames()}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="BenchShort"
+        component={BenchShort}
+        durationInFrames={getBenchShortDurationFrames(0)}
+        calculateMetadata={({ props }) => ({
+          durationInFrames: getBenchShortDurationFrames(Number(props.shortIndex ?? 0)),
+        })}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ shortIndex: 0 }}
+      />
+      <Still
+        id="BenchThumbnail"
+        component={BenchThumbnail}
+        width={1280}
+        height={720}
+      />
       <Composition
         id="MindWorldEpisode"
         component={MindWorldEpisode}

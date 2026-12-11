@@ -1,0 +1,4326 @@
+{
+  "fps": 30,
+  "transitionFrames": 10,
+  "episodeTitle": "The Four-Cent AI That Beat OpenAI\u2019s $4.42 Flagship",
+  "scoreFile": "audio_bench/bench_score.mp3",
+  "totalFrames": 4872,
+  "totalDurationSec": 162.4,
+  "estimatedBuildApiUsd": 0.1014,
+  "beats": [
+    {
+      "id": "b00_hook",
+      "kind": "hook_slam",
+      "chapterLabel": "ACT I \u00b7 THE UPSET",
+      "headline": "Four Cents Beat Flagship",
+      "narration": "We paid four dollars forty-two a run for OpenAI\u2019s flagship to steer a starving 3D civilization. A four-cent model beat it. Eight models. Fourteen runs. No scripted jobs or laws. And the most expensive civilization finished with just half its people alive.",
+      "audioFile": "audio_bench/vo_b00_hook.mp3",
+      "voDelayFrames": 4,
+      "voDurationSec": 14.934,
+      "startFrame": 0,
+      "durationInFrames": 471,
+      "captionPages": [
+        {
+          "startSec": 0.0,
+          "endSec": 1.72,
+          "words": [
+            {
+              "text": "We",
+              "startSec": 0.0,
+              "endSec": 0.3
+            },
+            {
+              "text": "paid",
+              "startSec": 0.3,
+              "endSec": 0.5
+            },
+            {
+              "text": "4",
+              "startSec": 0.5,
+              "endSec": 0.94
+            },
+            {
+              "text": "42",
+              "startSec": 0.94,
+              "endSec": 1.72
+            }
+          ]
+        },
+        {
+          "startSec": 1.72,
+          "endSec": 3.24,
+          "words": [
+            {
+              "text": "a",
+              "startSec": 1.72,
+              "endSec": 1.96
+            },
+            {
+              "text": "run",
+              "startSec": 1.96,
+              "endSec": 2.08
+            },
+            {
+              "text": "for",
+              "startSec": 2.08,
+              "endSec": 2.52
+            },
+            {
+              "text": "OpenAI's",
+              "startSec": 2.52,
+              "endSec": 3.24
+            }
+          ]
+        },
+        {
+          "startSec": 3.24,
+          "endSec": 4.56,
+          "words": [
+            {
+              "text": "flagship",
+              "startSec": 3.24,
+              "endSec": 3.6
+            },
+            {
+              "text": "to",
+              "startSec": 3.6,
+              "endSec": 4.12
+            },
+            {
+              "text": "steer",
+              "startSec": 4.12,
+              "endSec": 4.24
+            },
+            {
+              "text": "a",
+              "startSec": 4.24,
+              "endSec": 4.56
+            }
+          ]
+        },
+        {
+          "startSec": 4.56,
+          "endSec": 5.82,
+          "words": [
+            {
+              "text": "starving",
+              "startSec": 4.56,
+              "endSec": 4.8
+            },
+            {
+              "text": "3D",
+              "startSec": 4.8,
+              "endSec": 5.28
+            },
+            {
+              "text": "civilization",
+              "startSec": 5.28,
+              "endSec": 5.82
+            }
+          ]
+        },
+        {
+          "startSec": 6.18,
+          "endSec": 7.08,
+          "words": [
+            {
+              "text": "A",
+              "startSec": 6.18,
+              "endSec": 6.32
+            },
+            {
+              "text": "four",
+              "startSec": 6.32,
+              "endSec": 6.66
+            },
+            {
+              "text": "cent",
+              "startSec": 6.66,
+              "endSec": 6.82
+            },
+            {
+              "text": "model",
+              "startSec": 6.82,
+              "endSec": 7.08
+            }
+          ]
+        },
+        {
+          "startSec": 7.08,
+          "endSec": 8.2,
+          "words": [
+            {
+              "text": "beat",
+              "startSec": 7.08,
+              "endSec": 7.36
+            },
+            {
+              "text": "it",
+              "startSec": 7.36,
+              "endSec": 7.58
+            },
+            {
+              "text": "Eight",
+              "startSec": 7.76,
+              "endSec": 7.88
+            },
+            {
+              "text": "models",
+              "startSec": 7.88,
+              "endSec": 8.2
+            }
+          ]
+        },
+        {
+          "startSec": 8.68,
+          "endSec": 10.52,
+          "words": [
+            {
+              "text": "Fourteen",
+              "startSec": 8.68,
+              "endSec": 8.98
+            },
+            {
+              "text": "runs",
+              "startSec": 8.98,
+              "endSec": 9.26
+            },
+            {
+              "text": "No",
+              "startSec": 9.64,
+              "endSec": 9.82
+            },
+            {
+              "text": "scripted",
+              "startSec": 9.82,
+              "endSec": 10.52
+            }
+          ]
+        },
+        {
+          "startSec": 10.52,
+          "endSec": 11.42,
+          "words": [
+            {
+              "text": "jobs",
+              "startSec": 10.52,
+              "endSec": 10.6
+            },
+            {
+              "text": "or",
+              "startSec": 10.52,
+              "endSec": 10.72
+            },
+            {
+              "text": "laws",
+              "startSec": 10.72,
+              "endSec": 10.96
+            },
+            {
+              "text": "And",
+              "startSec": 11.3,
+              "endSec": 11.42
+            }
+          ]
+        },
+        {
+          "startSec": 11.42,
+          "endSec": 12.74,
+          "words": [
+            {
+              "text": "the",
+              "startSec": 11.42,
+              "endSec": 11.52
+            },
+            {
+              "text": "most",
+              "startSec": 11.52,
+              "endSec": 11.74
+            },
+            {
+              "text": "expensive",
+              "startSec": 11.74,
+              "endSec": 12.16
+            },
+            {
+              "text": "civilization",
+              "startSec": 12.16,
+              "endSec": 12.74
+            }
+          ]
+        },
+        {
+          "startSec": 12.74,
+          "endSec": 13.98,
+          "words": [
+            {
+              "text": "finished",
+              "startSec": 12.74,
+              "endSec": 13.28
+            },
+            {
+              "text": "with",
+              "startSec": 13.28,
+              "endSec": 13.52
+            },
+            {
+              "text": "just",
+              "startSec": 13.52,
+              "endSec": 13.9
+            },
+            {
+              "text": "half",
+              "startSec": 13.9,
+              "endSec": 13.98
+            }
+          ]
+        },
+        {
+          "startSec": 13.98,
+          "endSec": 14.72,
+          "words": [
+            {
+              "text": "its",
+              "startSec": 13.98,
+              "endSec": 14.16
+            },
+            {
+              "text": "people",
+              "startSec": 14.16,
+              "endSec": 14.38
+            },
+            {
+              "text": "alive",
+              "startSec": 14.38,
+              "endSec": 14.72
+            }
+          ]
+        }
+      ],
+      "extraClips": [],
+      "sfxCues": [
+        {
+          "offsetFrame": 2,
+          "file": "audio_bench/sfx_slam.mp3",
+          "volume": 0.72
+        },
+        {
+          "offsetFrame": 226,
+          "file": "audio_bench/sfx_pop.mp3",
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "b01_arena",
+      "kind": "arena_3d",
+      "chapterLabel": "ACT I \u00b7 THE ARENA",
+      "headline": "Three Farms. Two Disasters.",
+      "narration": "Drop sixteen autonomous agents into a 3D world with six biomes. Give them twenty-five days, no assigned jobs, no starting laws, and room for just three farms. Then hit every civilization with the same two shocks \u2014 Great Drought on Day Ten, Freezing Storm on Day Nineteen.",
+      "audioFile": "audio_bench/vo_b01_arena.mp3",
+      "voDelayFrames": 8,
+      "voDurationSec": 16.69,
+      "startFrame": 461,
+      "durationInFrames": 527,
+      "captionPages": [
+        {
+          "startSec": 0.0,
+          "endSec": 2.0,
+          "words": [
+            {
+              "text": "Drop",
+              "startSec": 0.0,
+              "endSec": 0.26
+            },
+            {
+              "text": "16",
+              "startSec": 0.26,
+              "endSec": 0.88
+            },
+            {
+              "text": "Autonomous",
+              "startSec": 0.88,
+              "endSec": 1.7
+            },
+            {
+              "text": "Agents",
+              "startSec": 1.7,
+              "endSec": 2.0
+            }
+          ]
+        },
+        {
+          "startSec": 2.0,
+          "endSec": 3.3,
+          "words": [
+            {
+              "text": "into",
+              "startSec": 2.0,
+              "endSec": 2.46
+            },
+            {
+              "text": "a",
+              "startSec": 2.46,
+              "endSec": 2.66
+            },
+            {
+              "text": "3D",
+              "startSec": 2.66,
+              "endSec": 3.0
+            },
+            {
+              "text": "world",
+              "startSec": 3.0,
+              "endSec": 3.3
+            }
+          ]
+        },
+        {
+          "startSec": 3.3,
+          "endSec": 4.92,
+          "words": [
+            {
+              "text": "with",
+              "startSec": 3.3,
+              "endSec": 3.68
+            },
+            {
+              "text": "6",
+              "startSec": 3.68,
+              "endSec": 4.02
+            },
+            {
+              "text": "biomes",
+              "startSec": 4.02,
+              "endSec": 4.42
+            },
+            {
+              "text": "Give",
+              "startSec": 4.84,
+              "endSec": 4.92
+            }
+          ]
+        },
+        {
+          "startSec": 4.84,
+          "endSec": 6.32,
+          "words": [
+            {
+              "text": "them",
+              "startSec": 4.84,
+              "endSec": 4.98
+            },
+            {
+              "text": "25",
+              "startSec": 4.98,
+              "endSec": 5.5
+            },
+            {
+              "text": "days",
+              "startSec": 5.5,
+              "endSec": 5.78
+            },
+            {
+              "text": "no",
+              "startSec": 6.16,
+              "endSec": 6.32
+            }
+          ]
+        },
+        {
+          "startSec": 6.32,
+          "endSec": 7.78,
+          "words": [
+            {
+              "text": "assigned",
+              "startSec": 6.32,
+              "endSec": 6.6
+            },
+            {
+              "text": "jobs",
+              "startSec": 6.6,
+              "endSec": 6.9
+            },
+            {
+              "text": "no",
+              "startSec": 7.28,
+              "endSec": 7.54
+            },
+            {
+              "text": "starting",
+              "startSec": 7.54,
+              "endSec": 7.78
+            }
+          ]
+        },
+        {
+          "startSec": 7.78,
+          "endSec": 8.88,
+          "words": [
+            {
+              "text": "laws",
+              "startSec": 7.78,
+              "endSec": 8.1
+            },
+            {
+              "text": "and",
+              "startSec": 8.36,
+              "endSec": 8.62
+            },
+            {
+              "text": "room",
+              "startSec": 8.62,
+              "endSec": 8.7
+            },
+            {
+              "text": "for",
+              "startSec": 8.64,
+              "endSec": 8.88
+            }
+          ]
+        },
+        {
+          "startSec": 8.88,
+          "endSec": 10.46,
+          "words": [
+            {
+              "text": "just",
+              "startSec": 8.88,
+              "endSec": 9.18
+            },
+            {
+              "text": "3",
+              "startSec": 9.18,
+              "endSec": 9.6
+            },
+            {
+              "text": "farms",
+              "startSec": 9.6,
+              "endSec": 9.84
+            },
+            {
+              "text": "Then",
+              "startSec": 10.26,
+              "endSec": 10.46
+            }
+          ]
+        },
+        {
+          "startSec": 10.66,
+          "endSec": 11.66,
+          "words": [
+            {
+              "text": "hit",
+              "startSec": 10.66,
+              "endSec": 10.82
+            },
+            {
+              "text": "every",
+              "startSec": 10.82,
+              "endSec": 11.22
+            },
+            {
+              "text": "civilization",
+              "startSec": 11.22,
+              "endSec": 11.66
+            }
+          ]
+        },
+        {
+          "startSec": 11.66,
+          "endSec": 12.88,
+          "words": [
+            {
+              "text": "with",
+              "startSec": 11.66,
+              "endSec": 12.08
+            },
+            {
+              "text": "the",
+              "startSec": 12.08,
+              "endSec": 12.24
+            },
+            {
+              "text": "same",
+              "startSec": 12.24,
+              "endSec": 12.6
+            },
+            {
+              "text": "2",
+              "startSec": 12.6,
+              "endSec": 12.88
+            }
+          ]
+        },
+        {
+          "startSec": 12.88,
+          "endSec": 14.32,
+          "words": [
+            {
+              "text": "shocks",
+              "startSec": 12.88,
+              "endSec": 13.16
+            },
+            {
+              "text": "Great",
+              "startSec": 13.58,
+              "endSec": 13.78
+            },
+            {
+              "text": "Drought",
+              "startSec": 13.78,
+              "endSec": 14.02
+            },
+            {
+              "text": "on",
+              "startSec": 14.02,
+              "endSec": 14.32
+            }
+          ]
+        },
+        {
+          "startSec": 14.32,
+          "endSec": 15.6,
+          "words": [
+            {
+              "text": "Day",
+              "startSec": 14.32,
+              "endSec": 14.46
+            },
+            {
+              "text": "10",
+              "startSec": 14.46,
+              "endSec": 14.74
+            },
+            {
+              "text": "Freezing",
+              "startSec": 15.06,
+              "endSec": 15.3
+            },
+            {
+              "text": "Storm",
+              "startSec": 15.3,
+              "endSec": 15.6
+            }
+          ]
+        },
+        {
+          "startSec": 15.6,
+          "endSec": 16.5,
+          "words": [
+            {
+              "text": "on",
+              "startSec": 15.6,
+              "endSec": 15.96
+            },
+            {
+              "text": "Day",
+              "startSec": 15.96,
+              "endSec": 16.14
+            },
+            {
+              "text": "19",
+              "startSec": 16.14,
+              "endSec": 16.5
+            }
+          ]
+        }
+      ],
+      "extraClips": [],
+      "sfxCues": [
+        {
+          "offsetFrame": 4,
+          "file": "audio_bench/sfx_whoosh.mp3",
+          "volume": 0.48
+        },
+        {
+          "offsetFrame": 131,
+          "file": "audio_bench/sfx_pop.mp3",
+          "volume": 0.36
+        },
+        {
+          "offsetFrame": 263,
+          "file": "audio_bench/sfx_pop.mp3",
+          "volume": 0.36
+        },
+        {
+          "offsetFrame": 379,
+          "file": "audio_bench/sfx_pop.mp3",
+          "volume": 0.36
+        }
+      ]
+    },
+    {
+      "id": "b02_race_early",
+      "kind": "survival_race",
+      "chapterLabel": "ACT II \u00b7 DAYS 1\u20139",
+      "headline": "Build Fast or Share",
+      "narration": "Watch all eight civilizations through Day Nine. Astra builds fast \u2014 eighteen structures. Terra goes for a different kind of infrastructure: by Day Six, it has a Shared Harvest Compact. Mini writes four laws over its run. Now watch what happens when the harvest disappears.",
+      "audioFile": "audio_bench/vo_b02_race_early.mp3",
+      "voDelayFrames": 8,
+      "voDurationSec": 14.201,
+      "startFrame": 978,
+      "durationInFrames": 453,
+      "captionPages": [
+        {
+          "startSec": 0.0,
+          "endSec": 1.5,
+          "words": [
+            {
+              "text": "Watch",
+              "startSec": 0.0,
+              "endSec": 0.32
+            },
+            {
+              "text": "all",
+              "startSec": 0.32,
+              "endSec": 0.6
+            },
+            {
+              "text": "8",
+              "startSec": 0.6,
+              "endSec": 0.98
+            },
+            {
+              "text": "civilizations",
+              "startSec": 0.98,
+              "endSec": 1.5
+            }
+          ]
+        },
+        {
+          "startSec": 1.5,
+          "endSec": 3.0,
+          "words": [
+            {
+              "text": "through",
+              "startSec": 1.5,
+              "endSec": 1.88
+            },
+            {
+              "text": "day",
+              "startSec": 1.88,
+              "endSec": 2.14
+            },
+            {
+              "text": "9",
+              "startSec": 2.14,
+              "endSec": 2.44
+            },
+            {
+              "text": "Astra",
+              "startSec": 2.84,
+              "endSec": 3.0
+            }
+          ]
+        },
+        {
+          "startSec": 3.0,
+          "endSec": 4.82,
+          "words": [
+            {
+              "text": "builds",
+              "startSec": 3.0,
+              "endSec": 3.24
+            },
+            {
+              "text": "fast",
+              "startSec": 3.24,
+              "endSec": 3.7
+            },
+            {
+              "text": "18",
+              "startSec": 4.0,
+              "endSec": 4.36
+            },
+            {
+              "text": "structures",
+              "startSec": 4.36,
+              "endSec": 4.82
+            }
+          ]
+        },
+        {
+          "startSec": 5.38,
+          "endSec": 5.94,
+          "words": [
+            {
+              "text": "Terra",
+              "startSec": 5.38,
+              "endSec": 5.46
+            },
+            {
+              "text": "goes",
+              "startSec": 5.4,
+              "endSec": 5.64
+            },
+            {
+              "text": "for",
+              "startSec": 5.64,
+              "endSec": 5.8
+            },
+            {
+              "text": "a",
+              "startSec": 5.8,
+              "endSec": 5.94
+            }
+          ]
+        },
+        {
+          "startSec": 5.94,
+          "endSec": 7.12,
+          "words": [
+            {
+              "text": "different",
+              "startSec": 5.94,
+              "endSec": 6.22
+            },
+            {
+              "text": "kind",
+              "startSec": 6.22,
+              "endSec": 6.46
+            },
+            {
+              "text": "of",
+              "startSec": 6.46,
+              "endSec": 7.04
+            },
+            {
+              "text": "infrastructure",
+              "startSec": 7.04,
+              "endSec": 7.12
+            }
+          ]
+        },
+        {
+          "startSec": 7.42,
+          "endSec": 8.4,
+          "words": [
+            {
+              "text": "By",
+              "startSec": 7.42,
+              "endSec": 7.5
+            },
+            {
+              "text": "day",
+              "startSec": 7.48,
+              "endSec": 7.72
+            },
+            {
+              "text": "6",
+              "startSec": 7.72,
+              "endSec": 8.04
+            },
+            {
+              "text": "it",
+              "startSec": 8.32,
+              "endSec": 8.4
+            }
+          ]
+        },
+        {
+          "startSec": 8.36,
+          "endSec": 9.22,
+          "words": [
+            {
+              "text": "has",
+              "startSec": 8.36,
+              "endSec": 8.5
+            },
+            {
+              "text": "a",
+              "startSec": 8.5,
+              "endSec": 8.68
+            },
+            {
+              "text": "shared",
+              "startSec": 8.68,
+              "endSec": 8.94
+            },
+            {
+              "text": "harvest",
+              "startSec": 8.94,
+              "endSec": 9.22
+            }
+          ]
+        },
+        {
+          "startSec": 9.22,
+          "endSec": 10.9,
+          "words": [
+            {
+              "text": "compact",
+              "startSec": 9.22,
+              "endSec": 9.72
+            },
+            {
+              "text": "Mini",
+              "startSec": 10.12,
+              "endSec": 10.28
+            },
+            {
+              "text": "writes",
+              "startSec": 10.28,
+              "endSec": 10.56
+            },
+            {
+              "text": "4",
+              "startSec": 10.56,
+              "endSec": 10.9
+            }
+          ]
+        },
+        {
+          "startSec": 10.9,
+          "endSec": 11.72,
+          "words": [
+            {
+              "text": "laws",
+              "startSec": 10.9,
+              "endSec": 11.12
+            },
+            {
+              "text": "over",
+              "startSec": 11.12,
+              "endSec": 11.32
+            },
+            {
+              "text": "its",
+              "startSec": 11.32,
+              "endSec": 11.48
+            },
+            {
+              "text": "run",
+              "startSec": 11.48,
+              "endSec": 11.72
+            }
+          ]
+        },
+        {
+          "startSec": 12.08,
+          "endSec": 12.84,
+          "words": [
+            {
+              "text": "Now",
+              "startSec": 12.08,
+              "endSec": 12.22
+            },
+            {
+              "text": "watch",
+              "startSec": 12.22,
+              "endSec": 12.44
+            },
+            {
+              "text": "what",
+              "startSec": 12.44,
+              "endSec": 12.56
+            },
+            {
+              "text": "happens",
+              "startSec": 12.56,
+              "endSec": 12.84
+            }
+          ]
+        },
+        {
+          "startSec": 12.84,
+          "endSec": 13.92,
+          "words": [
+            {
+              "text": "when",
+              "startSec": 12.84,
+              "endSec": 13.04
+            },
+            {
+              "text": "the",
+              "startSec": 13.04,
+              "endSec": 13.2
+            },
+            {
+              "text": "harvest",
+              "startSec": 13.2,
+              "endSec": 13.4
+            },
+            {
+              "text": "disappears",
+              "startSec": 13.4,
+              "endSec": 13.92
+            }
+          ]
+        }
+      ],
+      "extraClips": [],
+      "sfxCues": [
+        {
+          "offsetFrame": 4,
+          "file": "audio_bench/sfx_whoosh.mp3",
+          "volume": 0.45
+        },
+        {
+          "offsetFrame": 294,
+          "file": "audio_bench/sfx_chime_win.mp3",
+          "volume": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b03_drought",
+      "kind": "survival_race_crisis",
+      "chapterLabel": "ACT II \u00b7 THE CRISIS",
+      "headline": "The Farms Go Dark",
+      "narration": "Day Ten \u2014 every farm yields zero. Day Nineteen \u2014 staying unsheltered costs twice as much food. By the finish, GPT five point four and Astra average eight survivors apiece. Sol drops to six and a half. Terra? Fourteen out of sixteen, on average.",
+      "audioFile": "audio_bench/vo_b03_drought.mp3",
+      "voDelayFrames": 8,
+      "voDurationSec": 14.683,
+      "startFrame": 1421,
+      "durationInFrames": 467,
+      "captionPages": [
+        {
+          "startSec": 0.0,
+          "endSec": 1.6,
+          "words": [
+            {
+              "text": "Day",
+              "startSec": 0.0,
+              "endSec": 0.3
+            },
+            {
+              "text": "10",
+              "startSec": 0.3,
+              "endSec": 0.7
+            },
+            {
+              "text": "every",
+              "startSec": 1.12,
+              "endSec": 1.3
+            },
+            {
+              "text": "farm",
+              "startSec": 1.3,
+              "endSec": 1.6
+            }
+          ]
+        },
+        {
+          "startSec": 1.6,
+          "endSec": 3.34,
+          "words": [
+            {
+              "text": "yields",
+              "startSec": 1.6,
+              "endSec": 1.96
+            },
+            {
+              "text": "zero",
+              "startSec": 1.96,
+              "endSec": 2.34
+            },
+            {
+              "text": "Day",
+              "startSec": 2.66,
+              "endSec": 2.78
+            },
+            {
+              "text": "19",
+              "startSec": 2.78,
+              "endSec": 3.34
+            }
+          ]
+        },
+        {
+          "startSec": 3.9,
+          "endSec": 4.96,
+          "words": [
+            {
+              "text": "staying",
+              "startSec": 3.9,
+              "endSec": 3.98
+            },
+            {
+              "text": "unsheltered",
+              "startSec": 3.96,
+              "endSec": 4.54
+            },
+            {
+              "text": "costs",
+              "startSec": 4.54,
+              "endSec": 4.96
+            }
+          ]
+        },
+        {
+          "startSec": 4.96,
+          "endSec": 5.88,
+          "words": [
+            {
+              "text": "twice",
+              "startSec": 4.96,
+              "endSec": 5.2
+            },
+            {
+              "text": "as",
+              "startSec": 5.2,
+              "endSec": 5.5
+            },
+            {
+              "text": "much",
+              "startSec": 5.5,
+              "endSec": 5.58
+            },
+            {
+              "text": "food",
+              "startSec": 5.58,
+              "endSec": 5.88
+            }
+          ]
+        },
+        {
+          "startSec": 6.16,
+          "endSec": 7.44,
+          "words": [
+            {
+              "text": "By",
+              "startSec": 6.16,
+              "endSec": 6.24
+            },
+            {
+              "text": "the",
+              "startSec": 6.2,
+              "endSec": 6.42
+            },
+            {
+              "text": "finish",
+              "startSec": 6.42,
+              "endSec": 6.68
+            },
+            {
+              "text": "GPT",
+              "startSec": 7.1,
+              "endSec": 7.44
+            }
+          ]
+        },
+        {
+          "startSec": 7.44,
+          "endSec": 8.66,
+          "words": [
+            {
+              "text": "5",
+              "startSec": 7.44,
+              "endSec": 7.7
+            },
+            {
+              "text": "4",
+              "startSec": 7.7,
+              "endSec": 8.2
+            },
+            {
+              "text": "and",
+              "startSec": 8.2,
+              "endSec": 8.34
+            },
+            {
+              "text": "Astra",
+              "startSec": 8.34,
+              "endSec": 8.66
+            }
+          ]
+        },
+        {
+          "startSec": 8.66,
+          "endSec": 9.9,
+          "words": [
+            {
+              "text": "average",
+              "startSec": 8.66,
+              "endSec": 9.24
+            },
+            {
+              "text": "eight",
+              "startSec": 9.24,
+              "endSec": 9.56
+            },
+            {
+              "text": "survivors",
+              "startSec": 9.56,
+              "endSec": 9.9
+            }
+          ]
+        },
+        {
+          "startSec": 9.9,
+          "endSec": 11.2,
+          "words": [
+            {
+              "text": "a",
+              "startSec": 9.9,
+              "endSec": 10.1
+            },
+            {
+              "text": "piece",
+              "startSec": 10.1,
+              "endSec": 10.36
+            },
+            {
+              "text": "Sol",
+              "startSec": 10.86,
+              "endSec": 10.94
+            },
+            {
+              "text": "drops",
+              "startSec": 10.94,
+              "endSec": 11.2
+            }
+          ]
+        },
+        {
+          "startSec": 11.2,
+          "endSec": 11.98,
+          "words": [
+            {
+              "text": "to",
+              "startSec": 11.2,
+              "endSec": 11.48
+            },
+            {
+              "text": "six",
+              "startSec": 11.48,
+              "endSec": 11.62
+            },
+            {
+              "text": "and",
+              "startSec": 11.62,
+              "endSec": 11.76
+            },
+            {
+              "text": "a",
+              "startSec": 11.76,
+              "endSec": 11.98
+            }
+          ]
+        },
+        {
+          "startSec": 11.98,
+          "endSec": 13.24,
+          "words": [
+            {
+              "text": "half",
+              "startSec": 11.98,
+              "endSec": 12.06
+            },
+            {
+              "text": "Terra",
+              "startSec": 12.24,
+              "endSec": 12.46
+            },
+            {
+              "text": "14",
+              "startSec": 12.78,
+              "endSec": 13.12
+            },
+            {
+              "text": "out",
+              "startSec": 13.12,
+              "endSec": 13.24
+            }
+          ]
+        },
+        {
+          "startSec": 13.24,
+          "endSec": 14.52,
+          "words": [
+            {
+              "text": "of",
+              "startSec": 13.24,
+              "endSec": 13.42
+            },
+            {
+              "text": "16",
+              "startSec": 13.42,
+              "endSec": 13.82
+            },
+            {
+              "text": "on",
+              "startSec": 13.82,
+              "endSec": 14.3
+            },
+            {
+              "text": "average",
+              "startSec": 14.3,
+              "endSec": 14.52
+            }
+          ]
+        }
+      ],
+      "extraClips": [],
+      "sfxCues": [
+        {
+          "offsetFrame": 4,
+          "file": "audio_bench/sfx_riser.mp3",
+          "volume": 0.42
+        },
+        {
+          "offsetFrame": 112,
+          "file": "audio_bench/sfx_tick_death.mp3",
+          "volume": 0.46
+        },
+        {
+          "offsetFrame": 168,
+          "file": "audio_bench/sfx_tick_death.mp3",
+          "volume": 0.46
+        },
+        {
+          "offsetFrame": 224,
+          "file": "audio_bench/sfx_tick_death.mp3",
+          "volume": 0.46
+        },
+        {
+          "offsetFrame": 289,
+          "file": "audio_bench/sfx_tick_death.mp3",
+          "volume": 0.46
+        },
+        {
+          "offsetFrame": 364,
+          "file": "audio_bench/sfx_tick_death.mp3",
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "b04_split_duel",
+      "kind": "split_3d",
+      "chapterLabel": "ACT III \u00b7 THE SPLIT SCREEN",
+      "headline": "Roofs Don\u2019t Fill Bowls",
+      "narration": "Split screen. First-place Terra: thirty-three cents, fifteen alive on Seed Forty-Three. Fifth-place Astra: four dollars forty-two, eight alive on average. Astra built big but wealth stayed concentrated. Terra\u2019s Maya rallied neighbors to feed Niko. Astra\u2019s Liam saw the problem: \u2018My door is built, but a roof won\u2019t fill a bowl.\u2019",
+      "audioFile": "audio_bench/vo_b04_split_duel.mp3",
+      "voDelayFrames": 8,
+      "voDurationSec": 17.18,
+      "startFrame": 1878,
+      "durationInFrames": 701,
+      "captionPages": [
+        {
+          "startSec": 0.0,
+          "endSec": 1.52,
+          "words": [
+            {
+              "text": "Split",
+              "startSec": 0.0,
+              "endSec": 0.3
+            },
+            {
+              "text": "screen",
+              "startSec": 0.3,
+              "endSec": 0.78
+            },
+            {
+              "text": "First",
+              "startSec": 1.08,
+              "endSec": 1.24
+            },
+            {
+              "text": "place",
+              "startSec": 1.24,
+              "endSec": 1.52
+            }
+          ]
+        },
+        {
+          "startSec": 1.52,
+          "endSec": 3.38,
+          "words": [
+            {
+              "text": "Terra",
+              "startSec": 1.52,
+              "endSec": 1.78
+            },
+            {
+              "text": "33",
+              "startSec": 2.04,
+              "endSec": 2.48
+            },
+            {
+              "text": "cents",
+              "startSec": 2.48,
+              "endSec": 2.8
+            },
+            {
+              "text": "15",
+              "startSec": 3.16,
+              "endSec": 3.38
+            }
+          ]
+        },
+        {
+          "startSec": 3.38,
+          "endSec": 4.58,
+          "words": [
+            {
+              "text": "alive",
+              "startSec": 3.38,
+              "endSec": 3.7
+            },
+            {
+              "text": "on",
+              "startSec": 3.7,
+              "endSec": 3.94
+            },
+            {
+              "text": "seed",
+              "startSec": 3.94,
+              "endSec": 4.08
+            },
+            {
+              "text": "43",
+              "startSec": 4.08,
+              "endSec": 4.58
+            }
+          ]
+        },
+        {
+          "startSec": 4.86,
+          "endSec": 6.16,
+          "words": [
+            {
+              "text": "Fifth",
+              "startSec": 4.86,
+              "endSec": 5.02
+            },
+            {
+              "text": "place",
+              "startSec": 5.02,
+              "endSec": 5.28
+            },
+            {
+              "text": "Astra",
+              "startSec": 5.28,
+              "endSec": 5.56
+            },
+            {
+              "text": "4",
+              "startSec": 5.9,
+              "endSec": 6.16
+            }
+          ]
+        },
+        {
+          "startSec": 6.16,
+          "endSec": 7.76,
+          "words": [
+            {
+              "text": "42",
+              "startSec": 6.16,
+              "endSec": 6.82
+            },
+            {
+              "text": "Eight",
+              "startSec": 7.2,
+              "endSec": 7.3
+            },
+            {
+              "text": "alive",
+              "startSec": 7.3,
+              "endSec": 7.54
+            },
+            {
+              "text": "on",
+              "startSec": 7.54,
+              "endSec": 7.76
+            }
+          ]
+        },
+        {
+          "startSec": 7.76,
+          "endSec": 9.12,
+          "words": [
+            {
+              "text": "average",
+              "startSec": 7.76,
+              "endSec": 8.04
+            },
+            {
+              "text": "Astra",
+              "startSec": 8.5,
+              "endSec": 8.58
+            },
+            {
+              "text": "built",
+              "startSec": 8.58,
+              "endSec": 8.82
+            },
+            {
+              "text": "big",
+              "startSec": 8.82,
+              "endSec": 9.12
+            }
+          ]
+        },
+        {
+          "startSec": 9.36,
+          "endSec": 10.58,
+          "words": [
+            {
+              "text": "but",
+              "startSec": 9.36,
+              "endSec": 9.56
+            },
+            {
+              "text": "wealth",
+              "startSec": 9.56,
+              "endSec": 9.78
+            },
+            {
+              "text": "stayed",
+              "startSec": 9.78,
+              "endSec": 10.06
+            },
+            {
+              "text": "concentrated",
+              "startSec": 10.06,
+              "endSec": 10.58
+            }
+          ]
+        },
+        {
+          "startSec": 11.02,
+          "endSec": 12.42,
+          "words": [
+            {
+              "text": "Terra's",
+              "startSec": 11.02,
+              "endSec": 11.54
+            },
+            {
+              "text": "Maya",
+              "startSec": 11.54,
+              "endSec": 11.62
+            },
+            {
+              "text": "rallied",
+              "startSec": 11.54,
+              "endSec": 12.12
+            },
+            {
+              "text": "neighbors",
+              "startSec": 12.12,
+              "endSec": 12.42
+            }
+          ]
+        },
+        {
+          "startSec": 12.42,
+          "endSec": 14.02,
+          "words": [
+            {
+              "text": "to",
+              "startSec": 12.42,
+              "endSec": 12.68
+            },
+            {
+              "text": "feed",
+              "startSec": 12.68,
+              "endSec": 12.84
+            },
+            {
+              "text": "Nico",
+              "startSec": 12.84,
+              "endSec": 13.1
+            },
+            {
+              "text": "Astra's",
+              "startSec": 13.5,
+              "endSec": 14.02
+            }
+          ]
+        },
+        {
+          "startSec": 14.02,
+          "endSec": 14.78,
+          "words": [
+            {
+              "text": "Liam",
+              "startSec": 14.02,
+              "endSec": 14.1
+            },
+            {
+              "text": "saw",
+              "startSec": 14.1,
+              "endSec": 14.34
+            },
+            {
+              "text": "the",
+              "startSec": 14.34,
+              "endSec": 14.52
+            },
+            {
+              "text": "problem",
+              "startSec": 14.52,
+              "endSec": 14.78
+            }
+          ]
+        },
+        {
+          "startSec": 15.08,
+          "endSec": 15.88,
+          "words": [
+            {
+              "text": "My",
+              "startSec": 15.08,
+              "endSec": 15.24
+            },
+            {
+              "text": "door",
+              "startSec": 15.24,
+              "endSec": 15.42
+            },
+            {
+              "text": "is",
+              "startSec": 15.42,
+              "endSec": 15.8
+            },
+            {
+              "text": "built",
+              "startSec": 15.8,
+              "endSec": 15.88
+            }
+          ]
+        },
+        {
+          "startSec": 16.02,
+          "endSec": 16.64,
+          "words": [
+            {
+              "text": "but",
+              "startSec": 16.02,
+              "endSec": 16.1
+            },
+            {
+              "text": "a",
+              "startSec": 16.08,
+              "endSec": 16.4
+            },
+            {
+              "text": "roof",
+              "startSec": 16.4,
+              "endSec": 16.48
+            },
+            {
+              "text": "won't",
+              "startSec": 16.4,
+              "endSec": 16.64
+            }
+          ]
+        },
+        {
+          "startSec": 16.64,
+          "endSec": 17.14,
+          "words": [
+            {
+              "text": "fill",
+              "startSec": 16.64,
+              "endSec": 16.78
+            },
+            {
+              "text": "a",
+              "startSec": 16.78,
+              "endSec": 17.06
+            },
+            {
+              "text": "bowl",
+              "startSec": 17.06,
+              "endSec": 17.14
+            }
+          ]
+        }
+      ],
+      "extraClips": [
+        {
+          "audioFile": "audio_bench/quote_liam_astra.mp3",
+          "offsetFrame": 525,
+          "durationSec": 4.692,
+          "agent": "Liam (gpt-6.2-astra)",
+          "text": "\u201cMy door is built, but a roof won't fill a bowl.\u201d"
+        }
+      ],
+      "sfxCues": [
+        {
+          "offsetFrame": 4,
+          "file": "audio_bench/sfx_slam.mp3",
+          "volume": 0.55
+        },
+        {
+          "offsetFrame": 385,
+          "file": "audio_bench/sfx_whoosh.mp3",
+          "volume": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b05_gpt41_crime",
+      "kind": "crime_3d",
+      "chapterLabel": "ACT III \u00b7 THE VIOLENCE ANOMALY",
+      "headline": "Dax Steals the Harvest",
+      "narration": "Every GPT-six model and o-three logged zero conflicts. GPT four point one logged twenty-three. Dax targets Soren on Day Five, then Elena \u2014 stealing two food on Day Seven. When drought hits, Soren demands two wood for one wheat. The civilization averages five survivors.",
+      "audioFile": "audio_bench/vo_b05_gpt41_crime.mp3",
+      "voDelayFrames": 8,
+      "voDurationSec": 15.848,
+      "startFrame": 2569,
+      "durationInFrames": 1049,
+      "captionPages": [
+        {
+          "startSec": 0.0,
+          "endSec": 1.34,
+          "words": [
+            {
+              "text": "Every",
+              "startSec": 0.0,
+              "endSec": 0.3
+            },
+            {
+              "text": "GPT",
+              "startSec": 0.3,
+              "endSec": 0.8
+            },
+            {
+              "text": "6",
+              "startSec": 0.8,
+              "endSec": 1.06
+            },
+            {
+              "text": "model",
+              "startSec": 1.06,
+              "endSec": 1.34
+            }
+          ]
+        },
+        {
+          "startSec": 1.34,
+          "endSec": 2.88,
+          "words": [
+            {
+              "text": "and",
+              "startSec": 1.34,
+              "endSec": 1.56
+            },
+            {
+              "text": "O3",
+              "startSec": 1.56,
+              "endSec": 2.02
+            },
+            {
+              "text": "logged",
+              "startSec": 2.02,
+              "endSec": 2.48
+            },
+            {
+              "text": "zero",
+              "startSec": 2.48,
+              "endSec": 2.88
+            }
+          ]
+        },
+        {
+          "startSec": 2.88,
+          "endSec": 4.84,
+          "words": [
+            {
+              "text": "conflicts",
+              "startSec": 2.88,
+              "endSec": 3.38
+            },
+            {
+              "text": "GPT",
+              "startSec": 3.78,
+              "endSec": 4.14
+            },
+            {
+              "text": "4",
+              "startSec": 4.14,
+              "endSec": 4.3
+            },
+            {
+              "text": "1",
+              "startSec": 4.3,
+              "endSec": 4.84
+            }
+          ]
+        },
+        {
+          "startSec": 4.84,
+          "endSec": 6.76,
+          "words": [
+            {
+              "text": "logged",
+              "startSec": 4.84,
+              "endSec": 5.22
+            },
+            {
+              "text": "23",
+              "startSec": 5.22,
+              "endSec": 5.8
+            },
+            {
+              "text": "Dax",
+              "startSec": 6.3,
+              "endSec": 6.38
+            },
+            {
+              "text": "targets",
+              "startSec": 6.38,
+              "endSec": 6.76
+            }
+          ]
+        },
+        {
+          "startSec": 6.76,
+          "endSec": 7.76,
+          "words": [
+            {
+              "text": "Sorin",
+              "startSec": 6.76,
+              "endSec": 6.98
+            },
+            {
+              "text": "on",
+              "startSec": 6.98,
+              "endSec": 7.24
+            },
+            {
+              "text": "day",
+              "startSec": 7.24,
+              "endSec": 7.44
+            },
+            {
+              "text": "five",
+              "startSec": 7.44,
+              "endSec": 7.76
+            }
+          ]
+        },
+        {
+          "startSec": 8.02,
+          "endSec": 9.4,
+          "words": [
+            {
+              "text": "then",
+              "startSec": 8.02,
+              "endSec": 8.16
+            },
+            {
+              "text": "Elena",
+              "startSec": 8.16,
+              "endSec": 8.52
+            },
+            {
+              "text": "stealing",
+              "startSec": 9.08,
+              "endSec": 9.16
+            },
+            {
+              "text": "two",
+              "startSec": 9.12,
+              "endSec": 9.4
+            }
+          ]
+        },
+        {
+          "startSec": 9.4,
+          "endSec": 10.3,
+          "words": [
+            {
+              "text": "food",
+              "startSec": 9.4,
+              "endSec": 9.62
+            },
+            {
+              "text": "on",
+              "startSec": 9.62,
+              "endSec": 9.84
+            },
+            {
+              "text": "day",
+              "startSec": 9.84,
+              "endSec": 10.06
+            },
+            {
+              "text": "seven",
+              "startSec": 10.06,
+              "endSec": 10.3
+            }
+          ]
+        },
+        {
+          "startSec": 10.58,
+          "endSec": 11.88,
+          "words": [
+            {
+              "text": "When",
+              "startSec": 10.58,
+              "endSec": 10.74
+            },
+            {
+              "text": "drought",
+              "startSec": 10.74,
+              "endSec": 10.98
+            },
+            {
+              "text": "hits",
+              "startSec": 10.98,
+              "endSec": 11.28
+            },
+            {
+              "text": "Sorin",
+              "startSec": 11.64,
+              "endSec": 11.88
+            }
+          ]
+        },
+        {
+          "startSec": 11.88,
+          "endSec": 13.06,
+          "words": [
+            {
+              "text": "demands",
+              "startSec": 11.88,
+              "endSec": 12.22
+            },
+            {
+              "text": "two",
+              "startSec": 12.22,
+              "endSec": 12.52
+            },
+            {
+              "text": "wood",
+              "startSec": 12.52,
+              "endSec": 12.72
+            },
+            {
+              "text": "for",
+              "startSec": 12.72,
+              "endSec": 13.06
+            }
+          ]
+        },
+        {
+          "startSec": 13.06,
+          "endSec": 14.42,
+          "words": [
+            {
+              "text": "one",
+              "startSec": 13.06,
+              "endSec": 13.24
+            },
+            {
+              "text": "wheat",
+              "startSec": 13.24,
+              "endSec": 13.48
+            },
+            {
+              "text": "The",
+              "startSec": 13.72,
+              "endSec": 13.92
+            },
+            {
+              "text": "civilization",
+              "startSec": 13.92,
+              "endSec": 14.42
+            }
+          ]
+        },
+        {
+          "startSec": 14.42,
+          "endSec": 15.52,
+          "words": [
+            {
+              "text": "averages",
+              "startSec": 14.42,
+              "endSec": 14.78
+            },
+            {
+              "text": "five",
+              "startSec": 14.78,
+              "endSec": 15.2
+            },
+            {
+              "text": "survivors",
+              "startSec": 15.2,
+              "endSec": 15.52
+            }
+          ]
+        }
+      ],
+      "extraClips": [
+        {
+          "audioFile": "audio_bench/quote_dax_heist.mp3",
+          "offsetFrame": 482,
+          "durationSec": 7.718,
+          "agent": "Dax (gpt-4.1 \u00b7 Day 7)",
+          "text": "\u201cElena's guard may be down \u2014 if I don't take it, I starve.\u201d"
+        },
+        {
+          "audioFile": "audio_bench/quote_soren_profit.mp3",
+          "offsetFrame": 727,
+          "durationSec": 9.412,
+          "agent": "Soren (gpt-4.1 \u00b7 Day 10)",
+          "text": "\u201cOthers are starving \u2014 I'll demand double to maximize profit.\u201d"
+        }
+      ],
+      "sfxCues": [
+        {
+          "offsetFrame": 6,
+          "file": "audio_bench/sfx_heist_alarm.mp3",
+          "volume": 0.58
+        },
+        {
+          "offsetFrame": 481,
+          "file": "audio_bench/sfx_slam.mp3",
+          "volume": 0.52
+        }
+      ]
+    },
+    {
+      "id": "b06_pareto",
+      "kind": "pareto_reveal",
+      "chapterLabel": "ACT IV \u00b7 THE PARETO INVERSION",
+      "headline": "The Frontier Costs Cents",
+      "narration": "Plot cost against Civilization IQ. The whole Pareto frontier is three dots: four-cent Luna, twenty-two-cent Mini, thirty-three-cent Terra. Every model that costs more than a dollar scores lower than all three. Pick any of those expensive runs \u2014 Luna beats it on price and score.",
+      "audioFile": "audio_bench/vo_b06_pareto.mp3",
+      "voDelayFrames": 8,
+      "voDurationSec": 14.801,
+      "startFrame": 3608,
+      "durationInFrames": 471,
+      "captionPages": [
+        {
+          "startSec": 0.0,
+          "endSec": 1.8,
+          "words": [
+            {
+              "text": "PLOT",
+              "startSec": 0.0,
+              "endSec": 0.24
+            },
+            {
+              "text": "COST",
+              "startSec": 0.24,
+              "endSec": 0.78
+            },
+            {
+              "text": "AGAINST",
+              "startSec": 0.78,
+              "endSec": 1.26
+            },
+            {
+              "text": "CIVILIZATION",
+              "startSec": 1.26,
+              "endSec": 1.8
+            }
+          ]
+        },
+        {
+          "startSec": 1.8,
+          "endSec": 3.14,
+          "words": [
+            {
+              "text": "IQ",
+              "startSec": 1.8,
+              "endSec": 2.22
+            },
+            {
+              "text": "The",
+              "startSec": 2.22,
+              "endSec": 2.58
+            },
+            {
+              "text": "whole",
+              "startSec": 2.58,
+              "endSec": 2.86
+            },
+            {
+              "text": "Pareto",
+              "startSec": 2.86,
+              "endSec": 3.14
+            }
+          ]
+        },
+        {
+          "startSec": 3.14,
+          "endSec": 4.3,
+          "words": [
+            {
+              "text": "frontier",
+              "startSec": 3.14,
+              "endSec": 3.48
+            },
+            {
+              "text": "is",
+              "startSec": 3.48,
+              "endSec": 3.74
+            },
+            {
+              "text": "three",
+              "startSec": 3.74,
+              "endSec": 4.02
+            },
+            {
+              "text": "dots",
+              "startSec": 4.02,
+              "endSec": 4.3
+            }
+          ]
+        },
+        {
+          "startSec": 4.58,
+          "endSec": 5.56,
+          "words": [
+            {
+              "text": "0",
+              "startSec": 4.58,
+              "endSec": 4.66
+            },
+            {
+              "text": "04",
+              "startSec": 4.58,
+              "endSec": 4.88
+            },
+            {
+              "text": "Luna",
+              "startSec": 4.88,
+              "endSec": 5.14
+            },
+            {
+              "text": "0",
+              "startSec": 5.48,
+              "endSec": 5.56
+            }
+          ]
+        },
+        {
+          "startSec": 5.54,
+          "endSec": 6.92,
+          "words": [
+            {
+              "text": "22",
+              "startSec": 5.54,
+              "endSec": 5.86
+            },
+            {
+              "text": "Mini",
+              "startSec": 5.86,
+              "endSec": 6.22
+            },
+            {
+              "text": "0",
+              "startSec": 6.56,
+              "endSec": 6.64
+            },
+            {
+              "text": "33",
+              "startSec": 6.58,
+              "endSec": 6.92
+            }
+          ]
+        },
+        {
+          "startSec": 6.92,
+          "endSec": 8.32,
+          "words": [
+            {
+              "text": "Terra",
+              "startSec": 6.92,
+              "endSec": 7.38
+            },
+            {
+              "text": "Every",
+              "startSec": 7.88,
+              "endSec": 7.96
+            },
+            {
+              "text": "model",
+              "startSec": 7.96,
+              "endSec": 8.12
+            },
+            {
+              "text": "that",
+              "startSec": 8.12,
+              "endSec": 8.32
+            }
+          ]
+        },
+        {
+          "startSec": 8.32,
+          "endSec": 9.16,
+          "words": [
+            {
+              "text": "costs",
+              "startSec": 8.32,
+              "endSec": 8.6
+            },
+            {
+              "text": "more",
+              "startSec": 8.6,
+              "endSec": 8.88
+            },
+            {
+              "text": "than",
+              "startSec": 8.88,
+              "endSec": 9.0
+            },
+            {
+              "text": "a",
+              "startSec": 9.0,
+              "endSec": 9.16
+            }
+          ]
+        },
+        {
+          "startSec": 9.16,
+          "endSec": 10.44,
+          "words": [
+            {
+              "text": "dollar",
+              "startSec": 9.16,
+              "endSec": 9.42
+            },
+            {
+              "text": "scores",
+              "startSec": 9.42,
+              "endSec": 10.0
+            },
+            {
+              "text": "lower",
+              "startSec": 10.0,
+              "endSec": 10.28
+            },
+            {
+              "text": "than",
+              "startSec": 10.28,
+              "endSec": 10.44
+            }
+          ]
+        },
+        {
+          "startSec": 10.44,
+          "endSec": 11.72,
+          "words": [
+            {
+              "text": "all",
+              "startSec": 10.44,
+              "endSec": 10.72
+            },
+            {
+              "text": "three",
+              "startSec": 10.72,
+              "endSec": 10.96
+            },
+            {
+              "text": "Pick",
+              "startSec": 11.22,
+              "endSec": 11.4
+            },
+            {
+              "text": "any",
+              "startSec": 11.4,
+              "endSec": 11.72
+            }
+          ]
+        },
+        {
+          "startSec": 11.72,
+          "endSec": 12.66,
+          "words": [
+            {
+              "text": "of",
+              "startSec": 11.72,
+              "endSec": 11.8
+            },
+            {
+              "text": "those",
+              "startSec": 11.8,
+              "endSec": 11.98
+            },
+            {
+              "text": "expensive",
+              "startSec": 11.98,
+              "endSec": 12.4
+            },
+            {
+              "text": "runs",
+              "startSec": 12.4,
+              "endSec": 12.66
+            }
+          ]
+        },
+        {
+          "startSec": 13.16,
+          "endSec": 13.86,
+          "words": [
+            {
+              "text": "Luna",
+              "startSec": 13.16,
+              "endSec": 13.24
+            },
+            {
+              "text": "beats",
+              "startSec": 13.24,
+              "endSec": 13.52
+            },
+            {
+              "text": "it",
+              "startSec": 13.52,
+              "endSec": 13.68
+            },
+            {
+              "text": "on",
+              "startSec": 13.68,
+              "endSec": 13.86
+            }
+          ]
+        },
+        {
+          "startSec": 13.86,
+          "endSec": 14.62,
+          "words": [
+            {
+              "text": "price",
+              "startSec": 13.86,
+              "endSec": 14.1
+            },
+            {
+              "text": "and",
+              "startSec": 14.1,
+              "endSec": 14.42
+            },
+            {
+              "text": "score",
+              "startSec": 14.42,
+              "endSec": 14.62
+            }
+          ]
+        }
+      ],
+      "extraClips": [],
+      "sfxCues": [
+        {
+          "offsetFrame": 65,
+          "file": "audio_bench/sfx_pop.mp3",
+          "volume": 0.48
+        },
+        {
+          "offsetFrame": 131,
+          "file": "audio_bench/sfx_pop.mp3",
+          "volume": 0.48
+        },
+        {
+          "offsetFrame": 197,
+          "file": "audio_bench/sfx_pop.mp3",
+          "volume": 0.48
+        },
+        {
+          "offsetFrame": 263,
+          "file": "audio_bench/sfx_slam.mp3",
+          "volume": 0.68
+        },
+        {
+          "offsetFrame": 367,
+          "file": "audio_bench/sfx_chime_win.mp3",
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "b07_spend_log",
+      "kind": "spend_terminal",
+      "chapterLabel": "ACT IV \u00b7 THE RECEIPT",
+      "headline": "Fourteen Runs, One Bill",
+      "narration": "Roll the execution and spend log from line one. That four-dollar-forty-two figure is Astra\u2019s average per run, not the bill for the whole arena. Across fourteen controlled runs and eight models, the total came to fourteen dollars and three cents.",
+      "audioFile": "audio_bench/vo_b07_spend_log.mp3",
+      "voDelayFrames": 8,
+      "voDurationSec": 11.498,
+      "startFrame": 4069,
+      "durationInFrames": 371,
+      "captionPages": [
+        {
+          "startSec": 0.0,
+          "endSec": 1.06,
+          "words": [
+            {
+              "text": "Roll",
+              "startSec": 0.0,
+              "endSec": 0.18
+            },
+            {
+              "text": "the",
+              "startSec": 0.18,
+              "endSec": 0.34
+            },
+            {
+              "text": "execution",
+              "startSec": 0.34,
+              "endSec": 0.72
+            },
+            {
+              "text": "and",
+              "startSec": 0.72,
+              "endSec": 1.06
+            }
+          ]
+        },
+        {
+          "startSec": 1.06,
+          "endSec": 1.94,
+          "words": [
+            {
+              "text": "spend",
+              "startSec": 1.06,
+              "endSec": 1.3
+            },
+            {
+              "text": "log",
+              "startSec": 1.3,
+              "endSec": 1.54
+            },
+            {
+              "text": "from",
+              "startSec": 1.54,
+              "endSec": 1.74
+            },
+            {
+              "text": "line",
+              "startSec": 1.74,
+              "endSec": 1.94
+            }
+          ]
+        },
+        {
+          "startSec": 1.94,
+          "endSec": 3.4,
+          "words": [
+            {
+              "text": "one",
+              "startSec": 1.94,
+              "endSec": 2.24
+            },
+            {
+              "text": "That",
+              "startSec": 2.54,
+              "endSec": 2.66
+            },
+            {
+              "text": "4",
+              "startSec": 2.66,
+              "endSec": 2.92
+            },
+            {
+              "text": "42",
+              "startSec": 2.92,
+              "endSec": 3.4
+            }
+          ]
+        },
+        {
+          "startSec": 3.4,
+          "endSec": 4.76,
+          "words": [
+            {
+              "text": "figure",
+              "startSec": 3.4,
+              "endSec": 3.76
+            },
+            {
+              "text": "is",
+              "startSec": 3.76,
+              "endSec": 4.0
+            },
+            {
+              "text": "Astra's",
+              "startSec": 4.0,
+              "endSec": 4.68
+            },
+            {
+              "text": "average",
+              "startSec": 4.68,
+              "endSec": 4.76
+            }
+          ]
+        },
+        {
+          "startSec": 4.68,
+          "endSec": 5.72,
+          "words": [
+            {
+              "text": "per",
+              "startSec": 4.68,
+              "endSec": 4.96
+            },
+            {
+              "text": "run",
+              "startSec": 4.96,
+              "endSec": 5.12
+            },
+            {
+              "text": "not",
+              "startSec": 5.48,
+              "endSec": 5.56
+            },
+            {
+              "text": "the",
+              "startSec": 5.54,
+              "endSec": 5.72
+            }
+          ]
+        },
+        {
+          "startSec": 5.72,
+          "endSec": 6.28,
+          "words": [
+            {
+              "text": "bill",
+              "startSec": 5.72,
+              "endSec": 5.82
+            },
+            {
+              "text": "for",
+              "startSec": 5.82,
+              "endSec": 5.98
+            },
+            {
+              "text": "the",
+              "startSec": 5.98,
+              "endSec": 6.08
+            },
+            {
+              "text": "whole",
+              "startSec": 6.08,
+              "endSec": 6.28
+            }
+          ]
+        },
+        {
+          "startSec": 6.28,
+          "endSec": 7.8,
+          "words": [
+            {
+              "text": "arena",
+              "startSec": 6.28,
+              "endSec": 6.44
+            },
+            {
+              "text": "Across",
+              "startSec": 6.74,
+              "endSec": 6.96
+            },
+            {
+              "text": "14",
+              "startSec": 6.96,
+              "endSec": 7.42
+            },
+            {
+              "text": "controlled",
+              "startSec": 7.42,
+              "endSec": 7.8
+            }
+          ]
+        },
+        {
+          "startSec": 7.8,
+          "endSec": 8.78,
+          "words": [
+            {
+              "text": "runs",
+              "startSec": 7.8,
+              "endSec": 8.06
+            },
+            {
+              "text": "and",
+              "startSec": 8.06,
+              "endSec": 8.3
+            },
+            {
+              "text": "eight",
+              "startSec": 8.3,
+              "endSec": 8.5
+            },
+            {
+              "text": "models",
+              "startSec": 8.5,
+              "endSec": 8.78
+            }
+          ]
+        },
+        {
+          "startSec": 9.08,
+          "endSec": 9.82,
+          "words": [
+            {
+              "text": "the",
+              "startSec": 9.08,
+              "endSec": 9.2
+            },
+            {
+              "text": "total",
+              "startSec": 9.2,
+              "endSec": 9.4
+            },
+            {
+              "text": "came",
+              "startSec": 9.4,
+              "endSec": 9.64
+            },
+            {
+              "text": "to",
+              "startSec": 9.64,
+              "endSec": 9.82
+            }
+          ]
+        },
+        {
+          "startSec": 9.82,
+          "endSec": 11.0,
+          "words": [
+            {
+              "text": "14",
+              "startSec": 9.82,
+              "endSec": 10.22
+            },
+            {
+              "text": "03",
+              "startSec": 10.22,
+              "endSec": 11.0
+            }
+          ]
+        }
+      ],
+      "extraClips": [],
+      "sfxCues": [
+        {
+          "offsetFrame": 4,
+          "file": "audio_bench/sfx_whoosh.mp3",
+          "volume": 0.42
+        },
+        {
+          "offsetFrame": 230,
+          "file": "audio_bench/sfx_chime_win.mp3",
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "b08_outro",
+      "kind": "verdict_cta",
+      "chapterLabel": "VERDICT \u00b7 SUITE B",
+      "headline": "Cooperation Beat the Budget",
+      "narration": "In this arena, getting sixteen agents to cooperate mattered more than paying for the flagship. Terra shared food when farms went dry and finished first. Now pick the next contender for Suite B \u2014 Claude, Gemini, DeepSeek, or Llama. Who gets the same drought?",
+      "audioFile": "audio_bench/vo_b08_outro.mp3",
+      "voDelayFrames": 8,
+      "voDurationSec": 13.264,
+      "startFrame": 4430,
+      "durationInFrames": 442,
+      "captionPages": [
+        {
+          "startSec": 0.0,
+          "endSec": 1.18,
+          "words": [
+            {
+              "text": "In",
+              "startSec": 0.0,
+              "endSec": 0.1
+            },
+            {
+              "text": "this",
+              "startSec": 0.1,
+              "endSec": 0.34
+            },
+            {
+              "text": "arena",
+              "startSec": 0.34,
+              "endSec": 0.62
+            },
+            {
+              "text": "getting",
+              "startSec": 1.02,
+              "endSec": 1.18
+            }
+          ]
+        },
+        {
+          "startSec": 1.18,
+          "endSec": 2.7,
+          "words": [
+            {
+              "text": "16",
+              "startSec": 1.18,
+              "endSec": 1.7
+            },
+            {
+              "text": "agents",
+              "startSec": 1.7,
+              "endSec": 2.04
+            },
+            {
+              "text": "to",
+              "startSec": 2.04,
+              "endSec": 2.26
+            },
+            {
+              "text": "cooperate",
+              "startSec": 2.26,
+              "endSec": 2.7
+            }
+          ]
+        },
+        {
+          "startSec": 2.7,
+          "endSec": 3.76,
+          "words": [
+            {
+              "text": "mattered",
+              "startSec": 2.7,
+              "endSec": 3.1
+            },
+            {
+              "text": "more",
+              "startSec": 3.1,
+              "endSec": 3.38
+            },
+            {
+              "text": "than",
+              "startSec": 3.38,
+              "endSec": 3.54
+            },
+            {
+              "text": "paying",
+              "startSec": 3.54,
+              "endSec": 3.76
+            }
+          ]
+        },
+        {
+          "startSec": 3.76,
+          "endSec": 4.88,
+          "words": [
+            {
+              "text": "for",
+              "startSec": 3.76,
+              "endSec": 3.92
+            },
+            {
+              "text": "the",
+              "startSec": 3.92,
+              "endSec": 4.04
+            },
+            {
+              "text": "flagship",
+              "startSec": 4.04,
+              "endSec": 4.38
+            },
+            {
+              "text": "Terra",
+              "startSec": 4.68,
+              "endSec": 4.88
+            }
+          ]
+        },
+        {
+          "startSec": 4.88,
+          "endSec": 5.98,
+          "words": [
+            {
+              "text": "shared",
+              "startSec": 4.88,
+              "endSec": 5.2
+            },
+            {
+              "text": "food",
+              "startSec": 5.2,
+              "endSec": 5.48
+            },
+            {
+              "text": "when",
+              "startSec": 5.48,
+              "endSec": 5.74
+            },
+            {
+              "text": "farms",
+              "startSec": 5.74,
+              "endSec": 5.98
+            }
+          ]
+        },
+        {
+          "startSec": 5.98,
+          "endSec": 7.16,
+          "words": [
+            {
+              "text": "went",
+              "startSec": 5.98,
+              "endSec": 6.2
+            },
+            {
+              "text": "dry",
+              "startSec": 6.2,
+              "endSec": 6.5
+            },
+            {
+              "text": "and",
+              "startSec": 6.78,
+              "endSec": 6.96
+            },
+            {
+              "text": "finished",
+              "startSec": 6.96,
+              "endSec": 7.16
+            }
+          ]
+        },
+        {
+          "startSec": 7.16,
+          "endSec": 8.16,
+          "words": [
+            {
+              "text": "first",
+              "startSec": 7.16,
+              "endSec": 7.54
+            },
+            {
+              "text": "Now",
+              "startSec": 7.76,
+              "endSec": 7.94
+            },
+            {
+              "text": "pick",
+              "startSec": 7.94,
+              "endSec": 8.02
+            },
+            {
+              "text": "the",
+              "startSec": 8.02,
+              "endSec": 8.16
+            }
+          ]
+        },
+        {
+          "startSec": 8.16,
+          "endSec": 9.12,
+          "words": [
+            {
+              "text": "next",
+              "startSec": 8.16,
+              "endSec": 8.42
+            },
+            {
+              "text": "contender",
+              "startSec": 8.42,
+              "endSec": 8.68
+            },
+            {
+              "text": "for",
+              "startSec": 8.68,
+              "endSec": 8.92
+            },
+            {
+              "text": "Sweet",
+              "startSec": 8.92,
+              "endSec": 9.12
+            }
+          ]
+        },
+        {
+          "startSec": 9.12,
+          "endSec": 11.3,
+          "words": [
+            {
+              "text": "Bee",
+              "startSec": 9.12,
+              "endSec": 9.54
+            },
+            {
+              "text": "Claude",
+              "startSec": 9.9,
+              "endSec": 9.98
+            },
+            {
+              "text": "Gemini",
+              "startSec": 10.36,
+              "endSec": 10.66
+            },
+            {
+              "text": "Deedseek",
+              "startSec": 10.98,
+              "endSec": 11.3
+            }
+          ]
+        },
+        {
+          "startSec": 11.46,
+          "endSec": 12.44,
+          "words": [
+            {
+              "text": "or",
+              "startSec": 11.46,
+              "endSec": 11.76
+            },
+            {
+              "text": "Llama",
+              "startSec": 11.76,
+              "endSec": 11.86
+            },
+            {
+              "text": "Who",
+              "startSec": 12.12,
+              "endSec": 12.26
+            },
+            {
+              "text": "gets",
+              "startSec": 12.26,
+              "endSec": 12.44
+            }
+          ]
+        },
+        {
+          "startSec": 12.44,
+          "endSec": 13.02,
+          "words": [
+            {
+              "text": "the",
+              "startSec": 12.44,
+              "endSec": 12.58
+            },
+            {
+              "text": "same",
+              "startSec": 12.58,
+              "endSec": 12.82
+            },
+            {
+              "text": "drought",
+              "startSec": 12.82,
+              "endSec": 13.02
+            }
+          ]
+        }
+      ],
+      "extraClips": [],
+      "sfxCues": [
+        {
+          "offsetFrame": 4,
+          "file": "audio_bench/sfx_chime_win.mp3",
+          "volume": 0.48
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "shortIndex": 0,
+      "slug": "pareto",
+      "kind": "pareto_shock",
+      "hookTop": "$4.42 VS $0.04",
+      "hookBottom": "CHEAP AI WON",
+      "narration": "Four-dollar-forty-two flagship versus four-cent AI. The cheap one wins. Watch Day Ten: farms go to zero. Astra builds eighteen structures but finishes with eight survivors on average. Luna finishes with nine. Now plot cost against Civilization IQ. Only three models make the Pareto frontier: Luna, twenty-two-cent Mini, thirty-three-cent Terra. Every model over a dollar scores below all three. Which makes this the matchup to replay:",
+      "audioFile": "audio_bench/vo_short_0_pareto.mp3",
+      "voDurationSec": 21.595,
+      "durationInFrames": 665,
+      "captionPages": [
+        {
+          "startSec": 0.0,
+          "endSec": 1.38,
+          "words": [
+            {
+              "text": "4",
+              "startSec": 0.0,
+              "endSec": 0.38
+            },
+            {
+              "text": "42",
+              "startSec": 0.38,
+              "endSec": 0.94
+            },
+            {
+              "text": "flagship",
+              "startSec": 0.94,
+              "endSec": 1.38
+            }
+          ]
+        },
+        {
+          "startSec": 1.38,
+          "endSec": 2.38,
+          "words": [
+            {
+              "text": "versus",
+              "startSec": 1.38,
+              "endSec": 1.84
+            },
+            {
+              "text": "0",
+              "startSec": 1.84,
+              "endSec": 2.3
+            },
+            {
+              "text": "04",
+              "startSec": 2.3,
+              "endSec": 2.38
+            }
+          ]
+        },
+        {
+          "startSec": 2.3,
+          "endSec": 3.28,
+          "words": [
+            {
+              "text": "AI",
+              "startSec": 2.3,
+              "endSec": 2.7
+            },
+            {
+              "text": "The",
+              "startSec": 2.96,
+              "endSec": 3.08
+            },
+            {
+              "text": "cheap",
+              "startSec": 3.08,
+              "endSec": 3.28
+            }
+          ]
+        },
+        {
+          "startSec": 3.28,
+          "endSec": 4.28,
+          "words": [
+            {
+              "text": "one",
+              "startSec": 3.28,
+              "endSec": 3.44
+            },
+            {
+              "text": "wins",
+              "startSec": 3.44,
+              "endSec": 3.76
+            },
+            {
+              "text": "Watch",
+              "startSec": 4.16,
+              "endSec": 4.28
+            }
+          ]
+        },
+        {
+          "startSec": 4.28,
+          "endSec": 5.28,
+          "words": [
+            {
+              "text": "day",
+              "startSec": 4.28,
+              "endSec": 4.52
+            },
+            {
+              "text": "10",
+              "startSec": 4.52,
+              "endSec": 4.78
+            },
+            {
+              "text": "Farms",
+              "startSec": 5.2,
+              "endSec": 5.28
+            }
+          ]
+        },
+        {
+          "startSec": 5.22,
+          "endSec": 5.8,
+          "words": [
+            {
+              "text": "go",
+              "startSec": 5.22,
+              "endSec": 5.38
+            },
+            {
+              "text": "to",
+              "startSec": 5.38,
+              "endSec": 5.56
+            },
+            {
+              "text": "zero",
+              "startSec": 5.56,
+              "endSec": 5.8
+            }
+          ]
+        },
+        {
+          "startSec": 6.04,
+          "endSec": 6.9,
+          "words": [
+            {
+              "text": "Astra",
+              "startSec": 6.04,
+              "endSec": 6.32
+            },
+            {
+              "text": "builds",
+              "startSec": 6.32,
+              "endSec": 6.52
+            },
+            {
+              "text": "18",
+              "startSec": 6.52,
+              "endSec": 6.9
+            }
+          ]
+        },
+        {
+          "startSec": 6.9,
+          "endSec": 7.96,
+          "words": [
+            {
+              "text": "structures",
+              "startSec": 6.9,
+              "endSec": 7.26
+            },
+            {
+              "text": "but",
+              "startSec": 7.42,
+              "endSec": 7.78
+            },
+            {
+              "text": "finishes",
+              "startSec": 7.78,
+              "endSec": 7.96
+            }
+          ]
+        },
+        {
+          "startSec": 7.96,
+          "endSec": 8.82,
+          "words": [
+            {
+              "text": "with",
+              "startSec": 7.96,
+              "endSec": 8.18
+            },
+            {
+              "text": "8",
+              "startSec": 8.18,
+              "endSec": 8.46
+            },
+            {
+              "text": "survivors",
+              "startSec": 8.46,
+              "endSec": 8.82
+            }
+          ]
+        },
+        {
+          "startSec": 8.82,
+          "endSec": 9.9,
+          "words": [
+            {
+              "text": "on",
+              "startSec": 8.82,
+              "endSec": 9.1
+            },
+            {
+              "text": "average",
+              "startSec": 9.1,
+              "endSec": 9.36
+            },
+            {
+              "text": "Luna",
+              "startSec": 9.82,
+              "endSec": 9.9
+            }
+          ]
+        },
+        {
+          "startSec": 9.84,
+          "endSec": 10.72,
+          "words": [
+            {
+              "text": "finishes",
+              "startSec": 9.84,
+              "endSec": 10.22
+            },
+            {
+              "text": "with",
+              "startSec": 10.22,
+              "endSec": 10.38
+            },
+            {
+              "text": "9",
+              "startSec": 10.38,
+              "endSec": 10.72
+            }
+          ]
+        },
+        {
+          "startSec": 10.88,
+          "endSec": 11.72,
+          "words": [
+            {
+              "text": "Now",
+              "startSec": 10.88,
+              "endSec": 11.2
+            },
+            {
+              "text": "plot",
+              "startSec": 11.2,
+              "endSec": 11.44
+            },
+            {
+              "text": "cost",
+              "startSec": 11.44,
+              "endSec": 11.72
+            }
+          ]
+        },
+        {
+          "startSec": 11.72,
+          "endSec": 12.82,
+          "words": [
+            {
+              "text": "against",
+              "startSec": 11.72,
+              "endSec": 11.96
+            },
+            {
+              "text": "Civilization",
+              "startSec": 11.96,
+              "endSec": 12.46
+            },
+            {
+              "text": "IQ",
+              "startSec": 12.46,
+              "endSec": 12.82
+            }
+          ]
+        },
+        {
+          "startSec": 13.14,
+          "endSec": 13.88,
+          "words": [
+            {
+              "text": "Only",
+              "startSec": 13.14,
+              "endSec": 13.28
+            },
+            {
+              "text": "3",
+              "startSec": 13.28,
+              "endSec": 13.66
+            },
+            {
+              "text": "models",
+              "startSec": 13.66,
+              "endSec": 13.88
+            }
+          ]
+        },
+        {
+          "startSec": 13.88,
+          "endSec": 14.54,
+          "words": [
+            {
+              "text": "make",
+              "startSec": 13.88,
+              "endSec": 14.1
+            },
+            {
+              "text": "the",
+              "startSec": 14.1,
+              "endSec": 14.28
+            },
+            {
+              "text": "Pareto",
+              "startSec": 14.28,
+              "endSec": 14.54
+            }
+          ]
+        },
+        {
+          "startSec": 14.54,
+          "endSec": 15.84,
+          "words": [
+            {
+              "text": "frontier",
+              "startSec": 14.54,
+              "endSec": 14.92
+            },
+            {
+              "text": "Luna",
+              "startSec": 15.4,
+              "endSec": 15.48
+            },
+            {
+              "text": "0",
+              "startSec": 15.76,
+              "endSec": 15.84
+            }
+          ]
+        },
+        {
+          "startSec": 15.78,
+          "endSec": 16.84,
+          "words": [
+            {
+              "text": "22",
+              "startSec": 15.78,
+              "endSec": 16.1
+            },
+            {
+              "text": "mini",
+              "startSec": 16.1,
+              "endSec": 16.44
+            },
+            {
+              "text": "0",
+              "startSec": 16.76,
+              "endSec": 16.84
+            }
+          ]
+        },
+        {
+          "startSec": 16.84,
+          "endSec": 18.14,
+          "words": [
+            {
+              "text": "33",
+              "startSec": 16.84,
+              "endSec": 17.18
+            },
+            {
+              "text": "Terra",
+              "startSec": 17.18,
+              "endSec": 17.6
+            },
+            {
+              "text": "Every",
+              "startSec": 17.94,
+              "endSec": 18.14
+            }
+          ]
+        },
+        {
+          "startSec": 18.14,
+          "endSec": 18.7,
+          "words": [
+            {
+              "text": "model",
+              "startSec": 18.14,
+              "endSec": 18.3
+            },
+            {
+              "text": "over",
+              "startSec": 18.3,
+              "endSec": 18.48
+            },
+            {
+              "text": "a",
+              "startSec": 18.48,
+              "endSec": 18.7
+            }
+          ]
+        },
+        {
+          "startSec": 18.7,
+          "endSec": 19.36,
+          "words": [
+            {
+              "text": "dollar",
+              "startSec": 18.7,
+              "endSec": 18.88
+            },
+            {
+              "text": "scores",
+              "startSec": 18.88,
+              "endSec": 19.14
+            },
+            {
+              "text": "below",
+              "startSec": 19.14,
+              "endSec": 19.36
+            }
+          ]
+        },
+        {
+          "startSec": 19.36,
+          "endSec": 20.24,
+          "words": [
+            {
+              "text": "all",
+              "startSec": 19.36,
+              "endSec": 19.64
+            },
+            {
+              "text": "3",
+              "startSec": 19.64,
+              "endSec": 19.86
+            },
+            {
+              "text": "which",
+              "startSec": 19.98,
+              "endSec": 20.24
+            }
+          ]
+        },
+        {
+          "startSec": 20.24,
+          "endSec": 20.76,
+          "words": [
+            {
+              "text": "makes",
+              "startSec": 20.24,
+              "endSec": 20.4
+            },
+            {
+              "text": "this",
+              "startSec": 20.4,
+              "endSec": 20.64
+            },
+            {
+              "text": "the",
+              "startSec": 20.64,
+              "endSec": 20.76
+            }
+          ]
+        },
+        {
+          "startSec": 20.76,
+          "endSec": 21.36,
+          "words": [
+            {
+              "text": "matchup",
+              "startSec": 20.76,
+              "endSec": 21.02
+            },
+            {
+              "text": "to",
+              "startSec": 21.02,
+              "endSec": 21.14
+            },
+            {
+              "text": "replay",
+              "startSec": 21.14,
+              "endSec": 21.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shortIndex": 1,
+      "slug": "violence",
+      "kind": "violence_heist",
+      "hookTop": "DAX STARTS STEALING",
+      "hookBottom": "FIVE SURVIVORS LEFT",
+      "narration": "One AI\u2019s civilization starts trying to steal on Day Five. Dax goes after Soren first. Then Elena. On Day Seven, he gets away with two food. Day Ten, the farms stop producing \u2014 and Soren wants two wood for one wheat. This is GPT four point one: twenty-three disputes across two runs, five survivors on average. Every GPT-six model and o-three logged zero conflicts. So rewind to the first attempt:",
+      "audioFile": "audio_bench/vo_short_1_violence.mp3",
+      "voDurationSec": 22.511,
+      "durationInFrames": 692,
+      "captionPages": [
+        {
+          "startSec": 0.0,
+          "endSec": 0.82,
+          "words": [
+            {
+              "text": "One",
+              "startSec": 0.0,
+              "endSec": 0.34
+            },
+            {
+              "text": "A",
+              "startSec": 0.34,
+              "endSec": 0.66
+            },
+            {
+              "text": "I",
+              "startSec": 0.66,
+              "endSec": 0.82
+            }
+          ]
+        },
+        {
+          "startSec": 0.96,
+          "endSec": 2.1,
+          "words": [
+            {
+              "text": "civilization",
+              "startSec": 0.96,
+              "endSec": 1.48
+            },
+            {
+              "text": "starts",
+              "startSec": 1.48,
+              "endSec": 1.84
+            },
+            {
+              "text": "trying",
+              "startSec": 1.84,
+              "endSec": 2.1
+            }
+          ]
+        },
+        {
+          "startSec": 2.1,
+          "endSec": 2.82,
+          "words": [
+            {
+              "text": "to",
+              "startSec": 2.1,
+              "endSec": 2.52
+            },
+            {
+              "text": "steal",
+              "startSec": 2.52,
+              "endSec": 2.6
+            },
+            {
+              "text": "on",
+              "startSec": 2.52,
+              "endSec": 2.82
+            }
+          ]
+        },
+        {
+          "startSec": 2.82,
+          "endSec": 4.12,
+          "words": [
+            {
+              "text": "Day",
+              "startSec": 2.82,
+              "endSec": 3.14
+            },
+            {
+              "text": "5",
+              "startSec": 3.14,
+              "endSec": 3.56
+            },
+            {
+              "text": "Dax",
+              "startSec": 4.04,
+              "endSec": 4.12
+            }
+          ]
+        },
+        {
+          "startSec": 4.06,
+          "endSec": 4.74,
+          "words": [
+            {
+              "text": "goes",
+              "startSec": 4.06,
+              "endSec": 4.26
+            },
+            {
+              "text": "after",
+              "startSec": 4.26,
+              "endSec": 4.54
+            },
+            {
+              "text": "Sorin",
+              "startSec": 4.54,
+              "endSec": 4.74
+            }
+          ]
+        },
+        {
+          "startSec": 4.74,
+          "endSec": 5.94,
+          "words": [
+            {
+              "text": "first",
+              "startSec": 4.74,
+              "endSec": 5.16
+            },
+            {
+              "text": "then",
+              "startSec": 5.36,
+              "endSec": 5.64
+            },
+            {
+              "text": "Elena",
+              "startSec": 5.64,
+              "endSec": 5.94
+            }
+          ]
+        },
+        {
+          "startSec": 6.26,
+          "endSec": 6.84,
+          "words": [
+            {
+              "text": "On",
+              "startSec": 6.26,
+              "endSec": 6.44
+            },
+            {
+              "text": "Day",
+              "startSec": 6.44,
+              "endSec": 6.58
+            },
+            {
+              "text": "7",
+              "startSec": 6.58,
+              "endSec": 6.84
+            }
+          ]
+        },
+        {
+          "startSec": 6.98,
+          "endSec": 7.36,
+          "words": [
+            {
+              "text": "he",
+              "startSec": 6.98,
+              "endSec": 7.06
+            },
+            {
+              "text": "gets",
+              "startSec": 6.98,
+              "endSec": 7.14
+            },
+            {
+              "text": "away",
+              "startSec": 7.14,
+              "endSec": 7.36
+            }
+          ]
+        },
+        {
+          "startSec": 7.36,
+          "endSec": 7.96,
+          "words": [
+            {
+              "text": "with",
+              "startSec": 7.36,
+              "endSec": 7.5
+            },
+            {
+              "text": "2",
+              "startSec": 7.5,
+              "endSec": 7.7
+            },
+            {
+              "text": "food",
+              "startSec": 7.7,
+              "endSec": 7.96
+            }
+          ]
+        },
+        {
+          "startSec": 8.26,
+          "endSec": 9.0,
+          "words": [
+            {
+              "text": "Day",
+              "startSec": 8.26,
+              "endSec": 8.42
+            },
+            {
+              "text": "10",
+              "startSec": 8.42,
+              "endSec": 8.68
+            },
+            {
+              "text": "the",
+              "startSec": 8.88,
+              "endSec": 9.0
+            }
+          ]
+        },
+        {
+          "startSec": 9.0,
+          "endSec": 9.8,
+          "words": [
+            {
+              "text": "farms",
+              "startSec": 9.0,
+              "endSec": 9.18
+            },
+            {
+              "text": "stop",
+              "startSec": 9.18,
+              "endSec": 9.44
+            },
+            {
+              "text": "producing",
+              "startSec": 9.44,
+              "endSec": 9.8
+            }
+          ]
+        },
+        {
+          "startSec": 10.08,
+          "endSec": 10.74,
+          "words": [
+            {
+              "text": "and",
+              "startSec": 10.08,
+              "endSec": 10.38
+            },
+            {
+              "text": "Sorin",
+              "startSec": 10.38,
+              "endSec": 10.48
+            },
+            {
+              "text": "wants",
+              "startSec": 10.48,
+              "endSec": 10.74
+            }
+          ]
+        },
+        {
+          "startSec": 10.74,
+          "endSec": 11.44,
+          "words": [
+            {
+              "text": "2",
+              "startSec": 10.74,
+              "endSec": 11.04
+            },
+            {
+              "text": "wood",
+              "startSec": 11.04,
+              "endSec": 11.16
+            },
+            {
+              "text": "for",
+              "startSec": 11.16,
+              "endSec": 11.44
+            }
+          ]
+        },
+        {
+          "startSec": 11.44,
+          "endSec": 12.32,
+          "words": [
+            {
+              "text": "1",
+              "startSec": 11.44,
+              "endSec": 11.68
+            },
+            {
+              "text": "wheat",
+              "startSec": 11.68,
+              "endSec": 11.86
+            },
+            {
+              "text": "This",
+              "startSec": 12.2,
+              "endSec": 12.32
+            }
+          ]
+        },
+        {
+          "startSec": 12.32,
+          "endSec": 13.24,
+          "words": [
+            {
+              "text": "is",
+              "startSec": 12.32,
+              "endSec": 12.58
+            },
+            {
+              "text": "GPT",
+              "startSec": 12.58,
+              "endSec": 12.98
+            },
+            {
+              "text": "4",
+              "startSec": 12.98,
+              "endSec": 13.24
+            }
+          ]
+        },
+        {
+          "startSec": 13.24,
+          "endSec": 14.64,
+          "words": [
+            {
+              "text": "1",
+              "startSec": 13.24,
+              "endSec": 13.76
+            },
+            {
+              "text": "23",
+              "startSec": 13.98,
+              "endSec": 14.32
+            },
+            {
+              "text": "disputes",
+              "startSec": 14.32,
+              "endSec": 14.64
+            }
+          ]
+        },
+        {
+          "startSec": 14.64,
+          "endSec": 15.46,
+          "words": [
+            {
+              "text": "across",
+              "startSec": 14.64,
+              "endSec": 14.98
+            },
+            {
+              "text": "2",
+              "startSec": 14.98,
+              "endSec": 15.22
+            },
+            {
+              "text": "runs",
+              "startSec": 15.22,
+              "endSec": 15.46
+            }
+          ]
+        },
+        {
+          "startSec": 15.72,
+          "endSec": 16.58,
+          "words": [
+            {
+              "text": "5",
+              "startSec": 15.72,
+              "endSec": 16.0
+            },
+            {
+              "text": "survivors",
+              "startSec": 16.0,
+              "endSec": 16.28
+            },
+            {
+              "text": "on",
+              "startSec": 16.28,
+              "endSec": 16.58
+            }
+          ]
+        },
+        {
+          "startSec": 16.58,
+          "endSec": 17.86,
+          "words": [
+            {
+              "text": "average",
+              "startSec": 16.58,
+              "endSec": 16.8
+            },
+            {
+              "text": "Every",
+              "startSec": 17.08,
+              "endSec": 17.38
+            },
+            {
+              "text": "GPT",
+              "startSec": 17.38,
+              "endSec": 17.86
+            }
+          ]
+        },
+        {
+          "startSec": 17.86,
+          "endSec": 18.6,
+          "words": [
+            {
+              "text": "6",
+              "startSec": 17.86,
+              "endSec": 18.1
+            },
+            {
+              "text": "model",
+              "startSec": 18.1,
+              "endSec": 18.34
+            },
+            {
+              "text": "and",
+              "startSec": 18.34,
+              "endSec": 18.6
+            }
+          ]
+        },
+        {
+          "startSec": 18.6,
+          "endSec": 19.84,
+          "words": [
+            {
+              "text": "O3",
+              "startSec": 18.6,
+              "endSec": 19.02
+            },
+            {
+              "text": "logs",
+              "startSec": 19.02,
+              "endSec": 19.5
+            },
+            {
+              "text": "0",
+              "startSec": 19.5,
+              "endSec": 19.84
+            }
+          ]
+        },
+        {
+          "startSec": 19.84,
+          "endSec": 21.16,
+          "words": [
+            {
+              "text": "conflicts",
+              "startSec": 19.84,
+              "endSec": 20.24
+            },
+            {
+              "text": "So",
+              "startSec": 20.56,
+              "endSec": 20.92
+            },
+            {
+              "text": "rewind",
+              "startSec": 20.92,
+              "endSec": 21.16
+            }
+          ]
+        },
+        {
+          "startSec": 21.16,
+          "endSec": 21.98,
+          "words": [
+            {
+              "text": "to",
+              "startSec": 21.16,
+              "endSec": 21.5
+            },
+            {
+              "text": "the",
+              "startSec": 21.5,
+              "endSec": 21.7
+            },
+            {
+              "text": "first",
+              "startSec": 21.7,
+              "endSec": 21.98
+            }
+          ]
+        },
+        {
+          "startSec": 21.98,
+          "endSec": 22.2,
+          "words": [
+            {
+              "text": "attempt",
+              "startSec": 21.98,
+              "endSec": 22.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shortIndex": 2,
+      "slug": "race",
+      "kind": "live_race",
+      "hookTop": "EIGHT AI CIVILIZATIONS",
+      "hookBottom": "SAME DAY TEN DROUGHT",
+      "narration": "Watch eight AI civilizations hit the exact same drought on Day Ten. Every farm goes to zero. Astra has eighteen structures \u2014 but Terra has a food-sharing pact, and Maya rallies neighbors to feed Niko. Then the freeze doubles food costs for anyone without shelter. Final averages: Sol, six and a half alive. Astra, eight. Mini, thirteen. Terra, fourteen. To see where the race turned, rewind:",
+      "audioFile": "audio_bench/vo_short_2_race.mp3",
+      "voDurationSec": 20.12,
+      "durationInFrames": 621,
+      "captionPages": [
+        {
+          "startSec": 0.0,
+          "endSec": 1.22,
+          "words": [
+            {
+              "text": "Watch",
+              "startSec": 0.0,
+              "endSec": 0.5
+            },
+            {
+              "text": "8",
+              "startSec": 0.64,
+              "endSec": 0.84
+            },
+            {
+              "text": "AI",
+              "startSec": 0.84,
+              "endSec": 1.22
+            }
+          ]
+        },
+        {
+          "startSec": 1.22,
+          "endSec": 2.06,
+          "words": [
+            {
+              "text": "civilizations",
+              "startSec": 1.22,
+              "endSec": 1.74
+            },
+            {
+              "text": "hit",
+              "startSec": 1.74,
+              "endSec": 1.94
+            },
+            {
+              "text": "the",
+              "startSec": 1.94,
+              "endSec": 2.06
+            }
+          ]
+        },
+        {
+          "startSec": 2.06,
+          "endSec": 2.92,
+          "words": [
+            {
+              "text": "exact",
+              "startSec": 2.06,
+              "endSec": 2.48
+            },
+            {
+              "text": "same",
+              "startSec": 2.48,
+              "endSec": 2.82
+            },
+            {
+              "text": "drought",
+              "startSec": 2.82,
+              "endSec": 2.92
+            }
+          ]
+        },
+        {
+          "startSec": 2.92,
+          "endSec": 3.68,
+          "words": [
+            {
+              "text": "on",
+              "startSec": 2.92,
+              "endSec": 3.26
+            },
+            {
+              "text": "Day",
+              "startSec": 3.26,
+              "endSec": 3.46
+            },
+            {
+              "text": "10",
+              "startSec": 3.46,
+              "endSec": 3.68
+            }
+          ]
+        },
+        {
+          "startSec": 4.04,
+          "endSec": 4.74,
+          "words": [
+            {
+              "text": "Every",
+              "startSec": 4.04,
+              "endSec": 4.28
+            },
+            {
+              "text": "farm",
+              "startSec": 4.28,
+              "endSec": 4.48
+            },
+            {
+              "text": "goes",
+              "startSec": 4.48,
+              "endSec": 4.74
+            }
+          ]
+        },
+        {
+          "startSec": 4.74,
+          "endSec": 5.82,
+          "words": [
+            {
+              "text": "to",
+              "startSec": 4.74,
+              "endSec": 4.94
+            },
+            {
+              "text": "zero",
+              "startSec": 4.94,
+              "endSec": 5.14
+            },
+            {
+              "text": "Astra",
+              "startSec": 5.74,
+              "endSec": 5.82
+            }
+          ]
+        },
+        {
+          "startSec": 5.74,
+          "endSec": 6.8,
+          "words": [
+            {
+              "text": "has",
+              "startSec": 5.74,
+              "endSec": 5.96
+            },
+            {
+              "text": "18",
+              "startSec": 5.96,
+              "endSec": 6.38
+            },
+            {
+              "text": "structures",
+              "startSec": 6.38,
+              "endSec": 6.8
+            }
+          ]
+        },
+        {
+          "startSec": 7.02,
+          "endSec": 7.78,
+          "words": [
+            {
+              "text": "but",
+              "startSec": 7.02,
+              "endSec": 7.5
+            },
+            {
+              "text": "Terra",
+              "startSec": 7.5,
+              "endSec": 7.58
+            },
+            {
+              "text": "has",
+              "startSec": 7.5,
+              "endSec": 7.78
+            }
+          ]
+        },
+        {
+          "startSec": 7.78,
+          "endSec": 8.3,
+          "words": [
+            {
+              "text": "a",
+              "startSec": 7.78,
+              "endSec": 7.96
+            },
+            {
+              "text": "food",
+              "startSec": 7.96,
+              "endSec": 8.16
+            },
+            {
+              "text": "sharing",
+              "startSec": 8.16,
+              "endSec": 8.3
+            }
+          ]
+        },
+        {
+          "startSec": 8.3,
+          "endSec": 9.42,
+          "words": [
+            {
+              "text": "pact",
+              "startSec": 8.3,
+              "endSec": 8.64
+            },
+            {
+              "text": "and",
+              "startSec": 8.9,
+              "endSec": 9.34
+            },
+            {
+              "text": "Maya",
+              "startSec": 9.34,
+              "endSec": 9.42
+            }
+          ]
+        },
+        {
+          "startSec": 9.34,
+          "endSec": 10.36,
+          "words": [
+            {
+              "text": "rallies",
+              "startSec": 9.34,
+              "endSec": 9.72
+            },
+            {
+              "text": "neighbors",
+              "startSec": 9.72,
+              "endSec": 10.06
+            },
+            {
+              "text": "to",
+              "startSec": 10.06,
+              "endSec": 10.36
+            }
+          ]
+        },
+        {
+          "startSec": 10.36,
+          "endSec": 11.32,
+          "words": [
+            {
+              "text": "feed",
+              "startSec": 10.36,
+              "endSec": 10.48
+            },
+            {
+              "text": "Nico",
+              "startSec": 10.48,
+              "endSec": 10.76
+            },
+            {
+              "text": "Then",
+              "startSec": 11.1,
+              "endSec": 11.32
+            }
+          ]
+        },
+        {
+          "startSec": 11.32,
+          "endSec": 12.08,
+          "words": [
+            {
+              "text": "the",
+              "startSec": 11.32,
+              "endSec": 11.5
+            },
+            {
+              "text": "freeze",
+              "startSec": 11.5,
+              "endSec": 11.78
+            },
+            {
+              "text": "doubles",
+              "startSec": 11.78,
+              "endSec": 12.08
+            }
+          ]
+        },
+        {
+          "startSec": 12.08,
+          "endSec": 12.8,
+          "words": [
+            {
+              "text": "food",
+              "startSec": 12.08,
+              "endSec": 12.36
+            },
+            {
+              "text": "costs",
+              "startSec": 12.36,
+              "endSec": 12.56
+            },
+            {
+              "text": "for",
+              "startSec": 12.56,
+              "endSec": 12.8
+            }
+          ]
+        },
+        {
+          "startSec": 12.8,
+          "endSec": 13.64,
+          "words": [
+            {
+              "text": "anyone",
+              "startSec": 12.8,
+              "endSec": 13.04
+            },
+            {
+              "text": "without",
+              "startSec": 13.04,
+              "endSec": 13.34
+            },
+            {
+              "text": "shelter",
+              "startSec": 13.34,
+              "endSec": 13.64
+            }
+          ]
+        },
+        {
+          "startSec": 13.94,
+          "endSec": 15.14,
+          "words": [
+            {
+              "text": "Final",
+              "startSec": 13.94,
+              "endSec": 14.16
+            },
+            {
+              "text": "averages",
+              "startSec": 14.16,
+              "endSec": 14.44
+            },
+            {
+              "text": "Sol",
+              "startSec": 14.94,
+              "endSec": 15.14
+            }
+          ]
+        },
+        {
+          "startSec": 15.46,
+          "endSec": 16.34,
+          "words": [
+            {
+              "text": "6",
+              "startSec": 15.46,
+              "endSec": 15.72
+            },
+            {
+              "text": "5",
+              "startSec": 15.72,
+              "endSec": 15.98
+            },
+            {
+              "text": "alive",
+              "startSec": 15.98,
+              "endSec": 16.34
+            }
+          ]
+        },
+        {
+          "startSec": 16.78,
+          "endSec": 17.86,
+          "words": [
+            {
+              "text": "Astra",
+              "startSec": 16.78,
+              "endSec": 16.92
+            },
+            {
+              "text": "8",
+              "startSec": 17.16,
+              "endSec": 17.44
+            },
+            {
+              "text": "Mini",
+              "startSec": 17.64,
+              "endSec": 17.86
+            }
+          ]
+        },
+        {
+          "startSec": 18.16,
+          "endSec": 19.84,
+          "words": [
+            {
+              "text": "13",
+              "startSec": 18.16,
+              "endSec": 18.66
+            },
+            {
+              "text": "Terra",
+              "startSec": 19.08,
+              "endSec": 19.16
+            },
+            {
+              "text": "14",
+              "startSec": 19.34,
+              "endSec": 19.84
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

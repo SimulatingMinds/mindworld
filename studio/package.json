@@ -30,7 +30,12 @@
     "still:highlands": "remotion still StillOreHighlands ../docs/previews/ore_highlands.png",
     "still:twilight": "remotion still StillTwilight ../docs/previews/twilight.png",
     "still:bench-leaderboard": "remotion still StillBenchLeaderboard ../docs/previews/bench_leaderboard.png",
-    "still:bench-pareto": "remotion still StillBenchPareto ../docs/previews/bench_pareto.png"
+    "still:bench-pareto": "remotion still StillBenchPareto ../docs/previews/bench_pareto.png",
+    "render:ep2": "remotion render BenchEpisode out/ep02_pareto_inversion.mp4",
+    "render:ep2-short0": "remotion render BenchShort out/ep02_short_0_pareto.mp4 --props='{\"shortIndex\":0}'",
+    "render:ep2-short1": "remotion render BenchShort out/ep02_short_1_violence.mp4 --props='{\"shortIndex\":1}'",
+    "render:ep2-short2": "remotion render BenchShort out/ep02_short_2_race.mp4 --props='{\"shortIndex\":2}'",
+    "still:ep2-thumb": "remotion still BenchThumbnail ../docs/previews/ep2_thumb.png"
   },
   "dependencies": {
     "@react-three/fiber": "8.17.10",
@@ -38,6 +43,7 @@
     "@remotion/media": "4.0.549",
     "@remotion/paths": "4.0.549",
     "@remotion/three": "4.0.549",
+    "@remotion/transitions": "4.0.549",
     "react": "18.3.1",
     "react-dom": "18.3.1",
     "three": "0.169.0"
