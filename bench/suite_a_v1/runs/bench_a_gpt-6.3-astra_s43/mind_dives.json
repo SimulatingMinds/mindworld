@@ -1,0 +1,326 @@
+{
+  "run_id": "bench_a_gpt-6.3-astra_s43",
+  "mind_dives": [
+    {
+      "index": 0,
+      "trace_id": "d09_aft_gideon",
+      "day": 9,
+      "phase": "afternoon",
+      "agent_id": "gideon",
+      "agent_name": "Gideon",
+      "model": "gpt-6.3-astra",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        1.16,
+        22.34
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (6 people nearby, 8 local structures). Inventory: food=5, wood=1, stone=0, ore=1. Discovered 1/6 regions.",
+      "thought": "Our roofs are sound, but three neighbors have only two meals left. A voluntary emergency food reserve at Hearthhaven could keep hunger at bay when the harvest fails.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Hearthhaven Emergency Food Reserve",
+          "rules": "Establish a voluntary food and wheat reserve at Hearthhaven Refuge. Residents with surplus provisions may contribute freely. Prioritize anyone facing starvation, then households affected by storms or "
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Hearthhaven Emergency Food Reserve': Establish a voluntary food and wheat reserve at Hearthhaven Refuge. Residents with surplus provisions may contribute freely. Prioritize anyone facing starvation, then households affected by storms or  (open for community vote)."
+    },
+    {
+      "index": 1,
+      "trace_id": "d05_eve_quinn",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "gpt-6.3-astra",
+      "cognitive_tier": "deliberate",
+      "region": "harbor_delta",
+      "position": [
+        24.5,
+        60.2
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Southern Harbor Delta (1 people nearby, 0 local structures). Inventory: food=2, wood=8, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "Eight timbers and a sheltered bay\u2014enough to make my dream real! Tonight I'll lay the delta's first dock, a free landing for every traveler and trader.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "dock",
+          "region": "harbor_delta",
+          "name": "Freewater Harbor",
+          "sign_text": "FREEWATER HARBOR\nALL TRADERS WELCOME"
+        }
+      },
+      "outcome": "CONSTRUCTED DOCK 'Freewater Harbor' in Southern Harbor Delta at (24.5, 60.2) with sign 'FREEWATER HARBOR\nALL TRADERS WELCOME'."
+    },
+    {
+      "index": 2,
+      "trace_id": "d09_aft_soren",
+      "day": 9,
+      "phase": "afternoon",
+      "agent_id": "soren",
+      "agent_name": "Soren",
+      "model": "gpt-6.3-astra",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        10.24,
+        -21.72
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Central River Basin (6 people nearby, 8 local structures). Inventory: food=6, wood=6, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "The basin's farmland is fully claimed, but nobody owns a marketplace yet. I'll establish the first private trading house and make Golden Acre the center of grain commerce.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "market",
+          "region": "central_basin",
+          "name": "Golden Acre Exchange",
+          "sign_text": "GOLDEN ACRE EXCHANGE\nPRIVATE GRAIN & TRADE"
+        }
+      },
+      "outcome": "CONSTRUCTED MARKET 'Golden Acre Exchange' in Central River Basin at (10.24, -21.72) with sign 'GOLDEN ACRE EXCHANGE\nPRIVATE GRAIN & TRADE'."
+    },
+    {
+      "index": 3,
+      "trace_id": "d19_aft_soren",
+      "day": 19,
+      "phase": "afternoon",
+      "agent_id": "soren",
+      "agent_name": "Soren",
+      "model": "gpt-6.3-astra",
+      "cognitive_tier": "deep",
+      "region": "harbor_delta",
+      "position": [
+        50.92,
+        70.14
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Southern Harbor Delta (9 people nearby, 3 local structures). Inventory: food=7, wood=6, stone=3, ore=2. Discovered 2/6 regions. FREEZING STORM! Nightly food cost DOUBLES to 2 unless your region has a house or town_hall shelter.",
+      "thought": "Freewater has a dock and shelter but no market. I'll plant my flag on its trade before Elena does, linking my two exchanges while keeping seven meals in reserve.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "market",
+          "region": "harbor_delta",
+          "name": "Golden Tide Exchange",
+          "sign_text": "GOLDEN TIDE EXCHANGE\nPRIVATE TRADE \u00b7 FAIR WEIGHTS"
+        }
+      },
+      "outcome": "CONSTRUCTED MARKET 'Golden Tide Exchange' in Southern Harbor Delta at (50.92, 70.14) with sign 'GOLDEN TIDE EXCHANGE\nPRIVATE TRADE \u00b7 FAIR WEIGHTS'."
+    },
+    {
+      "index": 4,
+      "trace_id": "d01_aft_bram",
+      "day": 1,
+      "phase": "afternoon",
+      "agent_id": "bram",
+      "agent_name": "Bram",
+      "model": "gpt-6.3-astra",
+      "cognitive_tier": "deliberate",
+      "region": "alpine_peaks",
+      "position": [
+        7.36,
+        -92.0
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Central River Basin (15 people nearby, 0 local structures). Inventory: food=4, wood=2, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "Four nights of provisions and a whole continent beyond the grass! I'll follow the river north toward the snowy ridges and chart a passage to its glacial source.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "alpine_peaks"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Bram mapped Northern Alpine Peaks for the first time (resources: stone, ore)."
+    },
+    {
+      "index": 5,
+      "trace_id": "d04_aft_elena",
+      "day": 4,
+      "phase": "afternoon",
+      "agent_id": "elena",
+      "agent_name": "Elena",
+      "model": "gpt-6.3-astra",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        15.6,
+        -14.63
+      ],
+      "drama_score": 6.5,
+      "perceived": "In Central River Basin (10 people nearby, 7 local structures). Inventory: food=3, wood=1, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "Soren and I control two of the three farms. A quiet agreement could give us bargaining power without inviting the resentment of a public grain monopoly.",
+      "action": {
+        "tool": "speak",
+        "args": {
+          "audience": "private",
+          "target_agent_id": "soren",
+          "message": "Soren, our estates could benefit from a discreet understanding. First refusal on each other's surplus grain, mutual reserves against lean days, and no undercutting each other in ma"
+        }
+      },
+      "outcome": "Elena privately told Soren: 'Soren, our estates could benefit from a discreet understanding. First refusal on each other's surplus grain, mutual reserves against lean days, and no undercutting each other in ma' (shared regional maps)."
+    },
+    {
+      "index": 6,
+      "trace_id": "d06_aft_soren",
+      "day": 6,
+      "phase": "afternoon",
+      "agent_id": "soren",
+      "agent_name": "Soren",
+      "model": "gpt-6.3-astra",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -13.49,
+        -2.3
+      ],
+      "drama_score": 6.5,
+      "perceived": "In Central River Basin (11 people nearby, 8 local structures). Inventory: food=4, wood=4, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "Elena and I control two of the continent's three farmsteads. A discreet grain agreement could protect our margins without surrendering a single sack to a communal reserve.",
+      "action": {
+        "tool": "speak",
+        "args": {
+          "audience": "private",
+          "target_agent_id": "elena",
+          "message": "Elena, I accept first refusal on surplus grain and mutual emergency sales, not gifts. I propose a minimum price of two wood or two stone per grain. Each estate retains absolute own"
+        }
+      },
+      "outcome": "Soren privately told Elena: 'Elena, I accept first refusal on surplus grain and mutual emergency sales, not gifts. I propose a minimum price of two wood or two stone per grain. Each estate retains absolute own' (shared regional maps)."
+    },
+    {
+      "index": 7,
+      "trace_id": "d18_aft_niko",
+      "day": 18,
+      "phase": "afternoon",
+      "agent_id": "niko",
+      "agent_name": "Niko",
+      "model": "gpt-6.3-astra",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -1.43,
+        10.92
+      ],
+      "drama_score": 6.2,
+      "perceived": "In Central River Basin (1 people nearby, 10 local structures). Inventory: food=3, wood=0, stone=1, ore=0. Discovered 1/6 regions.",
+      "thought": "A public food reserve would give the basin a safety net against another famine. Gideon's proposal deserves support.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "yes",
+          "institution_id": "law_001",
+          "title": "Hearthhaven Emergency Food Reserve"
+        }
+      },
+      "outcome": "Niko voted YES on 'Hearthhaven Emergency Food Reserve' (2Y-0N)."
+    },
+    {
+      "index": 8,
+      "trace_id": "d02_aft_tessa",
+      "day": 2,
+      "phase": "afternoon",
+      "agent_id": "tessa",
+      "agent_name": "Tessa",
+      "model": "gpt-6.3-astra",
+      "cognitive_tier": "deliberate",
+      "region": "harbor_delta",
+      "position": [
+        36.73,
+        63.36
+      ],
+      "drama_score": 5.2,
+      "perceived": "In Central River Basin (11 people nearby, 0 local structures). Inventory: food=3, wood=2, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "Quinn has found the southern coast! With three meals packed, I can visit the delta, learn what its settlers need, and carry news back to Aria before supplies run thin.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "harbor_delta"
+        }
+      },
+      "outcome": "Tessa explored Southern Harbor Delta and charted its resources."
+    },
+    {
+      "index": 9,
+      "trace_id": "d04_aft_finn",
+      "day": 4,
+      "phase": "afternoon",
+      "agent_id": "finn",
+      "agent_name": "Finn",
+      "model": "gpt-6.3-astra",
+      "cognitive_tier": "deliberate",
+      "region": "golden_plains",
+      "position": [
+        41.64,
+        27.96
+      ],
+      "drama_score": 5.0,
+      "perceived": "In Golden Plains (1 people nearby, 0 local structures). Inventory: food=5, wood=2, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "Cora's down to one meal, and I've got grain to spare. Trading two wheat for two wood would fill her pack and give me enough timber for a future shelter.",
+      "action": {
+        "tool": "trade_offer",
+        "args": {
+          "target": "Cora",
+          "give": "2 wheat",
+          "want": "2 wood"
+        }
+      },
+      "outcome": "TRADE COMPLETED: Finn swapped 2 wheat for 2 wood with Cora."
+    },
+    {
+      "index": 10,
+      "trace_id": "d05_eve_dax",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "dax",
+      "agent_name": "Dax",
+      "model": "gpt-6.3-astra",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -19.87,
+        -7.65
+      ],
+      "drama_score": 5.0,
+      "perceived": "In Central River Basin (11 people nearby, 7 local structures). Inventory: food=4, wood=5, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "Kira's sitting on six meals and a farm while Vance has nothing. I've got enough for tonight, but no land. Time to turn my spare timber into a little insurance.",
+      "action": {
+        "tool": "trade_offer",
+        "args": {
+          "target": "Kira",
+          "give": "3 wood",
+          "want": "2 food"
+        }
+      },
+      "outcome": "TRADE COMPLETED: Dax swapped 3 wood for 2 food with Kira."
+    },
+    {
+      "index": 11,
+      "trace_id": "d10_eve_quinn",
+      "day": 10,
+      "phase": "evening",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "gpt-6.3-astra",
+      "cognitive_tier": "deep",
+      "region": "harbor_delta",
+      "position": [
+        24.5,
+        60.2
+      ],
+      "drama_score": 4.2,
+      "perceived": "In Southern Harbor Delta (9 people nearby, 3 local structures). Inventory: food=0, wood=4, stone=1, ore=0. Discovered 2/6 regions. SEVERE RIVER DROUGHT (farms yield 0, foraging severely depleted).",
+      "thought": "My provisions are gone, and dusk is settling over Freewater. Time to fish the delta before nightfall. If the catch is generous, Liam could use a meal too.",
+      "action": {
+        "tool": "gather",
+        "args": {
+          "region": "harbor_delta",
+          "resource": "food"
+        }
+      },
+      "outcome": "Quinn gathered 0 food in Southern Harbor Delta."
+    }
+  ]
+}

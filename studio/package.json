@@ -35,7 +35,11 @@
     "render:ep2-short0": "remotion render BenchShort out/ep02_short_0_pareto.mp4 --props='{\"shortIndex\":0}'",
     "render:ep2-short1": "remotion render BenchShort out/ep02_short_1_violence.mp4 --props='{\"shortIndex\":1}'",
     "render:ep2-short2": "remotion render BenchShort out/ep02_short_2_race.mp4 --props='{\"shortIndex\":2}'",
-    "still:ep2-thumb": "remotion still BenchThumbnail ../docs/previews/ep2_thumb.png"
+    "still:ep2-thumb": "remotion still BenchThumbnail ../docs/previews/ep2_thumb.png",
+    "render:ep3": "remotion render Ep3Astra63 out/ep03_gpt63_astra.mp4",
+    "render:ep3-short0": "remotion render Ep3Short out/ep03_short_0_verdict.mp4 --props='{\"shortIndex\":0}'",
+    "render:ep3-short1": "remotion render Ep3Short out/ep03_short_1_race.mp4 --props='{\"shortIndex\":1}'",
+    "still:ep3-thumb": "remotion still Ep3Thumbnail ../docs/previews/ep3_thumb.png"
   },
   "dependencies": {
     "@react-three/fiber": "8.17.10",

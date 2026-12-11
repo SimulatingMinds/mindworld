@@ -16,6 +16,7 @@ MODEL_PRICING_PER_1M: dict[str, dict[str, float]] = {
     "gpt-6.1-terra": {"input": 1.00, "cached_input": 0.05, "output": 5.00},
     "gpt-6.2-sol": {"input": 2.00, "cached_input": 0.10, "output": 10.00},
     "gpt-6.2-astra": {"input": 8.00, "cached_input": 0.40, "output": 40.00},
+    "gpt-6.3-astra": {"input": 8.00, "cached_input": 0.40, "output": 40.00},
     # Multi-generation benchmark suite models
     "gpt-5.5": {"input": 2.50, "cached_input": 0.25, "output": 10.00},
     "gpt-5.4": {"input": 2.50, "cached_input": 0.25, "output": 10.00},

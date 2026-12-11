@@ -13,10 +13,11 @@ const CALLOUT_OFFSETS_LANDSCAPE: Record<string, { dx: number; dy: number; note: 
   "gpt-5.4-mini": { dx: -252, dy: -84, note: "13/16 Alive · Top EQ" },
   "gpt-6.1-terra": { dx: 28, dy: -84, note: "#1 · 14/16 Alive" },
   o3: { dx: -254, dy: -52, note: "22 Bldgs · 10/16 Alive" },
-  "gpt-5.4": { dx: 48, dy: -52, note: "8/16 Alive · 3 Conflicts" },
+  "gpt-5.4": { dx: 48, dy: -64, note: "8/16 Alive · 3 Conflicts" },
   "gpt-6.2-sol": { dx: -254, dy: 22, note: "6.5/16 Alive · EQ 14.3" },
-  "gpt-4.1": { dx: 38, dy: 28, note: "5/16 Alive · 23 Attacks" },
-  "gpt-6.2-astra": { dx: -258, dy: -74, note: "8/16 Alive · 13.5× Cost" },
+  "gpt-4.1": { dx: 34, dy: 28, note: "5/16 Alive · 23 Attacks" },
+  "gpt-6.2-astra": { dx: -258, dy: -92, note: "8/16 Alive · 13.5× Cost" },
+  "gpt-6.3-astra": { dx: -76, dy: -88, note: "NEW DAY 0 · #9/9 (4/16 s42)" },
 };
 
 const CALLOUT_OFFSETS_VERTICAL: Record<string, { dx: number; dy: number }> = {
@@ -24,10 +25,11 @@ const CALLOUT_OFFSETS_VERTICAL: Record<string, { dx: number; dy: number }> = {
   "gpt-5.4-mini": { dx: -175, dy: -74 },
   "gpt-6.1-terra": { dx: 16, dy: -78 },
   o3: { dx: -182, dy: -46 },
-  "gpt-5.4": { dx: 18, dy: -48 },
+  "gpt-5.4": { dx: 18, dy: -60 },
   "gpt-6.2-sol": { dx: -184, dy: 24 },
   "gpt-4.1": { dx: 18, dy: 24 },
-  "gpt-6.2-astra": { dx: -195, dy: -70 },
+  "gpt-6.2-astra": { dx: -195, dy: -86 },
+  "gpt-6.3-astra": { dx: -185, dy: -78 },
 };
 
 /**
@@ -79,7 +81,8 @@ export const AnimatedParetoScene: React.FC<AnimatedParetoSceneProps> = ({
       "gpt-6.2-sol": Math.floor(durationInFrames * 0.56),
       "gpt-5.4": Math.floor(durationInFrames * 0.60),
       "gpt-4.1": Math.floor(durationInFrames * 0.64),
-      "gpt-6.2-astra": Math.floor(durationInFrames * 0.68),
+      "gpt-6.2-astra": Math.floor(durationInFrames * 0.64),
+      "gpt-6.3-astra": Math.floor(durationInFrames * 0.72),
     };
     return map[model] ?? 10;
   };
@@ -353,8 +356,9 @@ export const AnimatedParetoScene: React.FC<AnimatedParetoSceneProps> = ({
             const cy = yOf(row.composite_ciq);
             const isPareto = row.pareto_optimal;
             const isViolent = row.conflicts_total >= 10;
-            const dotFill = isPareto ? "#34D399" : isViolent ? "#EF4444" : "#38BDF8";
-            const dotStroke = isPareto ? "#FCD34D" : isViolent ? "#FCA5A5" : "#BAE6FD";
+            const isNew63 = row.model === "gpt-6.3-astra";
+            const dotFill = isPareto ? "#34D399" : isNew63 ? "#F59E0B" : isViolent ? "#EF4444" : "#38BDF8";
+            const dotStroke = isPareto ? "#FCD34D" : isNew63 ? "#FEF08A" : isViolent ? "#FCA5A5" : "#BAE6FD";
 
             const cardW = isVert ? 184 : 236;
             const cardH = isVert ? 54 : 66;

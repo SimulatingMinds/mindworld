@@ -54,8 +54,9 @@ export const SurvivalRaceCanvas: React.FC<SurvivalRaceCanvasProps> = ({
     })
     .map((x) => x.m.model);
 
-  const rowHeight = isVert ? 128 : 88;
-  const rowGap = isVert ? 12 : 10;
+  const isNine = models.length >= 9;
+  const rowHeight = isVert ? (isNine ? 114 : 128) : isNine ? 78 : 88;
+  const rowGap = isVert ? (isNine ? 9 : 12) : isNine ? 7 : 10;
 
   // Ambient crisis wash opacity
   const droughtIntensity = isDrought
@@ -415,6 +416,22 @@ export const SurvivalRaceCanvas: React.FC<SurvivalRaceCanvasProps> = ({
                       >
                         ${m.avgSpendUsd.toFixed(2)}
                       </span>
+                      {m.model === "gpt-6.3-astra" && (
+                        <span
+                          style={{
+                            fontFamily: FONT_MONO,
+                            fontSize: 12,
+                            fontWeight: 900,
+                            padding: "2px 8px",
+                            borderRadius: 6,
+                            background: "#FCD34D",
+                            color: "#050811",
+                            letterSpacing: "0.06em",
+                          }}
+                        >
+                          NEW · DAY 0
+                        </span>
+                      )}
                       {isViolent && (
                         <span
                           style={{

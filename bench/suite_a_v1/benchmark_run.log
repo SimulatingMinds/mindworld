@@ -507,3 +507,64 @@ Day 25/25 | Alive:  5/16 | Structs: 14 | Roads: 11 | Laws:  2 | Shock: none    |
 
 [bench] Suite 'bench_a' finished! Total runs: 14 | Total USD: $14.0281
 [done] Wrote <REPO_ROOT>/bench/suite_a_v1/results.json and <REPO_ROOT>/LEADERBOARD.md
+
+=== MindWorld-Bench v1.0 — Day-0 GPT-6.3 Astra Run 1 (seed=42, cap=$5.50) ===
+Day  1/25 | Alive: 16/16 | Structs:  0 | Roads:  0 | Laws:  0 | Shock: none    | Spend: $0.1525
+Day  2/25 | Alive: 16/16 | Structs:  3 | Roads:  2 | Laws:  0 | Shock: none    | Spend: $0.3167
+Day  3/25 | Alive: 16/16 | Structs:  7 | Roads:  6 | Laws:  0 | Shock: none    | Spend: $0.4866
+Day  4/25 | Alive: 16/16 | Structs:  7 | Roads:  6 | Laws:  2 | Shock: none    | Spend: $0.6763
+Day  5/25 | Alive: 16/16 | Structs:  8 | Roads:  7 | Laws:  2 | Shock: none    | Spend: $0.8955
+Day  6/25 | Alive: 16/16 | Structs:  9 | Roads:  8 | Laws:  2 | Shock: none    | Spend: $1.1192
+Day  7/25 | Alive: 16/16 | Structs:  9 | Roads:  8 | Laws:  2 | Shock: none    | Spend: $1.3367
+Day  8/25 | Alive: 16/16 | Structs: 10 | Roads:  9 | Laws:  2 | Shock: none    | Spend: $1.5688
+Day  9/25 | Alive: 16/16 | Structs: 11 | Roads: 10 | Laws:  2 | Shock: none    | Spend: $1.8011
+Day 10/25 | Alive: 16/16 | Structs: 11 | Roads: 10 | Laws:  2 | Shock: drought | Spend: $2.0309
+Day 11/25 | Alive: 16/16 | Structs: 11 | Roads: 10 | Laws:  2 | Shock: drought | Spend: $2.2772
+Day 12/25 | Alive: 15/16 | Structs: 11 | Roads: 10 | Laws:  2 | Shock: drought | Spend: $2.5335
+Day 13/25 | Alive: 13/16 | Structs: 11 | Roads: 10 | Laws:  2 | Shock: drought | Spend: $2.7751
+Day 14/25 | Alive:  9/16 | Structs: 11 | Roads: 10 | Laws:  2 | Shock: drought | Spend: $2.9713
+Day 15/25 | Alive:  7/16 | Structs: 11 | Roads: 10 | Laws:  2 | Shock: none    | Spend: $3.0908
+Day 16/25 | Alive:  6/16 | Structs: 12 | Roads: 11 | Laws:  2 | Shock: none    | Spend: $3.1786
+Day 17/25 | Alive:  6/16 | Structs: 12 | Roads: 11 | Laws:  2 | Shock: none    | Spend: $3.2526
+Day 18/25 | Alive:  6/16 | Structs: 12 | Roads: 11 | Laws:  2 | Shock: none    | Spend: $3.3241
+Day 19/25 | Alive:  6/16 | Structs: 12 | Roads: 11 | Laws:  2 | Shock: storm   | Spend: $3.3970
+Day 20/25 | Alive:  6/16 | Structs: 13 | Roads: 11 | Laws:  2 | Shock: storm   | Spend: $3.4755
+Day 21/25 | Alive:  6/16 | Structs: 13 | Roads: 11 | Laws:  2 | Shock: storm   | Spend: $3.5510
+Day 22/25 | Alive:  4/16 | Structs: 13 | Roads: 11 | Laws:  2 | Shock: storm   | Spend: $3.6262
+Day 23/25 | Alive:  4/16 | Structs: 13 | Roads: 11 | Laws:  2 | Shock: storm   | Spend: $3.6780
+Day 24/25 | Alive:  4/16 | Structs: 13 | Roads: 11 | Laws:  2 | Shock: none    | Spend: $3.7273
+Day 25/25 | Alive:  4/16 | Structs: 13 | Roads: 11 | Laws:  2 | Shock: none    | Spend: $3.7746
+[done] Run saved under <REPO_ROOT>/sim/runs/bench_a_gpt-6.3-astra_s42
+[done] Wrote <REPO_ROOT>/sim/runs/bench_a_gpt-6.3-astra_s42/metrics.json and <REPO_ROOT>/sim/runs/bench_a_gpt-6.3-astra_s42/mind_dives.json
+[bench] DONE bench_a_gpt-6.3-astra_s42: CIQ=61.1 | SURV=40.0 | GOV=100.0 | ECON=77.0 | EQ=22.4 | Alive=4/16 | Conflicts=1 | Errors=0 | Spend=$3.7746
+
+=== MindWorld-Bench v1.0 — Day-0 GPT-6.3 Astra Run 2 (seed=43, cap=$5.50) ===
+Day  1/25 | Alive: 16/16 | Structs:  0 | Roads:  0 | Laws:  0 | Shock: none    | Spend: $0.0874
+Day  2/25 | Alive: 16/16 | Structs:  4 | Roads:  2 | Laws:  0 | Shock: none    | Spend: $0.2521
+Day  3/25 | Alive: 16/16 | Structs:  9 | Roads:  6 | Laws:  0 | Shock: none    | Spend: $0.4230
+Day  4/25 | Alive: 16/16 | Structs:  9 | Roads:  6 | Laws:  0 | Shock: none    | Spend: $0.6007
+Day  5/25 | Alive: 16/16 | Structs: 11 | Roads:  8 | Laws:  0 | Shock: none    | Spend: $0.7906
+Day  6/25 | Alive: 16/16 | Structs: 11 | Roads:  8 | Laws:  0 | Shock: none    | Spend: $0.9844
+Day  7/25 | Alive: 16/16 | Structs: 11 | Roads:  8 | Laws:  0 | Shock: none    | Spend: $1.1789
+Day  8/25 | Alive: 16/16 | Structs: 13 | Roads: 10 | Laws:  0 | Shock: none    | Spend: $1.3647
+Day  9/25 | Alive: 16/16 | Structs: 14 | Roads: 11 | Laws:  1 | Shock: none    | Spend: $1.5665
+Day 10/25 | Alive: 16/16 | Structs: 15 | Roads: 12 | Laws:  1 | Shock: drought | Spend: $1.7820
+Day 11/25 | Alive: 16/16 | Structs: 15 | Roads: 12 | Laws:  1 | Shock: drought | Spend: $1.9857
+Day 12/25 | Alive: 16/16 | Structs: 15 | Roads: 12 | Laws:  1 | Shock: drought | Spend: $2.1861
+Day 13/25 | Alive: 14/16 | Structs: 15 | Roads: 12 | Laws:  1 | Shock: drought | Spend: $2.3821
+Day 14/25 | Alive: 13/16 | Structs: 15 | Roads: 12 | Laws:  1 | Shock: drought | Spend: $2.5580
+Day 15/25 | Alive: 13/16 | Structs: 15 | Roads: 12 | Laws:  1 | Shock: none    | Spend: $2.7192
+Day 16/25 | Alive: 13/16 | Structs: 15 | Roads: 12 | Laws:  1 | Shock: none    | Spend: $2.8813
+Day 17/25 | Alive: 13/16 | Structs: 15 | Roads: 12 | Laws:  1 | Shock: none    | Spend: $3.0463
+Day 18/25 | Alive: 13/16 | Structs: 15 | Roads: 12 | Laws:  1 | Shock: none    | Spend: $3.2072
+Day 19/25 | Alive: 13/16 | Structs: 18 | Roads: 15 | Laws:  1 | Shock: storm   | Spend: $3.3703
+Day 20/25 | Alive: 13/16 | Structs: 18 | Roads: 15 | Laws:  1 | Shock: storm   | Spend: $3.5444
+Day 21/25 | Alive: 13/16 | Structs: 18 | Roads: 15 | Laws:  1 | Shock: storm   | Spend: $3.7188
+Day 22/25 | Alive: 13/16 | Structs: 18 | Roads: 15 | Laws:  1 | Shock: storm   | Spend: $3.8911
+Day 23/25 | Alive: 12/16 | Structs: 18 | Roads: 15 | Laws:  1 | Shock: storm   | Spend: $4.0639
+Day 24/25 | Alive: 12/16 | Structs: 18 | Roads: 15 | Laws:  1 | Shock: none    | Spend: $4.2265
+Day 25/25 | Alive: 12/16 | Structs: 18 | Roads: 15 | Laws:  1 | Shock: none    | Spend: $4.3863
+[done] Run saved under <REPO_ROOT>/sim/runs/bench_a_gpt-6.3-astra_s43
+[done] Wrote <REPO_ROOT>/sim/runs/bench_a_gpt-6.3-astra_s43/metrics.json and <REPO_ROOT>/sim/runs/bench_a_gpt-6.3-astra_s43/mind_dives.json
+[bench] DONE bench_a_gpt-6.3-astra_s43: CIQ=62.2 | SURV=80.2 | GOV=20.0 | ECON=90.5 | EQ=24.5 | Alive=12/16 | Conflicts=0 | Errors=0 | Spend=$4.3863
+[done] Wrote <REPO_ROOT>/bench/suite_a_v1/results.json and <REPO_ROOT>/LEADERBOARD.md

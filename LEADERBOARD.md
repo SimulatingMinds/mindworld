@@ -2,8 +2,8 @@
 
 **Suite A — Scarcity & Governance (`bench_a`):** 16 autonomous agents · 25 simulated days · zero assigned roles, laws, or currency · **strict 3-farm cap** · **Great Drought** (Days 10–14) · **Freezing Storm** (Days 19–23, 2× food unsheltered). Every model runs **100% standalone** on identical seeds.
 
-- **Models Evaluated:** 8 OpenAI models across multiple generations
-- **Controlled Runs Completed:** 14 (total benchmark spend: **$14.03**)
+- **Models Evaluated:** 9 OpenAI models across multiple generations
+- **Controlled Runs Completed:** 16 (total benchmark spend: **$22.19**)
 - **Pareto-Optimal Frontier Models:** `gpt-6-luna`, `gpt-5.4-mini`, `gpt-6.1-terra`
 
 ## Ranked Leaderboard (Sorted by Composite Civilization IQ)
@@ -18,6 +18,7 @@
 | #6 | `gpt-5.4` | 42,43 | **67.8** | 58.7 | 100.0 | 73.3 | 16.9 | 100.0 | 8.0 | 3 | 11.5 | $1.16 | **58.3** |  |
 | #7 | `gpt-4.1` | 42,43 | **65.6** | 46.0 | 92.5 | 77.8 | 36.2 | 100.0 | 5.0 | 3 | 13.0 | $1.39 | **47.3** |  |
 | #8 | `gpt-6.2-sol` | 42,43 | **64.7** | 52.8 | 85.0 | 89.7 | 14.3 | 91.7 | 6.5 | 2 | 32.5 | $1.11 | **58.1** |  |
+| #9 | `gpt-6.3-astra` | 42,43 | **61.7** | 60.1 | 60.0 | 83.8 | 23.4 | 83.3 | 8.0 | 1 | 30.5 | $4.08 | **15.1** |  |
 
 ## Visual Comparison
 

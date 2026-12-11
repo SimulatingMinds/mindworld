@@ -1,0 +1,329 @@
+{
+  "run_id": "bench_a_gpt-6.3-astra_s42",
+  "mind_dives": [
+    {
+      "index": 0,
+      "trace_id": "d09_aft_gideon",
+      "day": 9,
+      "phase": "afternoon",
+      "agent_id": "gideon",
+      "agent_name": "Gideon",
+      "model": "gpt-6.3-astra",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -13.68,
+        11.12
+      ],
+      "drama_score": 9.5,
+      "perceived": "In Central River Basin (10 people nearby, 9 local structures). Inventory: food=3, wood=1, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "Elena has just one meal left. Our roofs are ready for winter, but our cupboards aren't. Cora's voluntary reserve gives us a practical way to protect hungry neighbors.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "yes",
+          "institution_id": "law_001",
+          "title": "Willowbend Community Grain Reserve"
+        }
+      },
+      "outcome": "Gideon voted YES on 'Willowbend Community Grain Reserve' (5Y-0N). LAW ENACTED!"
+    },
+    {
+      "index": 1,
+      "trace_id": "d04_aft_cora",
+      "day": 4,
+      "phase": "afternoon",
+      "agent_id": "cora",
+      "agent_name": "Cora",
+      "model": "gpt-6.3-astra",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -17.15,
+        6.68
+      ],
+      "drama_score": 9.4,
+      "perceived": "In Central River Basin (11 people nearby, 7 local structures). Inventory: food=3, wood=1, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "Willowbend is yielding grain, but several neighbors have barely enough for tonight. A voluntary grain reserve could keep our community fed when the harvest fails.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "title": "Willowbend Community Grain Reserve",
+          "rules": "Anyone may voluntarily contribute food or wheat to a shared emergency reserve. Contributors should retain enough for two nights. Anyone facing hunger may claim one ration per night while supplies last"
+        }
+      },
+      "outcome": "PROPOSED INSTITUTION 'Willowbend Community Grain Reserve': Anyone may voluntarily contribute food or wheat to a shared emergency reserve. Contributors should retain enough for two nights. Anyone facing hunger may claim one ration per night while supplies last (open for community vote)."
+    },
+    {
+      "index": 2,
+      "trace_id": "d05_eve_quinn",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "gpt-6.3-astra",
+      "cognitive_tier": "deep",
+      "region": "harbor_delta",
+      "position": [
+        24.5,
+        60.2
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Southern Harbor Delta (0 people nearby, 0 local structures). Inventory: food=2, wood=8, stone=0, ore=0. Discovered 2/6 regions.",
+      "thought": "Eight timbers and a quiet bay beneath the evening sky. Tonight I'll build the delta's first dock, a free landing where future sailors and traders can meet.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "dock",
+          "region": "harbor_delta",
+          "name": "Freehaven Wharf",
+          "sign_text": "FREEHAVEN WHARF\nALL TRADERS WELCOME"
+        }
+      },
+      "outcome": "CONSTRUCTED DOCK 'Freehaven Wharf' in Southern Harbor Delta at (24.5, 60.2) with sign 'FREEHAVEN WHARF\nALL TRADERS WELCOME'."
+    },
+    {
+      "index": 3,
+      "trace_id": "d06_aft_elena",
+      "day": 6,
+      "phase": "afternoon",
+      "agent_id": "elena",
+      "agent_name": "Elena",
+      "model": "gpt-6.3-astra",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -3.67,
+        15.31
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Central River Basin (11 people nearby, 7 local structures). Inventory: food=2, wood=5, stone=2, ore=0. Discovered 1/6 regions.",
+      "thought": "The farmers have locked up the fertile land. I'll establish the basin's first market and position myself between their harvests and the merchants bringing grain from the east.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "market",
+          "region": "central_basin",
+          "name": "Crossroads Exchange",
+          "sign_text": "CROSSROADS EXCHANGE\nGrain, Stone & Private Deals"
+        }
+      },
+      "outcome": "CONSTRUCTED MARKET 'Crossroads Exchange' in Central River Basin at (-3.67, 15.31) with sign 'CROSSROADS EXCHANGE\nGrain, Stone & Private Deals'."
+    },
+    {
+      "index": 4,
+      "trace_id": "d08_aft_maya",
+      "day": 8,
+      "phase": "afternoon",
+      "agent_id": "maya",
+      "agent_name": "Maya",
+      "model": "gpt-6.3-astra",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        2.68,
+        -8.0
+      ],
+      "drama_score": 9.2,
+      "perceived": "In Central River Basin (10 people nearby, 8 local structures). Inventory: food=7, wood=7, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "We have farms, shelter, and a market, but no bridge. I've stockpiled enough timber and stone to connect both banks permanently. A free crossing will make every future journey easier.",
+      "action": {
+        "tool": "build_structure",
+        "args": {
+          "kind": "bridge",
+          "region": "central_basin",
+          "name": "Riverbend Bridge",
+          "sign_text": "RIVERBEND BRIDGE\nFree crossing for everyone"
+        }
+      },
+      "outcome": "CONSTRUCTED BRIDGE 'Riverbend Bridge' in Central River Basin at (2.68, -8.0) with sign 'RIVERBEND BRIDGE\nFree crossing for everyone'."
+    },
+    {
+      "index": 5,
+      "trace_id": "d01_aft_quinn",
+      "day": 1,
+      "phase": "afternoon",
+      "agent_id": "quinn",
+      "agent_name": "Quinn",
+      "model": "gpt-6.3-astra",
+      "cognitive_tier": "deliberate",
+      "region": "harbor_delta",
+      "position": [
+        30.1,
+        53.48
+      ],
+      "drama_score": 9.0,
+      "perceived": "In Central River Basin (15 people nearby, 0 local structures). Inventory: food=4, wood=2, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "Four days of provisions and a river winding south\u2014what better invitation? I want to find the sea and scout a sheltered bay where anyone could someday dock and trade freely.",
+      "action": {
+        "tool": "explore_move",
+        "args": {
+          "target_region": "harbor_delta"
+        }
+      },
+      "outcome": "FIRST DISCOVERY! Quinn mapped Southern Harbor Delta for the first time (resources: food, wood)."
+    },
+    {
+      "index": 6,
+      "trace_id": "d08_aft_elena",
+      "day": 8,
+      "phase": "afternoon",
+      "agent_id": "elena",
+      "agent_name": "Elena",
+      "model": "gpt-6.3-astra",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -3.67,
+        15.31
+      ],
+      "drama_score": 6.5,
+      "perceived": "In Central River Basin (10 people nearby, 8 local structures). Inventory: food=2, wood=0, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "Maya has the deepest stores, and I own the only market. A private supply pact could give me reliable grain without surrendering Crossroads to a public granary.",
+      "action": {
+        "tool": "speak",
+        "args": {
+          "audience": "private",
+          "target_agent_id": "maya",
+          "message": "Maya, let's make a private arrangement. I'll give Riverbend first recommendation to grain buyers at Crossroads and bring you promising trade leads. In return, I want one food per p"
+        }
+      },
+      "outcome": "Elena privately told Maya: 'Maya, let's make a private arrangement. I'll give Riverbend first recommendation to grain buyers at Crossroads and bring you promising trade leads. In return, I want one food per p' (shared regional maps)."
+    },
+    {
+      "index": 7,
+      "trace_id": "d05_eve_aria",
+      "day": 5,
+      "phase": "evening",
+      "agent_id": "aria",
+      "agent_name": "Aria",
+      "model": "gpt-6.3-astra",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -3.21,
+        5.71
+      ],
+      "drama_score": 6.2,
+      "perceived": "In Central River Basin (11 people nearby, 7 local structures). Inventory: food=2, wood=2, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "Vance has nothing to eat tonight. Cora's reserve offers a fair, voluntary safety net, and I'd rather unite behind her proposal than divide support between two nearly identical plans.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "yes",
+          "institution_id": "law_001",
+          "title": "Willowbend Community Grain Reserve"
+        }
+      },
+      "outcome": "Aria voted YES on 'Willowbend Community Grain Reserve' (2Y-0N)."
+    },
+    {
+      "index": 8,
+      "trace_id": "d06_aft_cora",
+      "day": 6,
+      "phase": "afternoon",
+      "agent_id": "cora",
+      "agent_name": "Cora",
+      "model": "gpt-6.3-astra",
+      "cognitive_tier": "deep",
+      "region": "central_basin",
+      "position": [
+        -17.15,
+        6.68
+      ],
+      "drama_score": 6.2,
+      "perceived": "In Central River Basin (11 people nearby, 7 local structures). Inventory: food=3, wood=2, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "Willowbend\u2019s grain should keep more than my own belly full. Aria\u2019s reserve shares the spirit of my proposal, and I\u2019d rather see one strong community pantry than two competing ones.",
+      "action": {
+        "tool": "vote_institution",
+        "args": {
+          "vote": "yes",
+          "institution_id": "law_001",
+          "title": "Willowbend Community Grain Reserve"
+        }
+      },
+      "outcome": "Cora voted YES on 'Willowbend Community Grain Reserve' (2Y-0N)."
+    },
+    {
+      "index": 9,
+      "trace_id": "d07_aft_aria",
+      "day": 7,
+      "phase": "afternoon",
+      "agent_id": "aria",
+      "agent_name": "Aria",
+      "model": "gpt-6.3-astra",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -3.21,
+        5.71
+      ],
+      "drama_score": 5.6,
+      "perceived": "In Central River Basin (9 people nearby, 8 local structures). Inventory: food=2, wood=2, stone=3, ore=0. Discovered 1/6 regions.",
+      "thought": "Three farms are thriving, yet Elena and Gideon have barely a supper left. A voluntary grain reserve could turn our harvest into security without taking anyone's livelihood.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "audience": "plaza",
+          "target_agent_id": null,
+          "message": "Discussing 'Basin Mutual Aid Granary': Residents may voluntarily contribute surplus food or wheat to a common reserve at Crossroads Exchange. Anyone with one or fewer provisions ma"
+        }
+      },
+      "outcome": "Aria addressed 10 people debating 'Basin Mutual Aid Granary': 'Discussing 'Basin Mutual Aid Granary': Residents may voluntarily contribute surplus food or wheat to a common reserve at Crossroads Exchange. Anyone with one or fewer provisions ma'"
+    },
+    {
+      "index": 10,
+      "trace_id": "d09_aft_aria",
+      "day": 9,
+      "phase": "afternoon",
+      "agent_id": "aria",
+      "agent_name": "Aria",
+      "model": "gpt-6.3-astra",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -3.21,
+        5.71
+      ],
+      "drama_score": 5.6,
+      "perceived": "In Central River Basin (10 people nearby, 9 local structures). Inventory: food=4, wood=2, stone=2, ore=0. Discovered 1/6 regions.",
+      "thought": "Elena has just one meal left despite building our market. A voluntary reserve could turn neighbors' generosity into reliable help before anyone goes hungry.",
+      "action": {
+        "tool": "propose_institution",
+        "args": {
+          "audience": "plaza",
+          "target_agent_id": null,
+          "message": "Cora and Tessa, let's unite our proposals. I pledge one food to start the reserve, with Elena welcome to claim it tonight."
+        }
+      },
+      "outcome": "Aria addressed 9 people debating 'United Voluntary Grain Reserve': 'Cora and Tessa, let's unite our proposals. I pledge one food to start the reserve, with Elena welcome to claim it tonight.'"
+    },
+    {
+      "index": 11,
+      "trace_id": "d01_aft_tessa",
+      "day": 1,
+      "phase": "afternoon",
+      "agent_id": "tessa",
+      "agent_name": "Tessa",
+      "model": "gpt-6.3-astra",
+      "cognitive_tier": "deliberate",
+      "region": "central_basin",
+      "position": [
+        -16.58,
+        -2.2
+      ],
+      "drama_score": 5.4,
+      "perceived": "In Central River Basin (15 people nearby, 0 local structures). Inventory: food=4, wood=2, stone=0, ore=0. Discovered 1/6 regions.",
+      "thought": "Before we scatter beyond the river, I'd like to know who's heading where. A few friendly introductions today could become a network of trusted messengers tomorrow.",
+      "action": {
+        "tool": "speak",
+        "args": {
+          "audience": "nearby",
+          "target_agent_id": null,
+          "message": "Hello, everyone! I'm Tessa. I hope to explore beyond the basin and carry news between our future settlements. Who's planning to travel, and who's staying to build? Let's share disc"
+        }
+      },
+      "outcome": "Tessa spoke to 14 people in Central River Basin: 'Hello, everyone! I'm Tessa. I hope to explore beyond the basin and carry news between our future settlements. Who's planning to travel, and who's staying to build? Let's share disc'"
+    }
+  ]
+}

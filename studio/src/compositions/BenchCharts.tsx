@@ -295,9 +295,9 @@ export const StillBenchLeaderboard: React.FC = () => {
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: "68px 340px 1fr 102px 98px 78px 92px 116px 124px",
+            gridTemplateColumns: "68px 360px 1fr 98px 94px 74px 88px 112px 122px",
             alignItems: "center",
-            padding: "4px 12px 10px 12px",
+            padding: "4px 12px 8px 12px",
             borderBottom: "1px solid rgba(148, 163, 184, 0.18)",
             fontFamily: FONT_MONO,
             fontSize: 13,
@@ -340,16 +340,22 @@ export const StillBenchLeaderboard: React.FC = () => {
                 key={row.model}
                 style={{
                   display: "grid",
-                  gridTemplateColumns: "68px 340px 1fr 102px 98px 78px 92px 116px 124px",
+                  gridTemplateColumns: "68px 360px 1fr 98px 94px 74px 88px 112px 122px",
                   alignItems: "center",
-                  padding: "11px 12px",
-                  borderRadius: 13,
-                  background: row.pareto_optimal
-                    ? "linear-gradient(90deg, rgba(16, 185, 129, 0.11) 0%, rgba(15, 23, 42, 0.55) 55%, rgba(251, 191, 36, 0.08) 100%)"
-                    : "rgba(15, 23, 42, 0.42)",
-                  border: row.pareto_optimal
-                    ? "1px solid rgba(52, 211, 153, 0.32)"
-                    : "1px solid rgba(148, 163, 184, 0.09)",
+                  padding: "7px 12px",
+                  borderRadius: 12,
+                  background:
+                    row.model === "gpt-6.3-astra"
+                      ? "linear-gradient(90deg, rgba(239, 68, 68, 0.16) 0%, rgba(15, 23, 42, 0.65) 55%, rgba(251, 191, 36, 0.10) 100%)"
+                      : row.pareto_optimal
+                      ? "linear-gradient(90deg, rgba(16, 185, 129, 0.11) 0%, rgba(15, 23, 42, 0.55) 55%, rgba(251, 191, 36, 0.08) 100%)"
+                      : "rgba(15, 23, 42, 0.42)",
+                  border:
+                    row.model === "gpt-6.3-astra"
+                      ? "1.5px solid rgba(251, 191, 36, 0.65)"
+                      : row.pareto_optimal
+                      ? "1px solid rgba(52, 211, 153, 0.32)"
+                      : "1px solid rgba(148, 163, 184, 0.09)",
                 }}
               >
                 {/* Rank */}
@@ -402,6 +408,22 @@ export const StillBenchLeaderboard: React.FC = () => {
                         }}
                       >
                         ★ PARETO
+                      </span>
+                    )}
+                    {row.model === "gpt-6.3-astra" && (
+                      <span
+                        style={{
+                          fontFamily: FONT_MONO,
+                          fontSize: 11,
+                          fontWeight: 900,
+                          color: "#050811",
+                          background: "#FCD34D",
+                          borderRadius: 6,
+                          padding: "2px 7px",
+                          letterSpacing: "0.06em",
+                        }}
+                      >
+                        NEW · DAY 0
                       </span>
                     )}
                     {row.conflicts_total >= 10 && (
@@ -636,7 +658,7 @@ export const StillBenchLeaderboard: React.FC = () => {
   );
 };
 
-// Explicit non-overlapping label callout offsets for the 8 models on the log-cost Pareto chart
+// Explicit non-overlapping label callout offsets for the 9 models on the log-cost Pareto chart
 const LABEL_LAYOUT: Record<
   string,
   { dx: number; dy: number; anchor: "left" | "right"; note?: string }
@@ -645,10 +667,11 @@ const LABEL_LAYOUT: Record<
   "gpt-5.4-mini": { dx: -268, dy: -86, anchor: "left", note: "13.0/16 Alive · Top Equity" },
   "gpt-6.1-terra": { dx: 30, dy: -86, anchor: "left", note: "#1 Overall · 14.0/16 Alive" },
   o3: { dx: -272, dy: -54, anchor: "left", note: "22 Structures · 10/16 Alive" },
-  "gpt-5.4": { dx: 54, dy: -54, anchor: "left", note: "8.0/16 Alive · 3 Conflicts" },
+  "gpt-5.4": { dx: 48, dy: -66, anchor: "left", note: "8.0/16 Alive · 3 Conflicts" },
   "gpt-6.2-sol": { dx: -272, dy: 22, anchor: "left", note: "6.5/16 Alive · Low Equity" },
-  "gpt-4.1": { dx: 42, dy: 30, anchor: "left", note: "5.0/16 Alive · 23 Conflicts" },
-  "gpt-6.2-astra": { dx: -274, dy: -74, anchor: "left", note: "8.0/16 Alive · 13× Cost of #1" },
+  "gpt-4.1": { dx: 34, dy: 30, anchor: "left", note: "5.0/16 Alive · 23 Conflicts" },
+  "gpt-6.2-astra": { dx: -274, dy: -96, anchor: "left", note: "8.0/16 Alive · 13× Cost of #1" },
+  "gpt-6.3-astra": { dx: -80, dy: -88, anchor: "left", note: "NEW DAY 0 · 4/16 s42, 12/16 s43" },
 };
 
 export const StillBenchPareto: React.FC = () => {
@@ -771,10 +794,9 @@ export const StillBenchPareto: React.FC = () => {
             HEADLINE DISCOVERY
           </div>
           <div style={{ fontSize: 17, color: "#e2e8f0", marginTop: 4, lineHeight: 1.35 }}>
-            <strong style={{ color: "#ffffff" }}>gpt-6.1-terra ($0.33)</strong> scored{" "}
-            <strong style={{ color: "#34d399" }}>+14.3 CIQ higher</strong> than{" "}
-            <strong style={{ color: "#fca5a5" }}>gpt-6.2-astra ($4.42)</strong> at{" "}
-            <strong style={{ color: "#fcd34d" }}>13.5× lower cost</strong>.
+            Day-0 <strong style={{ color: "#fcd34d" }}>gpt-6.3-astra ($4.08)</strong> scored{" "}
+            <strong style={{ color: "#fca5a5" }}>61.7 CIQ (#9/9)</strong> —{" "}
+            <strong style={{ color: "#34d399" }}>24.5 pts behind $0.33 Terra</strong>.
           </div>
         </div>
       </div>
@@ -965,8 +987,9 @@ export const StillBenchPareto: React.FC = () => {
 
             const isPareto = row.pareto_optimal;
             const isViolent = row.conflicts_total >= 10;
-            const dotFill = isPareto ? "#34d399" : isViolent ? "#ef4444" : "#38bdf8";
-            const dotStroke = isPareto ? "#fcd34d" : isViolent ? "#fca5a5" : "#bae6fd";
+            const isNew63 = row.model === "gpt-6.3-astra";
+            const dotFill = isPareto ? "#34d399" : isNew63 ? "#f59e0b" : isViolent ? "#ef4444" : "#38bdf8";
+            const dotStroke = isPareto ? "#fcd34d" : isNew63 ? "#fef08a" : isViolent ? "#fca5a5" : "#bae6fd";
 
             return (
               <g key={row.model}>
@@ -1085,7 +1108,7 @@ export const StillBenchPareto: React.FC = () => {
             <span style={{ color: "#34d399" }}>●</span> ★ Pareto-Optimal (3 models)
           </span>
           <span>
-            <span style={{ color: "#38bdf8" }}>●</span> Frontier / Reasoning (4 models)
+            <span style={{ color: "#f59e0b" }}>●</span> NEW Day-0 Flagship (gpt-6.3-astra)
           </span>
           <span>
             <span style={{ color: "#ef4444" }}>●</span> High-Conflict Collapse (gpt-4.1: 23 disputes)

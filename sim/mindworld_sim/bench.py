@@ -36,6 +36,7 @@ BENCH_SUITE_A_MODELS: list[BenchModelSpec] = [
     BenchModelSpec("gpt-6.2-sol", "GPT-6.2 (2026 Deliberate)", per_run_cap_usd=2.20, pass2_seed=True),
     BenchModelSpec("o3", "o3 (2025 Pure Reasoning)", per_run_cap_usd=2.80, pass2_seed=False),
     BenchModelSpec("gpt-6.2-astra", "GPT-6.2 (2026 Deep Frontier)", per_run_cap_usd=7.00, pass2_seed=False),
+    BenchModelSpec("gpt-6.3-astra", "GPT-6.3 (Dec 11 Flagship)", per_run_cap_usd=5.50, pass2_seed=True),
 ]
 
 

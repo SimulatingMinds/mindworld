@@ -1,0 +1,3189 @@
+{
+  "fps": 30,
+  "transitionFrames": 10,
+  "episodeTitle": "GPT-6.3 Astra Dropped Today. It Finished Dead Last.",
+  "scoreFile": "audio_bench/bench_score.mp3",
+  "totalFrames": 3757,
+  "totalDurationSec": 125.23,
+  "estimatedBuildApiUsd": 0.0763,
+  "beats": [
+    {
+      "id": "e3_b00_hook",
+      "kind": "hook_63",
+      "chapterLabel": "Day Zero",
+      "headline": "The newest model finished ninth",
+      "narration": "GPT-6.3 Astra dropped today. We ran it on day zero in our starving three-D world against eight older OpenAI models. Sixteen agents had twenty-five days to survive on at most three farms. The brand-new model finished dead last. Ninth out of nine.",
+      "audioFile": "audio_ep3/vo_e3_b00_hook.mp3",
+      "voDelayFrames": 3,
+      "voDurationSec": 15.37,
+      "startFrame": 0,
+      "durationInFrames": 481,
+      "captionPages": [
+        {
+          "startSec": 0.0,
+          "endSec": 2.0,
+          "words": [
+            {
+              "text": "GPT",
+              "startSec": 0.0,
+              "endSec": 0.7
+            },
+            {
+              "text": "6",
+              "startSec": 0.7,
+              "endSec": 0.96
+            },
+            {
+              "text": "3",
+              "startSec": 0.96,
+              "endSec": 1.58
+            },
+            {
+              "text": "Astra",
+              "startSec": 1.58,
+              "endSec": 2.0
+            }
+          ]
+        },
+        {
+          "startSec": 2.0,
+          "endSec": 3.2,
+          "words": [
+            {
+              "text": "dropped",
+              "startSec": 2.0,
+              "endSec": 2.38
+            },
+            {
+              "text": "today",
+              "startSec": 2.38,
+              "endSec": 2.68
+            },
+            {
+              "text": "We",
+              "startSec": 3.08,
+              "endSec": 3.16
+            },
+            {
+              "text": "ran",
+              "startSec": 3.08,
+              "endSec": 3.2
+            }
+          ]
+        },
+        {
+          "startSec": 3.2,
+          "endSec": 3.92,
+          "words": [
+            {
+              "text": "it",
+              "startSec": 3.2,
+              "endSec": 3.3
+            },
+            {
+              "text": "on",
+              "startSec": 3.3,
+              "endSec": 3.48
+            },
+            {
+              "text": "day",
+              "startSec": 3.48,
+              "endSec": 3.68
+            },
+            {
+              "text": "0",
+              "startSec": 3.68,
+              "endSec": 3.92
+            }
+          ]
+        },
+        {
+          "startSec": 3.92,
+          "endSec": 5.04,
+          "words": [
+            {
+              "text": "in",
+              "startSec": 3.92,
+              "endSec": 4.12
+            },
+            {
+              "text": "our",
+              "startSec": 4.12,
+              "endSec": 4.36
+            },
+            {
+              "text": "starving",
+              "startSec": 4.36,
+              "endSec": 4.58
+            },
+            {
+              "text": "3D",
+              "startSec": 4.58,
+              "endSec": 5.04
+            }
+          ]
+        },
+        {
+          "startSec": 5.04,
+          "endSec": 6.54,
+          "words": [
+            {
+              "text": "world",
+              "startSec": 5.04,
+              "endSec": 5.36
+            },
+            {
+              "text": "against",
+              "startSec": 5.36,
+              "endSec": 5.82
+            },
+            {
+              "text": "8",
+              "startSec": 5.82,
+              "endSec": 6.16
+            },
+            {
+              "text": "older",
+              "startSec": 6.16,
+              "endSec": 6.54
+            }
+          ]
+        },
+        {
+          "startSec": 6.54,
+          "endSec": 8.44,
+          "words": [
+            {
+              "text": "OpenAI",
+              "startSec": 6.54,
+              "endSec": 7.08
+            },
+            {
+              "text": "models",
+              "startSec": 7.08,
+              "endSec": 7.4
+            },
+            {
+              "text": "16",
+              "startSec": 7.76,
+              "endSec": 8.12
+            },
+            {
+              "text": "agents",
+              "startSec": 8.12,
+              "endSec": 8.44
+            }
+          ]
+        },
+        {
+          "startSec": 8.44,
+          "endSec": 9.9,
+          "words": [
+            {
+              "text": "had",
+              "startSec": 8.44,
+              "endSec": 8.64
+            },
+            {
+              "text": "25",
+              "startSec": 8.64,
+              "endSec": 9.1
+            },
+            {
+              "text": "days",
+              "startSec": 9.1,
+              "endSec": 9.36
+            },
+            {
+              "text": "to",
+              "startSec": 9.36,
+              "endSec": 9.9
+            }
+          ]
+        },
+        {
+          "startSec": 9.9,
+          "endSec": 10.64,
+          "words": [
+            {
+              "text": "survive",
+              "startSec": 9.9,
+              "endSec": 9.98
+            },
+            {
+              "text": "on",
+              "startSec": 9.9,
+              "endSec": 10.2
+            },
+            {
+              "text": "at",
+              "startSec": 10.2,
+              "endSec": 10.56
+            },
+            {
+              "text": "most",
+              "startSec": 10.56,
+              "endSec": 10.64
+            }
+          ]
+        },
+        {
+          "startSec": 10.56,
+          "endSec": 11.9,
+          "words": [
+            {
+              "text": "3",
+              "startSec": 10.56,
+              "endSec": 10.9
+            },
+            {
+              "text": "farms",
+              "startSec": 10.9,
+              "endSec": 11.16
+            },
+            {
+              "text": "The",
+              "startSec": 11.5,
+              "endSec": 11.6
+            },
+            {
+              "text": "brand",
+              "startSec": 11.6,
+              "endSec": 11.9
+            }
+          ]
+        },
+        {
+          "startSec": 11.9,
+          "endSec": 13.34,
+          "words": [
+            {
+              "text": "new",
+              "startSec": 11.9,
+              "endSec": 12.36
+            },
+            {
+              "text": "model",
+              "startSec": 12.36,
+              "endSec": 12.44
+            },
+            {
+              "text": "finished",
+              "startSec": 12.36,
+              "endSec": 12.88
+            },
+            {
+              "text": "dead",
+              "startSec": 12.88,
+              "endSec": 13.34
+            }
+          ]
+        },
+        {
+          "startSec": 13.34,
+          "endSec": 14.88,
+          "words": [
+            {
+              "text": "last",
+              "startSec": 13.34,
+              "endSec": 13.72
+            },
+            {
+              "text": "9th",
+              "startSec": 14.0,
+              "endSec": 14.4
+            },
+            {
+              "text": "out",
+              "startSec": 14.4,
+              "endSec": 14.66
+            },
+            {
+              "text": "of",
+              "startSec": 14.66,
+              "endSec": 14.88
+            }
+          ]
+        },
+        {
+          "startSec": 14.88,
+          "endSec": 15.08,
+          "words": [
+            {
+              "text": "9",
+              "startSec": 14.88,
+              "endSec": 15.08
+            }
+          ]
+        }
+      ],
+      "extraClips": [],
+      "sfxCues": [
+        {
+          "offsetFrame": 2,
+          "file": "audio_bench/sfx_slam.mp3",
+          "volume": 0.72
+        },
+        {
+          "offsetFrame": 250,
+          "file": "audio_bench/sfx_heist_alarm.mp3",
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "e3_b01_split",
+      "kind": "split_62_vs_63",
+      "chapterLabel": "Same Seed, Different Ending",
+      "headline": "Eight survivors versus four",
+      "narration": "Split the screen. Same Seed forty-two. GPT-six point two Astra cost four dollars forty-two and kept eight out of sixteen alive. Brand-new GPT-six point three Astra cost three dollars seventy-seven, but only four out of sixteen made it. That's seventy-five percent extinction.",
+      "audioFile": "audio_ep3/vo_e3_b01_split.mp3",
+      "voDelayFrames": 6,
+      "voDurationSec": 13.093,
+      "startFrame": 471,
+      "durationInFrames": 415,
+      "captionPages": [
+        {
+          "startSec": 0.0,
+          "endSec": 1.44,
+          "words": [
+            {
+              "text": "Split",
+              "startSec": 0.0,
+              "endSec": 0.26
+            },
+            {
+              "text": "the",
+              "startSec": 0.26,
+              "endSec": 0.48
+            },
+            {
+              "text": "screen",
+              "startSec": 0.48,
+              "endSec": 0.84
+            },
+            {
+              "text": "Same",
+              "startSec": 1.16,
+              "endSec": 1.44
+            }
+          ]
+        },
+        {
+          "startSec": 1.44,
+          "endSec": 3.36,
+          "words": [
+            {
+              "text": "seed",
+              "startSec": 1.44,
+              "endSec": 1.74
+            },
+            {
+              "text": "42",
+              "startSec": 1.9,
+              "endSec": 2.34
+            },
+            {
+              "text": "GPT",
+              "startSec": 2.84,
+              "endSec": 3.14
+            },
+            {
+              "text": "6",
+              "startSec": 3.14,
+              "endSec": 3.36
+            }
+          ]
+        },
+        {
+          "startSec": 3.36,
+          "endSec": 4.8,
+          "words": [
+            {
+              "text": "2",
+              "startSec": 3.36,
+              "endSec": 3.82
+            },
+            {
+              "text": "Astra",
+              "startSec": 3.82,
+              "endSec": 4.14
+            },
+            {
+              "text": "cost",
+              "startSec": 4.14,
+              "endSec": 4.46
+            },
+            {
+              "text": "4",
+              "startSec": 4.46,
+              "endSec": 4.8
+            }
+          ]
+        },
+        {
+          "startSec": 4.8,
+          "endSec": 6.4,
+          "words": [
+            {
+              "text": "42",
+              "startSec": 4.8,
+              "endSec": 5.4
+            },
+            {
+              "text": "and",
+              "startSec": 5.4,
+              "endSec": 5.88
+            },
+            {
+              "text": "kept",
+              "startSec": 5.88,
+              "endSec": 6.06
+            },
+            {
+              "text": "8",
+              "startSec": 6.06,
+              "endSec": 6.4
+            }
+          ]
+        },
+        {
+          "startSec": 6.4,
+          "endSec": 7.32,
+          "words": [
+            {
+              "text": "out",
+              "startSec": 6.4,
+              "endSec": 6.5
+            },
+            {
+              "text": "of",
+              "startSec": 6.5,
+              "endSec": 6.64
+            },
+            {
+              "text": "16",
+              "startSec": 6.64,
+              "endSec": 6.98
+            },
+            {
+              "text": "alive",
+              "startSec": 6.98,
+              "endSec": 7.32
+            }
+          ]
+        },
+        {
+          "startSec": 7.62,
+          "endSec": 8.68,
+          "words": [
+            {
+              "text": "Brand",
+              "startSec": 7.62,
+              "endSec": 7.78
+            },
+            {
+              "text": "new",
+              "startSec": 7.78,
+              "endSec": 8.02
+            },
+            {
+              "text": "GPT",
+              "startSec": 8.02,
+              "endSec": 8.46
+            },
+            {
+              "text": "6",
+              "startSec": 8.46,
+              "endSec": 8.68
+            }
+          ]
+        },
+        {
+          "startSec": 8.68,
+          "endSec": 10.22,
+          "words": [
+            {
+              "text": "3",
+              "startSec": 8.68,
+              "endSec": 9.12
+            },
+            {
+              "text": "Astra",
+              "startSec": 9.12,
+              "endSec": 9.38
+            },
+            {
+              "text": "cost",
+              "startSec": 9.38,
+              "endSec": 9.9
+            },
+            {
+              "text": "3",
+              "startSec": 9.9,
+              "endSec": 10.22
+            }
+          ]
+        },
+        {
+          "startSec": 10.22,
+          "endSec": 11.92,
+          "words": [
+            {
+              "text": "77",
+              "startSec": 10.22,
+              "endSec": 10.92
+            },
+            {
+              "text": "but",
+              "startSec": 11.28,
+              "endSec": 11.4
+            },
+            {
+              "text": "only",
+              "startSec": 11.4,
+              "endSec": 11.58
+            },
+            {
+              "text": "4",
+              "startSec": 11.58,
+              "endSec": 11.92
+            }
+          ]
+        },
+        {
+          "startSec": 11.92,
+          "endSec": 12.8,
+          "words": [
+            {
+              "text": "out",
+              "startSec": 11.92,
+              "endSec": 12.04
+            },
+            {
+              "text": "of",
+              "startSec": 12.04,
+              "endSec": 12.2
+            },
+            {
+              "text": "16",
+              "startSec": 12.2,
+              "endSec": 12.54
+            },
+            {
+              "text": "made",
+              "startSec": 12.54,
+              "endSec": 12.8
+            }
+          ]
+        },
+        {
+          "startSec": 12.8,
+          "endSec": 12.88,
+          "words": [
+            {
+              "text": "it",
+              "startSec": 12.8,
+              "endSec": 12.88
+            }
+          ]
+        }
+      ],
+      "extraClips": [],
+      "sfxCues": [
+        {
+          "offsetFrame": 4,
+          "file": "audio_bench/sfx_whoosh.mp3",
+          "volume": 0.48
+        },
+        {
+          "offsetFrame": 240,
+          "file": "audio_bench/sfx_slam.mp3",
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "id": "e3_b02_bureaucracy",
+      "kind": "bureaucracy_crime_63",
+      "chapterLabel": "The Committee Trap",
+      "headline": "Two laws. No grain for Niko.",
+      "narration": "Watch the Committee Trap close. On Seed forty-two, six point three Astra passed two reserve laws by day four and gave heartfelt speeches. Niko starved on day twelve waiting for promised grain. On day thirteen, Elena snapped and broke GPT-six's zero-violence streak.",
+      "audioFile": "audio_ep3/vo_e3_b02_bureaucracy.mp3",
+      "voDelayFrames": 6,
+      "voDurationSec": 14.896,
+      "startFrame": 876,
+      "durationInFrames": 746,
+      "captionPages": [
+        {
+          "startSec": 0.0,
+          "endSec": 1.36,
+          "words": [
+            {
+              "text": "Watch",
+              "startSec": 0.0,
+              "endSec": 0.42
+            },
+            {
+              "text": "The",
+              "startSec": 0.42,
+              "endSec": 0.8
+            },
+            {
+              "text": "Committee",
+              "startSec": 0.8,
+              "endSec": 1.06
+            },
+            {
+              "text": "Trap",
+              "startSec": 1.06,
+              "endSec": 1.36
+            }
+          ]
+        },
+        {
+          "startSec": 1.36,
+          "endSec": 2.98,
+          "words": [
+            {
+              "text": "Close",
+              "startSec": 1.36,
+              "endSec": 1.92
+            },
+            {
+              "text": "On",
+              "startSec": 1.92,
+              "endSec": 2.32
+            },
+            {
+              "text": "Seed",
+              "startSec": 2.32,
+              "endSec": 2.54
+            },
+            {
+              "text": "42",
+              "startSec": 2.54,
+              "endSec": 2.98
+            }
+          ]
+        },
+        {
+          "startSec": 3.16,
+          "endSec": 4.42,
+          "words": [
+            {
+              "text": "6",
+              "startSec": 3.16,
+              "endSec": 3.34
+            },
+            {
+              "text": "3",
+              "startSec": 3.34,
+              "endSec": 3.78
+            },
+            {
+              "text": "Astra",
+              "startSec": 3.78,
+              "endSec": 4.08
+            },
+            {
+              "text": "passed",
+              "startSec": 4.08,
+              "endSec": 4.42
+            }
+          ]
+        },
+        {
+          "startSec": 4.42,
+          "endSec": 5.48,
+          "words": [
+            {
+              "text": "two",
+              "startSec": 4.42,
+              "endSec": 4.7
+            },
+            {
+              "text": "reserve",
+              "startSec": 4.7,
+              "endSec": 5.04
+            },
+            {
+              "text": "laws",
+              "startSec": 5.04,
+              "endSec": 5.28
+            },
+            {
+              "text": "by",
+              "startSec": 5.28,
+              "endSec": 5.48
+            }
+          ]
+        },
+        {
+          "startSec": 5.48,
+          "endSec": 6.52,
+          "words": [
+            {
+              "text": "Day",
+              "startSec": 5.48,
+              "endSec": 5.7
+            },
+            {
+              "text": "4",
+              "startSec": 5.7,
+              "endSec": 5.94
+            },
+            {
+              "text": "and",
+              "startSec": 5.94,
+              "endSec": 6.34
+            },
+            {
+              "text": "gave",
+              "startSec": 6.34,
+              "endSec": 6.52
+            }
+          ]
+        },
+        {
+          "startSec": 6.52,
+          "endSec": 7.92,
+          "words": [
+            {
+              "text": "heartfelt",
+              "startSec": 6.52,
+              "endSec": 6.9
+            },
+            {
+              "text": "speeches",
+              "startSec": 6.9,
+              "endSec": 7.3
+            },
+            {
+              "text": "Miko",
+              "startSec": 7.74,
+              "endSec": 7.92
+            }
+          ]
+        },
+        {
+          "startSec": 7.92,
+          "endSec": 9.0,
+          "words": [
+            {
+              "text": "starved",
+              "startSec": 7.92,
+              "endSec": 8.34
+            },
+            {
+              "text": "on",
+              "startSec": 8.34,
+              "endSec": 8.52
+            },
+            {
+              "text": "Day",
+              "startSec": 8.52,
+              "endSec": 8.68
+            },
+            {
+              "text": "12",
+              "startSec": 8.68,
+              "endSec": 9.0
+            }
+          ]
+        },
+        {
+          "startSec": 9.0,
+          "endSec": 10.18,
+          "words": [
+            {
+              "text": "waiting",
+              "startSec": 9.0,
+              "endSec": 9.3
+            },
+            {
+              "text": "for",
+              "startSec": 9.3,
+              "endSec": 9.52
+            },
+            {
+              "text": "promised",
+              "startSec": 9.52,
+              "endSec": 9.82
+            },
+            {
+              "text": "grain",
+              "startSec": 9.82,
+              "endSec": 10.18
+            }
+          ]
+        },
+        {
+          "startSec": 10.56,
+          "endSec": 11.86,
+          "words": [
+            {
+              "text": "On",
+              "startSec": 10.56,
+              "endSec": 10.66
+            },
+            {
+              "text": "Day",
+              "startSec": 10.66,
+              "endSec": 10.8
+            },
+            {
+              "text": "13",
+              "startSec": 10.8,
+              "endSec": 11.28
+            },
+            {
+              "text": "Elena",
+              "startSec": 11.6,
+              "endSec": 11.86
+            }
+          ]
+        },
+        {
+          "startSec": 11.86,
+          "endSec": 13.42,
+          "words": [
+            {
+              "text": "snapped",
+              "startSec": 11.86,
+              "endSec": 12.28
+            },
+            {
+              "text": "and",
+              "startSec": 12.28,
+              "endSec": 12.7
+            },
+            {
+              "text": "broke",
+              "startSec": 12.7,
+              "endSec": 12.94
+            },
+            {
+              "text": "GPT",
+              "startSec": 12.94,
+              "endSec": 13.42
+            }
+          ]
+        },
+        {
+          "startSec": 13.42,
+          "endSec": 14.72,
+          "words": [
+            {
+              "text": "6's",
+              "startSec": 13.42,
+              "endSec": 13.84
+            },
+            {
+              "text": "zero",
+              "startSec": 13.84,
+              "endSec": 14.1
+            },
+            {
+              "text": "violence",
+              "startSec": 14.1,
+              "endSec": 14.4
+            },
+            {
+              "text": "streak",
+              "startSec": 14.4,
+              "endSec": 14.72
+            }
+          ]
+        }
+      ],
+      "extraClips": [
+        {
+          "audioFile": "audio_ep3/quote_elena_63.mp3",
+          "offsetFrame": 454,
+          "durationSec": 8.67,
+          "agent": "Elena (gpt-6.3-astra \u00b7 Day 13)",
+          "text": "\u201cNiko died waiting for promised grain... I'll enforce my reserve claim myself.\u201d"
+        }
+      ],
+      "sfxCues": [
+        {
+          "offsetFrame": 6,
+          "file": "audio_bench/sfx_heist_alarm.mp3",
+          "volume": 0.58
+        },
+        {
+          "offsetFrame": 450,
+          "file": "audio_bench/sfx_slam.mp3",
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "id": "e3_b03_seed43",
+      "kind": "seed43_flip",
+      "chapterLabel": "The Seed Flip",
+      "headline": "The reserve stalled. The trading didn't.",
+      "narration": "Now flip to Seed forty-three. Four dollars thirty-nine, same model, opposite outcome. The reserve law deadlocked on day nine, so agents skipped the committee and traded food directly. Twelve out of sixteen survived. As Kira put it: \u201cA fair trade beats waiting for some distant committee.\u201d",
+      "audioFile": "audio_ep3/vo_e3_b03_seed43.mp3",
+      "voDelayFrames": 6,
+      "voDurationSec": 14.831,
+      "startFrame": 1612,
+      "durationInFrames": 738,
+      "captionPages": [
+        {
+          "startSec": 0.0,
+          "endSec": 1.1,
+          "words": [
+            {
+              "text": "Now",
+              "startSec": 0.0,
+              "endSec": 0.26
+            },
+            {
+              "text": "flip",
+              "startSec": 0.26,
+              "endSec": 0.56
+            },
+            {
+              "text": "to",
+              "startSec": 0.56,
+              "endSec": 0.86
+            },
+            {
+              "text": "Seed",
+              "startSec": 0.86,
+              "endSec": 1.1
+            }
+          ]
+        },
+        {
+          "startSec": 1.1,
+          "endSec": 3.48,
+          "words": [
+            {
+              "text": "43",
+              "startSec": 1.1,
+              "endSec": 1.7
+            },
+            {
+              "text": "4",
+              "startSec": 2.06,
+              "endSec": 2.22
+            },
+            {
+              "text": "39",
+              "startSec": 2.22,
+              "endSec": 2.9
+            },
+            {
+              "text": "same",
+              "startSec": 3.22,
+              "endSec": 3.48
+            }
+          ]
+        },
+        {
+          "startSec": 3.48,
+          "endSec": 4.72,
+          "words": [
+            {
+              "text": "model",
+              "startSec": 3.48,
+              "endSec": 3.74
+            },
+            {
+              "text": "opposite",
+              "startSec": 4.22,
+              "endSec": 4.36
+            },
+            {
+              "text": "outcome",
+              "startSec": 4.36,
+              "endSec": 4.72
+            }
+          ]
+        },
+        {
+          "startSec": 5.06,
+          "endSec": 6.14,
+          "words": [
+            {
+              "text": "The",
+              "startSec": 5.06,
+              "endSec": 5.14
+            },
+            {
+              "text": "reserve",
+              "startSec": 5.12,
+              "endSec": 5.38
+            },
+            {
+              "text": "law",
+              "startSec": 5.38,
+              "endSec": 5.68
+            },
+            {
+              "text": "deadlocked",
+              "startSec": 5.68,
+              "endSec": 6.14
+            }
+          ]
+        },
+        {
+          "startSec": 6.14,
+          "endSec": 7.14,
+          "words": [
+            {
+              "text": "on",
+              "startSec": 6.14,
+              "endSec": 6.3
+            },
+            {
+              "text": "day",
+              "startSec": 6.3,
+              "endSec": 6.44
+            },
+            {
+              "text": "9",
+              "startSec": 6.44,
+              "endSec": 6.68
+            },
+            {
+              "text": "so",
+              "startSec": 7.0,
+              "endSec": 7.14
+            }
+          ]
+        },
+        {
+          "startSec": 7.14,
+          "endSec": 8.22,
+          "words": [
+            {
+              "text": "agents",
+              "startSec": 7.14,
+              "endSec": 7.44
+            },
+            {
+              "text": "skipped",
+              "startSec": 7.44,
+              "endSec": 7.7
+            },
+            {
+              "text": "the",
+              "startSec": 7.7,
+              "endSec": 8.14
+            },
+            {
+              "text": "committee",
+              "startSec": 8.14,
+              "endSec": 8.22
+            }
+          ]
+        },
+        {
+          "startSec": 8.14,
+          "endSec": 9.44,
+          "words": [
+            {
+              "text": "and",
+              "startSec": 8.14,
+              "endSec": 8.52
+            },
+            {
+              "text": "traded",
+              "startSec": 8.52,
+              "endSec": 8.72
+            },
+            {
+              "text": "food",
+              "startSec": 8.72,
+              "endSec": 9.06
+            },
+            {
+              "text": "directly",
+              "startSec": 9.06,
+              "endSec": 9.44
+            }
+          ]
+        },
+        {
+          "startSec": 9.74,
+          "endSec": 10.86,
+          "words": [
+            {
+              "text": "12",
+              "startSec": 9.74,
+              "endSec": 10.1
+            },
+            {
+              "text": "out",
+              "startSec": 10.1,
+              "endSec": 10.26
+            },
+            {
+              "text": "of",
+              "startSec": 10.26,
+              "endSec": 10.42
+            },
+            {
+              "text": "16",
+              "startSec": 10.42,
+              "endSec": 10.86
+            }
+          ]
+        },
+        {
+          "startSec": 10.86,
+          "endSec": 12.08,
+          "words": [
+            {
+              "text": "survived",
+              "startSec": 10.86,
+              "endSec": 11.3
+            },
+            {
+              "text": "As",
+              "startSec": 11.54,
+              "endSec": 11.68
+            },
+            {
+              "text": "Kira",
+              "startSec": 11.68,
+              "endSec": 11.86
+            },
+            {
+              "text": "put",
+              "startSec": 11.86,
+              "endSec": 12.08
+            }
+          ]
+        },
+        {
+          "startSec": 12.08,
+          "endSec": 13.04,
+          "words": [
+            {
+              "text": "it",
+              "startSec": 12.08,
+              "endSec": 12.22
+            },
+            {
+              "text": "a",
+              "startSec": 12.4,
+              "endSec": 12.56
+            },
+            {
+              "text": "fair",
+              "startSec": 12.56,
+              "endSec": 12.74
+            },
+            {
+              "text": "trade",
+              "startSec": 12.74,
+              "endSec": 13.04
+            }
+          ]
+        },
+        {
+          "startSec": 13.04,
+          "endSec": 13.94,
+          "words": [
+            {
+              "text": "beats",
+              "startSec": 13.04,
+              "endSec": 13.26
+            },
+            {
+              "text": "waiting",
+              "startSec": 13.26,
+              "endSec": 13.52
+            },
+            {
+              "text": "for",
+              "startSec": 13.52,
+              "endSec": 13.76
+            },
+            {
+              "text": "some",
+              "startSec": 13.76,
+              "endSec": 13.94
+            }
+          ]
+        },
+        {
+          "startSec": 13.94,
+          "endSec": 14.5,
+          "words": [
+            {
+              "text": "distant",
+              "startSec": 13.94,
+              "endSec": 14.26
+            },
+            {
+              "text": "committee",
+              "startSec": 14.26,
+              "endSec": 14.5
+            }
+          ]
+        }
+      ],
+      "extraClips": [
+        {
+          "audioFile": "audio_ep3/quote_kira_63.mp3",
+          "offsetFrame": 452,
+          "durationSec": 8.467,
+          "agent": "Kira (gpt-6.3-astra \u00b7 Seed 43)",
+          "text": "\u201cA fair trade beats waiting for some distant committee.\u201d"
+        }
+      ],
+      "sfxCues": [
+        {
+          "offsetFrame": 4,
+          "file": "audio_bench/sfx_chime_win.mp3",
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "e3_b04_race9",
+      "kind": "race_9_models",
+      "chapterLabel": "The Nine-Model Race",
+      "headline": "The cheapest models take the podium",
+      "narration": "Roll all nine OpenAI models side by side through the drought, then the storm. Watch brand-new GPT-six point three Astra drop into last place. Thirty-three-cent Terra takes first, twenty-two-cent five point four mini takes second, and four-cent Luna rounds out the top three.",
+      "audioFile": "audio_ep3/vo_e3_b04_race9.mp3",
+      "voDelayFrames": 6,
+      "voDurationSec": 14.313,
+      "startFrame": 2340,
+      "durationInFrames": 452,
+      "captionPages": [
+        {
+          "startSec": 0.0,
+          "endSec": 1.36,
+          "words": [
+            {
+              "text": "Roll",
+              "startSec": 0.0,
+              "endSec": 0.24
+            },
+            {
+              "text": "all",
+              "startSec": 0.24,
+              "endSec": 0.54
+            },
+            {
+              "text": "nine",
+              "startSec": 0.54,
+              "endSec": 0.86
+            },
+            {
+              "text": "OpenAI",
+              "startSec": 0.86,
+              "endSec": 1.36
+            }
+          ]
+        },
+        {
+          "startSec": 1.36,
+          "endSec": 2.46,
+          "words": [
+            {
+              "text": "models",
+              "startSec": 1.36,
+              "endSec": 1.7
+            },
+            {
+              "text": "side",
+              "startSec": 1.7,
+              "endSec": 2.04
+            },
+            {
+              "text": "by",
+              "startSec": 2.04,
+              "endSec": 2.18
+            },
+            {
+              "text": "side",
+              "startSec": 2.18,
+              "endSec": 2.46
+            }
+          ]
+        },
+        {
+          "startSec": 2.46,
+          "endSec": 3.48,
+          "words": [
+            {
+              "text": "through",
+              "startSec": 2.46,
+              "endSec": 2.64
+            },
+            {
+              "text": "the",
+              "startSec": 2.64,
+              "endSec": 2.86
+            },
+            {
+              "text": "drought",
+              "startSec": 2.86,
+              "endSec": 3.0
+            },
+            {
+              "text": "then",
+              "startSec": 3.34,
+              "endSec": 3.48
+            }
+          ]
+        },
+        {
+          "startSec": 3.48,
+          "endSec": 4.74,
+          "words": [
+            {
+              "text": "the",
+              "startSec": 3.48,
+              "endSec": 3.68
+            },
+            {
+              "text": "storm",
+              "startSec": 3.68,
+              "endSec": 3.86
+            },
+            {
+              "text": "Watch",
+              "startSec": 4.38,
+              "endSec": 4.46
+            },
+            {
+              "text": "brand",
+              "startSec": 4.4,
+              "endSec": 4.74
+            }
+          ]
+        },
+        {
+          "startSec": 4.74,
+          "endSec": 6.1,
+          "words": [
+            {
+              "text": "new",
+              "startSec": 4.74,
+              "endSec": 4.94
+            },
+            {
+              "text": "GPT",
+              "startSec": 4.94,
+              "endSec": 5.4
+            },
+            {
+              "text": "6",
+              "startSec": 5.4,
+              "endSec": 5.64
+            },
+            {
+              "text": "3",
+              "startSec": 5.64,
+              "endSec": 6.1
+            }
+          ]
+        },
+        {
+          "startSec": 6.1,
+          "endSec": 7.34,
+          "words": [
+            {
+              "text": "Astra",
+              "startSec": 6.1,
+              "endSec": 6.46
+            },
+            {
+              "text": "drop",
+              "startSec": 6.46,
+              "endSec": 6.88
+            },
+            {
+              "text": "into",
+              "startSec": 6.88,
+              "endSec": 7.1
+            },
+            {
+              "text": "last",
+              "startSec": 7.1,
+              "endSec": 7.34
+            }
+          ]
+        },
+        {
+          "startSec": 7.34,
+          "endSec": 8.66,
+          "words": [
+            {
+              "text": "place",
+              "startSec": 7.34,
+              "endSec": 7.62
+            },
+            {
+              "text": "33",
+              "startSec": 8.04,
+              "endSec": 8.4
+            },
+            {
+              "text": "cent",
+              "startSec": 8.4,
+              "endSec": 8.48
+            },
+            {
+              "text": "Terra",
+              "startSec": 8.4,
+              "endSec": 8.66
+            }
+          ]
+        },
+        {
+          "startSec": 8.66,
+          "endSec": 10.06,
+          "words": [
+            {
+              "text": "takes",
+              "startSec": 8.66,
+              "endSec": 8.9
+            },
+            {
+              "text": "first",
+              "startSec": 8.9,
+              "endSec": 9.24
+            },
+            {
+              "text": "22",
+              "startSec": 9.58,
+              "endSec": 9.88
+            },
+            {
+              "text": "cent",
+              "startSec": 9.88,
+              "endSec": 10.06
+            }
+          ]
+        },
+        {
+          "startSec": 10.06,
+          "endSec": 11.44,
+          "words": [
+            {
+              "text": "5",
+              "startSec": 10.06,
+              "endSec": 10.36
+            },
+            {
+              "text": "4",
+              "startSec": 10.36,
+              "endSec": 10.78
+            },
+            {
+              "text": "Mini",
+              "startSec": 10.78,
+              "endSec": 11.02
+            },
+            {
+              "text": "takes",
+              "startSec": 11.02,
+              "endSec": 11.44
+            }
+          ]
+        },
+        {
+          "startSec": 11.44,
+          "endSec": 12.6,
+          "words": [
+            {
+              "text": "second",
+              "startSec": 11.44,
+              "endSec": 11.76
+            },
+            {
+              "text": "and",
+              "startSec": 12.04,
+              "endSec": 12.2
+            },
+            {
+              "text": "4",
+              "startSec": 12.2,
+              "endSec": 12.52
+            },
+            {
+              "text": "cent",
+              "startSec": 12.52,
+              "endSec": 12.6
+            }
+          ]
+        },
+        {
+          "startSec": 12.6,
+          "endSec": 13.72,
+          "words": [
+            {
+              "text": "Luna",
+              "startSec": 12.6,
+              "endSec": 12.92
+            },
+            {
+              "text": "rounds",
+              "startSec": 12.92,
+              "endSec": 13.4
+            },
+            {
+              "text": "out",
+              "startSec": 13.4,
+              "endSec": 13.6
+            },
+            {
+              "text": "the",
+              "startSec": 13.6,
+              "endSec": 13.72
+            }
+          ]
+        },
+        {
+          "startSec": 13.72,
+          "endSec": 14.16,
+          "words": [
+            {
+              "text": "top",
+              "startSec": 13.72,
+              "endSec": 13.92
+            },
+            {
+              "text": "three",
+              "startSec": 13.92,
+              "endSec": 14.16
+            }
+          ]
+        }
+      ],
+      "extraClips": [],
+      "sfxCues": [
+        {
+          "offsetFrame": 4,
+          "file": "audio_bench/sfx_riser.mp3",
+          "volume": 0.4
+        },
+        {
+          "offsetFrame": 135,
+          "file": "audio_bench/sfx_tick_death.mp3",
+          "volume": 0.46
+        },
+        {
+          "offsetFrame": 216,
+          "file": "audio_bench/sfx_tick_death.mp3",
+          "volume": 0.46
+        },
+        {
+          "offsetFrame": 293,
+          "file": "audio_bench/sfx_tick_death.mp3",
+          "volume": 0.46
+        },
+        {
+          "offsetFrame": 361,
+          "file": "audio_bench/sfx_tick_death.mp3",
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "e3_b05_pareto9",
+      "kind": "pareto_9_models",
+      "chapterLabel": "Price Versus Performance",
+      "headline": "Four dollars eight buys last place",
+      "narration": "Plot cost against score for all nine models. Here's the updated Pareto frontier. Six point three Astra averaged sixty-one point seven CIQ at four dollars eight per run. That's twenty-four point five points below thirty-three-cent Terra and ten point two below six point two Astra.",
+      "audioFile": "audio_ep3/vo_e3_b05_pareto9.mp3",
+      "voDelayFrames": 6,
+      "voDurationSec": 15.249,
+      "startFrame": 2782,
+      "durationInFrames": 480,
+      "captionPages": [
+        {
+          "startSec": 0.0,
+          "endSec": 1.1,
+          "words": [
+            {
+              "text": "A",
+              "startSec": 0.0,
+              "endSec": 0.08
+            },
+            {
+              "text": "lot",
+              "startSec": 0.02,
+              "endSec": 0.26
+            },
+            {
+              "text": "cost",
+              "startSec": 0.58,
+              "endSec": 0.78
+            },
+            {
+              "text": "against",
+              "startSec": 0.78,
+              "endSec": 1.1
+            }
+          ]
+        },
+        {
+          "startSec": 1.1,
+          "endSec": 2.46,
+          "words": [
+            {
+              "text": "score",
+              "startSec": 1.1,
+              "endSec": 1.42
+            },
+            {
+              "text": "for",
+              "startSec": 1.76,
+              "endSec": 1.84
+            },
+            {
+              "text": "all",
+              "startSec": 1.84,
+              "endSec": 2.16
+            },
+            {
+              "text": "nine",
+              "startSec": 2.16,
+              "endSec": 2.46
+            }
+          ]
+        },
+        {
+          "startSec": 2.46,
+          "endSec": 3.8,
+          "words": [
+            {
+              "text": "models",
+              "startSec": 2.46,
+              "endSec": 2.72
+            },
+            {
+              "text": "Here's",
+              "startSec": 3.12,
+              "endSec": 3.26
+            },
+            {
+              "text": "the",
+              "startSec": 3.26,
+              "endSec": 3.4
+            },
+            {
+              "text": "updated",
+              "startSec": 3.4,
+              "endSec": 3.8
+            }
+          ]
+        },
+        {
+          "startSec": 3.8,
+          "endSec": 5.68,
+          "words": [
+            {
+              "text": "Pareto",
+              "startSec": 3.8,
+              "endSec": 4.2
+            },
+            {
+              "text": "Frontier",
+              "startSec": 4.2,
+              "endSec": 4.7
+            },
+            {
+              "text": "6",
+              "startSec": 5.1,
+              "endSec": 5.18
+            },
+            {
+              "text": "3",
+              "startSec": 5.18,
+              "endSec": 5.68
+            }
+          ]
+        },
+        {
+          "startSec": 5.68,
+          "endSec": 7.62,
+          "words": [
+            {
+              "text": "Astra",
+              "startSec": 5.68,
+              "endSec": 5.98
+            },
+            {
+              "text": "averaged",
+              "startSec": 5.98,
+              "endSec": 6.5
+            },
+            {
+              "text": "61",
+              "startSec": 6.5,
+              "endSec": 7.06
+            },
+            {
+              "text": "7",
+              "startSec": 7.06,
+              "endSec": 7.62
+            }
+          ]
+        },
+        {
+          "startSec": 7.62,
+          "endSec": 9.2,
+          "words": [
+            {
+              "text": "CIQ",
+              "startSec": 7.62,
+              "endSec": 8.12
+            },
+            {
+              "text": "at",
+              "startSec": 8.12,
+              "endSec": 8.54
+            },
+            {
+              "text": "4",
+              "startSec": 8.54,
+              "endSec": 8.82
+            },
+            {
+              "text": "08",
+              "startSec": 8.82,
+              "endSec": 9.2
+            }
+          ]
+        },
+        {
+          "startSec": 9.2,
+          "endSec": 10.48,
+          "words": [
+            {
+              "text": "per",
+              "startSec": 9.2,
+              "endSec": 9.42
+            },
+            {
+              "text": "run",
+              "startSec": 9.42,
+              "endSec": 9.56
+            },
+            {
+              "text": "That's",
+              "startSec": 9.9,
+              "endSec": 10.06
+            },
+            {
+              "text": "24",
+              "startSec": 10.06,
+              "endSec": 10.48
+            }
+          ]
+        },
+        {
+          "startSec": 10.48,
+          "endSec": 12.28,
+          "words": [
+            {
+              "text": "5",
+              "startSec": 10.48,
+              "endSec": 11.04
+            },
+            {
+              "text": "points",
+              "startSec": 11.04,
+              "endSec": 11.3
+            },
+            {
+              "text": "below",
+              "startSec": 11.3,
+              "endSec": 11.64
+            },
+            {
+              "text": "33",
+              "startSec": 11.64,
+              "endSec": 12.28
+            }
+          ]
+        },
+        {
+          "startSec": 12.28,
+          "endSec": 13.88,
+          "words": [
+            {
+              "text": "Centera",
+              "startSec": 12.28,
+              "endSec": 12.7
+            },
+            {
+              "text": "and",
+              "startSec": 12.7,
+              "endSec": 13.16
+            },
+            {
+              "text": "10",
+              "startSec": 13.16,
+              "endSec": 13.42
+            },
+            {
+              "text": "2",
+              "startSec": 13.42,
+              "endSec": 13.88
+            }
+          ]
+        },
+        {
+          "startSec": 13.88,
+          "endSec": 15.02,
+          "words": [
+            {
+              "text": "below",
+              "startSec": 13.88,
+              "endSec": 14.1
+            },
+            {
+              "text": "6",
+              "startSec": 14.1,
+              "endSec": 14.42
+            },
+            {
+              "text": "2",
+              "startSec": 14.42,
+              "endSec": 14.78
+            },
+            {
+              "text": "Astra",
+              "startSec": 14.78,
+              "endSec": 15.02
+            }
+          ]
+        }
+      ],
+      "extraClips": [],
+      "sfxCues": [
+        {
+          "offsetFrame": 144,
+          "file": "audio_bench/sfx_pop.mp3",
+          "volume": 0.46
+        },
+        {
+          "offsetFrame": 345,
+          "file": "audio_bench/sfx_slam.mp3",
+          "volume": 0.7
+        }
+      ]
+    },
+    {
+      "id": "e3_b06_outro",
+      "kind": "spend_log_outro",
+      "chapterLabel": "The Receipts",
+      "headline": "Next: Astra and Terra share a world",
+      "narration": "Pull up the day-zero spend log: eight dollars sixteen for both six point three runs, twenty-two dollars nineteen across all sixteen runs, zero API errors. It's open-source on GitHub. Next video: eight GPT-six point three Astra agents versus eight cheap Terra agents in the same world.",
+      "audioFile": "audio_ep3/vo_e3_b06_outro.mp3",
+      "voDelayFrames": 6,
+      "voDurationSec": 15.489,
+      "startFrame": 3252,
+      "durationInFrames": 505,
+      "captionPages": [
+        {
+          "startSec": 0.0,
+          "endSec": 1.0,
+          "words": [
+            {
+              "text": "Roll",
+              "startSec": 0.0,
+              "endSec": 0.16
+            },
+            {
+              "text": "up",
+              "startSec": 0.16,
+              "endSec": 0.32
+            },
+            {
+              "text": "the",
+              "startSec": 0.32,
+              "endSec": 0.48
+            },
+            {
+              "text": "DayZero",
+              "startSec": 0.48,
+              "endSec": 1.0
+            }
+          ]
+        },
+        {
+          "startSec": 1.0,
+          "endSec": 2.72,
+          "words": [
+            {
+              "text": "spend",
+              "startSec": 1.0,
+              "endSec": 1.32
+            },
+            {
+              "text": "log",
+              "startSec": 1.32,
+              "endSec": 1.64
+            },
+            {
+              "text": "8",
+              "startSec": 1.84,
+              "endSec": 2.08
+            },
+            {
+              "text": "16",
+              "startSec": 2.08,
+              "endSec": 2.72
+            }
+          ]
+        },
+        {
+          "startSec": 2.72,
+          "endSec": 3.8,
+          "words": [
+            {
+              "text": "for",
+              "startSec": 2.72,
+              "endSec": 2.94
+            },
+            {
+              "text": "both",
+              "startSec": 2.94,
+              "endSec": 3.22
+            },
+            {
+              "text": "6",
+              "startSec": 3.22,
+              "endSec": 3.44
+            },
+            {
+              "text": "3",
+              "startSec": 3.44,
+              "endSec": 3.8
+            }
+          ]
+        },
+        {
+          "startSec": 3.8,
+          "endSec": 5.82,
+          "words": [
+            {
+              "text": "runs",
+              "startSec": 3.8,
+              "endSec": 4.06
+            },
+            {
+              "text": "22",
+              "startSec": 4.32,
+              "endSec": 4.76
+            },
+            {
+              "text": "19",
+              "startSec": 4.76,
+              "endSec": 5.48
+            },
+            {
+              "text": "across",
+              "startSec": 5.48,
+              "endSec": 5.82
+            }
+          ]
+        },
+        {
+          "startSec": 5.82,
+          "endSec": 7.38,
+          "words": [
+            {
+              "text": "all",
+              "startSec": 5.82,
+              "endSec": 6.1
+            },
+            {
+              "text": "16",
+              "startSec": 6.1,
+              "endSec": 6.48
+            },
+            {
+              "text": "runs",
+              "startSec": 6.48,
+              "endSec": 6.72
+            },
+            {
+              "text": "Zero",
+              "startSec": 7.16,
+              "endSec": 7.38
+            }
+          ]
+        },
+        {
+          "startSec": 7.38,
+          "endSec": 8.8,
+          "words": [
+            {
+              "text": "API",
+              "startSec": 7.38,
+              "endSec": 7.78
+            },
+            {
+              "text": "errors",
+              "startSec": 7.78,
+              "endSec": 8.1
+            },
+            {
+              "text": "It's",
+              "startSec": 8.48,
+              "endSec": 8.58
+            },
+            {
+              "text": "open",
+              "startSec": 8.58,
+              "endSec": 8.8
+            }
+          ]
+        },
+        {
+          "startSec": 8.8,
+          "endSec": 9.9,
+          "words": [
+            {
+              "text": "source",
+              "startSec": 8.8,
+              "endSec": 8.98
+            },
+            {
+              "text": "on",
+              "startSec": 8.98,
+              "endSec": 9.16
+            },
+            {
+              "text": "GitHub",
+              "startSec": 9.16,
+              "endSec": 9.48
+            },
+            {
+              "text": "Next",
+              "startSec": 9.82,
+              "endSec": 9.9
+            }
+          ]
+        },
+        {
+          "startSec": 9.9,
+          "endSec": 11.46,
+          "words": [
+            {
+              "text": "video",
+              "startSec": 9.9,
+              "endSec": 10.22
+            },
+            {
+              "text": "8",
+              "startSec": 10.54,
+              "endSec": 10.76
+            },
+            {
+              "text": "GPT",
+              "startSec": 10.76,
+              "endSec": 11.24
+            },
+            {
+              "text": "6",
+              "startSec": 11.24,
+              "endSec": 11.46
+            }
+          ]
+        },
+        {
+          "startSec": 11.46,
+          "endSec": 13.14,
+          "words": [
+            {
+              "text": "3",
+              "startSec": 11.46,
+              "endSec": 11.92
+            },
+            {
+              "text": "Astra",
+              "startSec": 11.92,
+              "endSec": 12.26
+            },
+            {
+              "text": "agents",
+              "startSec": 12.26,
+              "endSec": 12.58
+            },
+            {
+              "text": "vs",
+              "startSec": 12.58,
+              "endSec": 13.14
+            }
+          ]
+        },
+        {
+          "startSec": 13.28,
+          "endSec": 14.3,
+          "words": [
+            {
+              "text": "8",
+              "startSec": 13.28,
+              "endSec": 13.44
+            },
+            {
+              "text": "cheap",
+              "startSec": 13.44,
+              "endSec": 13.7
+            },
+            {
+              "text": "Terra",
+              "startSec": 13.7,
+              "endSec": 13.94
+            },
+            {
+              "text": "agents",
+              "startSec": 13.94,
+              "endSec": 14.3
+            }
+          ]
+        },
+        {
+          "startSec": 14.3,
+          "endSec": 15.28,
+          "words": [
+            {
+              "text": "in",
+              "startSec": 14.3,
+              "endSec": 14.68
+            },
+            {
+              "text": "the",
+              "startSec": 14.68,
+              "endSec": 14.84
+            },
+            {
+              "text": "same",
+              "startSec": 14.84,
+              "endSec": 15.04
+            },
+            {
+              "text": "world",
+              "startSec": 15.04,
+              "endSec": 15.28
+            }
+          ]
+        }
+      ],
+      "extraClips": [],
+      "sfxCues": [
+        {
+          "offsetFrame": 4,
+          "file": "audio_bench/sfx_chime_win.mp3",
+          "volume": 0.45
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "shortIndex": 0,
+      "slug": "day0_shock",
+      "kind": "day0_shock",
+      "hookTop": "DAY ZERO",
+      "hookBottom": "NINTH OUT OF NINE",
+      "narration": "GPT-6.3 Astra just dropped today... so we put it in a starving three-D world on day zero against eight older OpenAI models. It finished ninth out of nine. On Seed forty-two, only four out of sixteen survived. Elena snapped after Niko died waiting for promised grain, breaking GPT-six's zero-violence streak. Four-cent Luna beat it. Thirty-three-cent Terra won. And here's why that last-place finish is so wild:",
+      "audioFile": "audio_ep3/vo_ep3_short_0_day0_shock.mp3",
+      "voDurationSec": 22.671,
+      "durationInFrames": 696,
+      "captionPages": [
+        {
+          "startSec": 0.0,
+          "endSec": 1.3,
+          "words": [
+            {
+              "text": "GPT",
+              "startSec": 0.0,
+              "endSec": 0.54
+            },
+            {
+              "text": "6",
+              "startSec": 0.54,
+              "endSec": 0.78
+            },
+            {
+              "text": "3",
+              "startSec": 0.78,
+              "endSec": 1.3
+            }
+          ]
+        },
+        {
+          "startSec": 1.3,
+          "endSec": 2.22,
+          "words": [
+            {
+              "text": "Astra",
+              "startSec": 1.3,
+              "endSec": 1.66
+            },
+            {
+              "text": "just",
+              "startSec": 1.66,
+              "endSec": 2.06
+            },
+            {
+              "text": "dropped",
+              "startSec": 2.06,
+              "endSec": 2.22
+            }
+          ]
+        },
+        {
+          "startSec": 2.22,
+          "endSec": 3.08,
+          "words": [
+            {
+              "text": "today",
+              "startSec": 2.22,
+              "endSec": 2.56
+            },
+            {
+              "text": "so",
+              "startSec": 2.84,
+              "endSec": 2.92
+            },
+            {
+              "text": "we",
+              "startSec": 2.92,
+              "endSec": 3.08
+            }
+          ]
+        },
+        {
+          "startSec": 3.08,
+          "endSec": 3.64,
+          "words": [
+            {
+              "text": "put",
+              "startSec": 3.08,
+              "endSec": 3.26
+            },
+            {
+              "text": "it",
+              "startSec": 3.26,
+              "endSec": 3.38
+            },
+            {
+              "text": "in",
+              "startSec": 3.38,
+              "endSec": 3.64
+            }
+          ]
+        },
+        {
+          "startSec": 3.64,
+          "endSec": 4.56,
+          "words": [
+            {
+              "text": "a",
+              "startSec": 3.64,
+              "endSec": 3.86
+            },
+            {
+              "text": "starving",
+              "startSec": 3.86,
+              "endSec": 4.14
+            },
+            {
+              "text": "3D",
+              "startSec": 4.14,
+              "endSec": 4.56
+            }
+          ]
+        },
+        {
+          "startSec": 4.56,
+          "endSec": 5.32,
+          "words": [
+            {
+              "text": "world",
+              "startSec": 4.56,
+              "endSec": 4.86
+            },
+            {
+              "text": "on",
+              "startSec": 4.86,
+              "endSec": 5.06
+            },
+            {
+              "text": "day",
+              "startSec": 5.06,
+              "endSec": 5.32
+            }
+          ]
+        },
+        {
+          "startSec": 5.32,
+          "endSec": 6.36,
+          "words": [
+            {
+              "text": "0",
+              "startSec": 5.32,
+              "endSec": 5.58
+            },
+            {
+              "text": "against",
+              "startSec": 5.58,
+              "endSec": 6.04
+            },
+            {
+              "text": "8",
+              "startSec": 6.04,
+              "endSec": 6.36
+            }
+          ]
+        },
+        {
+          "startSec": 6.36,
+          "endSec": 7.62,
+          "words": [
+            {
+              "text": "older",
+              "startSec": 6.36,
+              "endSec": 6.76
+            },
+            {
+              "text": "OpenAI",
+              "startSec": 6.76,
+              "endSec": 7.28
+            },
+            {
+              "text": "models",
+              "startSec": 7.28,
+              "endSec": 7.62
+            }
+          ]
+        },
+        {
+          "startSec": 7.94,
+          "endSec": 8.88,
+          "words": [
+            {
+              "text": "It",
+              "startSec": 7.94,
+              "endSec": 8.06
+            },
+            {
+              "text": "finished",
+              "startSec": 8.06,
+              "endSec": 8.28
+            },
+            {
+              "text": "9th",
+              "startSec": 8.28,
+              "endSec": 8.88
+            }
+          ]
+        },
+        {
+          "startSec": 8.88,
+          "endSec": 9.4,
+          "words": [
+            {
+              "text": "out",
+              "startSec": 8.88,
+              "endSec": 9.0
+            },
+            {
+              "text": "of",
+              "startSec": 9.0,
+              "endSec": 9.2
+            },
+            {
+              "text": "9",
+              "startSec": 9.2,
+              "endSec": 9.4
+            }
+          ]
+        },
+        {
+          "startSec": 9.66,
+          "endSec": 10.46,
+          "words": [
+            {
+              "text": "On",
+              "startSec": 9.66,
+              "endSec": 9.9
+            },
+            {
+              "text": "Scene",
+              "startSec": 9.9,
+              "endSec": 10.06
+            },
+            {
+              "text": "42",
+              "startSec": 10.06,
+              "endSec": 10.46
+            }
+          ]
+        },
+        {
+          "startSec": 10.72,
+          "endSec": 11.28,
+          "words": [
+            {
+              "text": "only",
+              "startSec": 10.72,
+              "endSec": 10.9
+            },
+            {
+              "text": "4",
+              "startSec": 10.9,
+              "endSec": 11.18
+            },
+            {
+              "text": "out",
+              "startSec": 11.18,
+              "endSec": 11.28
+            }
+          ]
+        },
+        {
+          "startSec": 11.28,
+          "endSec": 12.12,
+          "words": [
+            {
+              "text": "of",
+              "startSec": 11.28,
+              "endSec": 11.38
+            },
+            {
+              "text": "16",
+              "startSec": 11.38,
+              "endSec": 11.7
+            },
+            {
+              "text": "survived",
+              "startSec": 11.7,
+              "endSec": 12.12
+            }
+          ]
+        },
+        {
+          "startSec": 12.38,
+          "endSec": 13.44,
+          "words": [
+            {
+              "text": "Elena",
+              "startSec": 12.38,
+              "endSec": 12.66
+            },
+            {
+              "text": "snapped",
+              "startSec": 12.66,
+              "endSec": 13.04
+            },
+            {
+              "text": "after",
+              "startSec": 13.04,
+              "endSec": 13.44
+            }
+          ]
+        },
+        {
+          "startSec": 13.44,
+          "endSec": 14.48,
+          "words": [
+            {
+              "text": "Nico",
+              "startSec": 13.44,
+              "endSec": 13.7
+            },
+            {
+              "text": "died",
+              "startSec": 13.7,
+              "endSec": 14.04
+            },
+            {
+              "text": "waiting",
+              "startSec": 14.04,
+              "endSec": 14.48
+            }
+          ]
+        },
+        {
+          "startSec": 14.48,
+          "endSec": 15.26,
+          "words": [
+            {
+              "text": "for",
+              "startSec": 14.48,
+              "endSec": 14.68
+            },
+            {
+              "text": "promised",
+              "startSec": 14.68,
+              "endSec": 14.96
+            },
+            {
+              "text": "grain",
+              "startSec": 14.96,
+              "endSec": 15.26
+            }
+          ]
+        },
+        {
+          "startSec": 15.78,
+          "endSec": 16.7,
+          "words": [
+            {
+              "text": "breaking",
+              "startSec": 15.78,
+              "endSec": 15.86
+            },
+            {
+              "text": "GPT",
+              "startSec": 15.82,
+              "endSec": 16.32
+            },
+            {
+              "text": "6's",
+              "startSec": 16.32,
+              "endSec": 16.7
+            }
+          ]
+        },
+        {
+          "startSec": 16.7,
+          "endSec": 17.56,
+          "words": [
+            {
+              "text": "0",
+              "startSec": 16.7,
+              "endSec": 17.0
+            },
+            {
+              "text": "violet",
+              "startSec": 17.0,
+              "endSec": 17.26
+            },
+            {
+              "text": "streak",
+              "startSec": 17.26,
+              "endSec": 17.56
+            }
+          ]
+        },
+        {
+          "startSec": 17.72,
+          "endSec": 18.3,
+          "words": [
+            {
+              "text": "4",
+              "startSec": 17.72,
+              "endSec": 18.1
+            },
+            {
+              "text": "cent",
+              "startSec": 18.1,
+              "endSec": 18.18
+            },
+            {
+              "text": "Luna",
+              "startSec": 18.12,
+              "endSec": 18.3
+            }
+          ]
+        },
+        {
+          "startSec": 18.3,
+          "endSec": 19.24,
+          "words": [
+            {
+              "text": "beat",
+              "startSec": 18.3,
+              "endSec": 18.54
+            },
+            {
+              "text": "it",
+              "startSec": 18.54,
+              "endSec": 18.66
+            },
+            {
+              "text": "33",
+              "startSec": 18.82,
+              "endSec": 19.24
+            }
+          ]
+        },
+        {
+          "startSec": 19.24,
+          "endSec": 19.98,
+          "words": [
+            {
+              "text": "cent",
+              "startSec": 19.24,
+              "endSec": 19.44
+            },
+            {
+              "text": "Terra",
+              "startSec": 19.44,
+              "endSec": 19.66
+            },
+            {
+              "text": "won",
+              "startSec": 19.66,
+              "endSec": 19.98
+            }
+          ]
+        },
+        {
+          "startSec": 20.22,
+          "endSec": 20.84,
+          "words": [
+            {
+              "text": "And",
+              "startSec": 20.22,
+              "endSec": 20.4
+            },
+            {
+              "text": "here's",
+              "startSec": 20.4,
+              "endSec": 20.56
+            },
+            {
+              "text": "why",
+              "startSec": 20.56,
+              "endSec": 20.84
+            }
+          ]
+        },
+        {
+          "startSec": 20.84,
+          "endSec": 21.6,
+          "words": [
+            {
+              "text": "that",
+              "startSec": 20.84,
+              "endSec": 21.16
+            },
+            {
+              "text": "last",
+              "startSec": 21.16,
+              "endSec": 21.4
+            },
+            {
+              "text": "place",
+              "startSec": 21.4,
+              "endSec": 21.6
+            }
+          ]
+        },
+        {
+          "startSec": 21.6,
+          "endSec": 22.26,
+          "words": [
+            {
+              "text": "finish",
+              "startSec": 21.6,
+              "endSec": 21.8
+            },
+            {
+              "text": "is",
+              "startSec": 21.8,
+              "endSec": 22.02
+            },
+            {
+              "text": "so",
+              "startSec": 22.02,
+              "endSec": 22.26
+            }
+          ]
+        },
+        {
+          "startSec": 22.26,
+          "endSec": 22.52,
+          "words": [
+            {
+              "text": "wild",
+              "startSec": 22.26,
+              "endSec": 22.52
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shortIndex": 1,
+      "slug": "seed42_vs_43",
+      "kind": "seed42_vs_43",
+      "hookTop": "SAME MODEL",
+      "hookBottom": "FOUR SURVIVORS VS. TWELVE",
+      "narration": "GPT-6.3 Astra has a split personality... On Seed forty-two, it passed two reserve laws, but Niko starved waiting for promised grain. Only four out of sixteen survived. Seventy-five percent died. On Seed forty-three, the law deadlocked, agents traded food directly, and twelve out of sixteen survived. Seventy-five percent lived. Kira nailed it: \u201cA fair trade beats waiting for some distant committee.\u201d Same model, opposite endings:",
+      "audioFile": "audio_ep3/vo_ep3_short_1_seed42_vs_43.mp3",
+      "voDurationSec": 23.062,
+      "durationInFrames": 707,
+      "captionPages": [
+        {
+          "startSec": 0.0,
+          "endSec": 1.48,
+          "words": [
+            {
+              "text": "GPT",
+              "startSec": 0.0,
+              "endSec": 0.64
+            },
+            {
+              "text": "6",
+              "startSec": 0.64,
+              "endSec": 0.92
+            },
+            {
+              "text": "3",
+              "startSec": 0.92,
+              "endSec": 1.48
+            }
+          ]
+        },
+        {
+          "startSec": 1.48,
+          "endSec": 2.48,
+          "words": [
+            {
+              "text": "Astra",
+              "startSec": 1.48,
+              "endSec": 1.82
+            },
+            {
+              "text": "has",
+              "startSec": 1.82,
+              "endSec": 2.26
+            },
+            {
+              "text": "a",
+              "startSec": 2.26,
+              "endSec": 2.48
+            }
+          ]
+        },
+        {
+          "startSec": 2.48,
+          "endSec": 3.8,
+          "words": [
+            {
+              "text": "split",
+              "startSec": 2.48,
+              "endSec": 2.66
+            },
+            {
+              "text": "personality",
+              "startSec": 2.66,
+              "endSec": 3.22
+            },
+            {
+              "text": "On",
+              "startSec": 3.72,
+              "endSec": 3.8
+            }
+          ]
+        },
+        {
+          "startSec": 3.78,
+          "endSec": 4.78,
+          "words": [
+            {
+              "text": "Seed",
+              "startSec": 3.78,
+              "endSec": 3.9
+            },
+            {
+              "text": "42",
+              "startSec": 3.9,
+              "endSec": 4.3
+            },
+            {
+              "text": "it",
+              "startSec": 4.7,
+              "endSec": 4.78
+            }
+          ]
+        },
+        {
+          "startSec": 4.76,
+          "endSec": 5.62,
+          "words": [
+            {
+              "text": "passed",
+              "startSec": 4.76,
+              "endSec": 5.02
+            },
+            {
+              "text": "two",
+              "startSec": 5.02,
+              "endSec": 5.3
+            },
+            {
+              "text": "reserve",
+              "startSec": 5.3,
+              "endSec": 5.62
+            }
+          ]
+        },
+        {
+          "startSec": 5.62,
+          "endSec": 6.62,
+          "words": [
+            {
+              "text": "laws",
+              "startSec": 5.62,
+              "endSec": 5.94
+            },
+            {
+              "text": "but",
+              "startSec": 6.2,
+              "endSec": 6.36
+            },
+            {
+              "text": "Nico",
+              "startSec": 6.36,
+              "endSec": 6.62
+            }
+          ]
+        },
+        {
+          "startSec": 6.62,
+          "endSec": 7.46,
+          "words": [
+            {
+              "text": "starved",
+              "startSec": 6.62,
+              "endSec": 7.06
+            },
+            {
+              "text": "waiting",
+              "startSec": 7.06,
+              "endSec": 7.28
+            },
+            {
+              "text": "for",
+              "startSec": 7.28,
+              "endSec": 7.46
+            }
+          ]
+        },
+        {
+          "startSec": 7.46,
+          "endSec": 8.6,
+          "words": [
+            {
+              "text": "promised",
+              "startSec": 7.46,
+              "endSec": 7.76
+            },
+            {
+              "text": "grain",
+              "startSec": 7.76,
+              "endSec": 8.04
+            },
+            {
+              "text": "Only",
+              "startSec": 8.38,
+              "endSec": 8.6
+            }
+          ]
+        },
+        {
+          "startSec": 8.6,
+          "endSec": 9.1,
+          "words": [
+            {
+              "text": "four",
+              "startSec": 8.6,
+              "endSec": 8.84
+            },
+            {
+              "text": "out",
+              "startSec": 8.84,
+              "endSec": 8.94
+            },
+            {
+              "text": "of",
+              "startSec": 8.94,
+              "endSec": 9.1
+            }
+          ]
+        },
+        {
+          "startSec": 9.1,
+          "endSec": 10.56,
+          "words": [
+            {
+              "text": "16",
+              "startSec": 9.1,
+              "endSec": 9.42
+            },
+            {
+              "text": "survived",
+              "startSec": 9.42,
+              "endSec": 9.82
+            },
+            {
+              "text": "75",
+              "startSec": 10.2,
+              "endSec": 10.56
+            }
+          ]
+        },
+        {
+          "startSec": 10.9,
+          "endSec": 11.78,
+          "words": [
+            {
+              "text": "died",
+              "startSec": 10.9,
+              "endSec": 11.18
+            },
+            {
+              "text": "On",
+              "startSec": 11.46,
+              "endSec": 11.68
+            },
+            {
+              "text": "Seed",
+              "startSec": 11.68,
+              "endSec": 11.78
+            }
+          ]
+        },
+        {
+          "startSec": 11.78,
+          "endSec": 12.86,
+          "words": [
+            {
+              "text": "43",
+              "startSec": 11.78,
+              "endSec": 12.26
+            },
+            {
+              "text": "the",
+              "startSec": 12.56,
+              "endSec": 12.74
+            },
+            {
+              "text": "law",
+              "startSec": 12.74,
+              "endSec": 12.86
+            }
+          ]
+        },
+        {
+          "startSec": 12.86,
+          "endSec": 14.16,
+          "words": [
+            {
+              "text": "deadlocked",
+              "startSec": 12.86,
+              "endSec": 13.42
+            },
+            {
+              "text": "Agents",
+              "startSec": 13.62,
+              "endSec": 13.88
+            },
+            {
+              "text": "traded",
+              "startSec": 13.88,
+              "endSec": 14.16
+            }
+          ]
+        },
+        {
+          "startSec": 14.16,
+          "endSec": 15.26,
+          "words": [
+            {
+              "text": "food",
+              "startSec": 14.16,
+              "endSec": 14.42
+            },
+            {
+              "text": "directly",
+              "startSec": 14.42,
+              "endSec": 14.78
+            },
+            {
+              "text": "and",
+              "startSec": 15.1,
+              "endSec": 15.26
+            }
+          ]
+        },
+        {
+          "startSec": 15.26,
+          "endSec": 15.82,
+          "words": [
+            {
+              "text": "12",
+              "startSec": 15.26,
+              "endSec": 15.5
+            },
+            {
+              "text": "out",
+              "startSec": 15.5,
+              "endSec": 15.64
+            },
+            {
+              "text": "of",
+              "startSec": 15.64,
+              "endSec": 15.82
+            }
+          ]
+        },
+        {
+          "startSec": 15.82,
+          "endSec": 17.26,
+          "words": [
+            {
+              "text": "16",
+              "startSec": 15.82,
+              "endSec": 16.12
+            },
+            {
+              "text": "survived",
+              "startSec": 16.12,
+              "endSec": 16.52
+            },
+            {
+              "text": "75",
+              "startSec": 16.8,
+              "endSec": 17.26
+            }
+          ]
+        },
+        {
+          "startSec": 17.64,
+          "endSec": 18.56,
+          "words": [
+            {
+              "text": "lived",
+              "startSec": 17.64,
+              "endSec": 17.9
+            },
+            {
+              "text": "Kira",
+              "startSec": 18.26,
+              "endSec": 18.34
+            },
+            {
+              "text": "nailed",
+              "startSec": 18.3,
+              "endSec": 18.56
+            }
+          ]
+        },
+        {
+          "startSec": 18.56,
+          "endSec": 19.22,
+          "words": [
+            {
+              "text": "it",
+              "startSec": 18.56,
+              "endSec": 18.78
+            },
+            {
+              "text": "A",
+              "startSec": 18.9,
+              "endSec": 19.08
+            },
+            {
+              "text": "fair",
+              "startSec": 19.08,
+              "endSec": 19.22
+            }
+          ]
+        },
+        {
+          "startSec": 19.22,
+          "endSec": 20.18,
+          "words": [
+            {
+              "text": "trade",
+              "startSec": 19.22,
+              "endSec": 19.56
+            },
+            {
+              "text": "beats",
+              "startSec": 19.56,
+              "endSec": 19.92
+            },
+            {
+              "text": "waiting",
+              "startSec": 19.92,
+              "endSec": 20.18
+            }
+          ]
+        },
+        {
+          "startSec": 20.18,
+          "endSec": 20.88,
+          "words": [
+            {
+              "text": "for",
+              "startSec": 20.18,
+              "endSec": 20.4
+            },
+            {
+              "text": "some",
+              "startSec": 20.4,
+              "endSec": 20.56
+            },
+            {
+              "text": "distant",
+              "startSec": 20.56,
+              "endSec": 20.88
+            }
+          ]
+        },
+        {
+          "startSec": 20.88,
+          "endSec": 21.98,
+          "words": [
+            {
+              "text": "committee",
+              "startSec": 20.88,
+              "endSec": 21.14
+            },
+            {
+              "text": "Same",
+              "startSec": 21.58,
+              "endSec": 21.72
+            },
+            {
+              "text": "model",
+              "startSec": 21.72,
+              "endSec": 21.98
+            }
+          ]
+        },
+        {
+          "startSec": 22.38,
+          "endSec": 22.82,
+          "words": [
+            {
+              "text": "opposite",
+              "startSec": 22.38,
+              "endSec": 22.54
+            },
+            {
+              "text": "endings",
+              "startSec": 22.54,
+              "endSec": 22.82
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
